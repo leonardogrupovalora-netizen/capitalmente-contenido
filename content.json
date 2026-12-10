@@ -75,6 +75,591 @@
  ],
  "articles": [
   {
+   "slug": "fed-sube-tasas-dolar-maximo-20-meses-wall-street-cae",
+   "title": "La Fed subió, el dólar tocó su máximo en 20 meses y Wall Street se desplomó",
+   "dek": "El S&P 500 perdió 2.91% y el Dow casi 1,600 puntos. La inflación estadounidense bajó en el mes pero sigue en 3.7% anual, y el banco central proyecta dos alzas más en 2027.",
+   "category": "mercados",
+   "format": "Análisis",
+   "date": "2026-12-10",
+   "readMin": 5,
+   "featured": "hero",
+   "author": "redaccion",
+   "image": "wm-pizarra-tipo-cambio-dic",
+   "imageAlt": "Tablero electrónico con tipos de cambio de varias monedas",
+   "imageCaption": "Tablero de tipos de cambio (imagen de archivo). Foto: Dvortygirl / Wikimedia Commons, CC BY-SA 4.0.",
+   "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Exchange_rates_sign.jpg",
+   "tags": [
+    "Fed",
+    "Dólar",
+    "Wall Street",
+    "Tasas de interés",
+    "Peso mexicano"
+   ],
+   "source": {
+    "name": "Bloomberg Línea",
+    "url": "https://www.bloomberglinea.com/mercados/sp-500-repunta-pese-a-temores-por-tasas-de-la-fed-y-problemas-de-nscale-con-centros-de-datos/"
+   },
+   "also": [
+    {
+     "name": "Bloomberg Línea (el dólar)",
+     "url": "https://www.bloomberglinea.com/mercados/el-dolar-alcanza-maximo-de-20-meses-tras-dato-de-inflacion-que-refuerza-expectativas-de-alzas-de-tasas/"
+    }
+   ],
+   "body": [
+    {
+     "t": "p",
+     "x": "Pasó lo que el mercado esperaba y la reacción fue la contraria. La Reserva Federal subió el miércoles su tasa 25 puntos base por unanimidad, la segunda alza del año, y señaló que vienen más. El jueves, Wall Street lo cobró con una de sus peores sesiones del año."
+    },
+    {
+     "t": "h2",
+     "x": "En cifras"
+    },
+    {
+     "t": "p",
+     "x": "El S&P 500 perdió 2.91%, el Dow Jones cedió casi 1,600 puntos —3.13%— y el Nasdaq retrocedió 3.03%. El índice de volatilidad VIX superó los 25 puntos."
+    },
+    {
+     "t": "p",
+     "x": "El dólar hizo el camino inverso: el índice Bloomberg Dollar Spot subió 0.7% y llegó a su nivel más alto desde abril de 2025. El euro cayó 1% y el franco suizo 1.3%. Todas las monedas del G-10 perdieron frente al dólar."
+    },
+    {
+     "t": "p",
+     "x": "El detonante fue la inflación de noviembre en Estados Unidos. El índice general bajó 0.1% en el mes, su primer descenso desde junio, gracias a una caída de 8.6% en la gasolina, pero en términos anuales se mantuvo en 3.7%, casi el doble de la meta. La subyacente avanzó 0.2% mensual y quedó en 2.9% anual."
+    },
+    {
+     "t": "h2",
+     "x": "Lo que hay detrás"
+    },
+    {
+     "t": "p",
+     "x": "La lectura de los operadores es que la moderación no alcanza. «La inflación continúa bastante generalizada en este informe. La Fed tiene más trabajo por hacer en 2027», dijo Brian Kennedy, de Loomis Sayles."
+    },
+    {
+     "t": "p",
+     "x": "El mercado ya asigna cerca de 80% de probabilidad a otra alza en enero y descuenta dos incrementos para mediados del próximo año. La mediana de las proyecciones de la propia Fed apunta también a dos alzas en 2027."
+    },
+    {
+     "t": "p",
+     "x": "Hubo un movimiento que conviene mirar: el diferencial entre los bonos a dos y diez años se redujo a 13 puntos base, su menor nivel en dos años. Es el mercado diciendo que tanto endurecimiento terminará frenando la economía."
+    },
+    {
+     "t": "h2",
+     "x": "Impacto en México"
+    },
+    {
+     "t": "p",
+     "x": "Para el peso, esto es presión directa. Cada alza de la Fed estrecha la diferencia de tasas que sostiene a la moneda, y Banxico se reúne la próxima semana con una inflación de 3.88% y una tasa de 6.25% que ya avisó que mantendría un «periodo prolongado»."
+    },
+    {
+     "t": "p",
+     "x": "La encuesta Citi ya movió su pronóstico de cierre de año a 19.25 pesos por dólar. Si la Fed cumple con las dos alzas que proyecta, 2027 empieza con el diferencial más angosto en años."
+    },
+    {
+     "t": "h2",
+     "x": "Cómo afecta a tu bolsillo"
+    },
+    {
+     "t": "p",
+     "x": "Lo práctico, en orden. Si tienes deuda o compras en dólares, el costo sube y conviene no dejar todo el gasto de enero expuesto a un solo tipo de cambio. Si tienes ahorro en pesos a tasa fija, los rendimientos de 2026 difícilmente se repiten si Banxico pausa. Y si inviertes en fondos globales, lo de ayer fue un recordatorio de que las caídas de 3% existen. Esto es información general, no una recomendación de inversión."
+    },
+    {
+     "t": "h2",
+     "x": "La otra cara de la moneda"
+    },
+    {
+     "t": "p",
+     "x": "Un dólar fuerte no es solo malas noticias para México: encarece las importaciones, sí, pero vuelve más competitiva la exportación manufacturera y engorda las remesas medidas en pesos, que son el sostén de buena parte del consumo en el sureste. El problema es que llega junto con tasas altas en todas partes, y eso enfría la inversión que debería aprovechar esa ventaja."
+    }
+   ]
+  },
+  {
+   "slug": "nvidia-borra-952000-millones-regreso-jensen-huang",
+   "title": "Nvidia borró en 12 días los 952,000 millones de dólares que ganó con el regreso de Huang",
+   "dek": "La acción cae 47% desde su máximo de octubre y la empresa vale la mitad que hace dos meses. Su reporte trimestral advierte multas «significativas» por los controles de exportación.",
+   "category": "mercados",
+   "format": "Noticia",
+   "date": "2026-12-10",
+   "readMin": 4,
+   "featured": "side",
+   "author": "redaccion",
+   "image": "wm-nvidia-gpu-g71-dic",
+   "imageAlt": "Procesador gráfico de Nvidia montado en una tarjeta de circuitos",
+   "imageCaption": "Procesador gráfico de Nvidia (imagen de archivo). Foto: Diego3336 / Wikimedia Commons, CC BY 2.0.",
+   "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:NVidia_G71_GPU.jpg",
+   "tags": [
+    "Nvidia",
+    "Jensen Huang",
+    "Wall Street",
+    "Inteligencia artificial",
+    "Gobierno corporativo"
+   ],
+   "source": {
+    "name": "Bloomberg Línea",
+    "url": "https://www.bloomberglinea.com/mercados/nvidia-borra-en-12-dias-el-repunte-de-us952000-millones-tras-el-regreso-de-jensen-huang/"
+   },
+   "also": [
+    {
+     "name": "Bloomberg Línea (controles de chips)",
+     "url": "https://www.bloomberglinea.com/negocios/nvidia-endurece-los-controles-sobre-chips-de-ia-y-retendra-la-propiedad-de-sus-servidores/"
+    }
+   ],
+   "body": [
+    {
+     "t": "p",
+     "x": "Doce días de operación bastaron para borrar el repunte. Las acciones de Nvidia cayeron hasta 5.6% el jueves y rompieron a la baja los 125.53 dólares en que cerraron antes de que la empresa reinstalara a Jensen Huang como director general."
+    },
+    {
+     "t": "h2",
+     "x": "En cifras"
+    },
+    {
+     "t": "p",
+     "x": "Desde su máximo del 6 de octubre, la acción se ha desplomado 47%: unos 2.7 billones de dólares de valor de mercado. La empresa, que hace dos meses valía más de 5 billones, ronda ahora los 3 billones y es la octava peor del S&P 500 en ese periodo."
+    },
+    {
+     "t": "p",
+     "x": "Ha caído en ocho de las últimas doce sesiones."
+    },
+    {
+     "t": "h2",
+     "x": "Lo que hay detrás"
+    },
+    {
+     "t": "p",
+     "x": "Nvidia sí entregó su reporte trimestral el miércoles por la noche, después de pedir prórroga, pero el contenido no tranquilizó a nadie: advirtió que enfrenta multas «significativas» relacionadas con un cliente no identificado, envíos a Taiwán y posibles infracciones a los controles de exportación estadounidenses. También confirmó que varias entidades de gobierno investigan su cumplimiento de esas restricciones, las acciones de Huang y la supervisión del consejo."
+    },
+    {
+     "t": "p",
+     "x": "Las comparecencias de Huang en el Capitolio hicieron el resto. Legisladores de ambos partidos las criticaron, y el propio consejero general de Nvidia, Tim Teter, las contradijo en parte en su testimonio del 2 de diciembre. El jueves por la tarde Huang volvió, esta vez a puerta cerrada, ante la Comisión de Inteligencia de la Cámara."
+    },
+    {
+     "t": "p",
+     "x": "La empresa anunció además una medida para evitar que sus chips terminen donde no deben: conservará la propiedad de los equipos completos que entrega a proveedores regionales de nube, en lugar de venderlos."
+    },
+    {
+     "t": "h2",
+     "x": "Cómo afecta a tu bolsillo"
+    },
+    {
+     "t": "p",
+     "x": "Nvidia pesa tanto en los índices estadounidenses que su caída llega a cualquier fondo global, afores con componente internacional incluidas. Una pérdida de 47% en la empresa más grande del mundo hace dos meses se siente en los rendimientos de diciembre."
+    },
+    {
+     "t": "h2",
+     "x": "La otra cara de la moneda"
+    },
+    {
+     "t": "p",
+     "x": "Nada de esto cambia cuántos chips vende Nvidia: la demanda sigue firme y el negocio opera. Lo que se desplomó es otra cosa, la confianza en cómo se gobierna la empresa. «Existen enormes interrogantes sobre sus perspectivas de futuro», resumió Cyrus Amini, de Hyphen Wealth Management. Un mercado puede perdonar un mal trimestre; tarda mucho más en perdonar no saber qué más falta por salir."
+    }
+   ]
+  },
+  {
+   "slug": "flo-networks-opa-axtel-cuanto-paga-cuando-vence",
+   "title": "Flō Networks mejora la oferta por Axtel: 4 pesos por CPO y hasta el 7 de enero para decidir",
+   "dek": "La puja valúa a la telecomunicaciones mexicana en 11,100 millones de pesos y supera en 3.63% la oferta del copresidente de su propio consejo.",
+   "category": "negocios",
+   "format": "Noticia",
+   "date": "2026-12-10",
+   "readMin": 4,
+   "featured": "",
+   "author": "redaccion",
+   "image": "wm-fibra-optica",
+   "imageAlt": "Haz de cables de fibra óptica",
+   "imageCaption": "Cables de fibra óptica. Foto: Asurnipal / Wikimedia Commons, CC BY-SA 4.0.",
+   "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Optical_fiber_cable-01ASD.jpg",
+   "tags": [
+    "Axtel",
+    "Telecomunicaciones",
+    "OPA",
+    "Bolsa Mexicana",
+    "Fibra óptica"
+   ],
+   "source": {
+    "name": "Bloomberg Línea",
+    "url": "https://www.bloomberglinea.com/latinoamerica/mexico/flo-networks-lanza-opa-superior-por-axtel-cuanto-pagara-por-las-acciones-y-hasta-cuando-se-pueden-vender/"
+   },
+   "also": [],
+   "body": [
+    {
+     "t": "p",
+     "x": "La pelea por Axtel subió de precio. Transtelco Holding, que opera como Flō Networks, lanzó el miércoles dos ofertas públicas de adquisición simultáneas por la empresa mexicana de telecomunicaciones, y las dos superan a las que ya estaban sobre la mesa."
+    },
+    {
+     "t": "h2",
+     "x": "En cifras"
+    },
+    {
+     "t": "p",
+     "x": "Flō Networks ofrece 4 pesos por cada CPO de Axtel y 1.267 pesos por cada acción de Controladora Axtel, en efectivo. Eso valúa el capital de Axtel en unos 11,100 millones de pesos."
+    },
+    {
+     "t": "p",
+     "x": "La oferta rival, de 4 Tech Plus —vehículo impulsado por Tomás Milmo Santos, copresidente del consejo de la propia Axtel, y otros accionistas—, paga 3.86 pesos por CPO y 1.22 por acción. La diferencia es de 14 centavos por CPO, 3.63% más."
+    },
+    {
+     "t": "p",
+     "x": "El plazo para aceptar la de Flō Networks vence el 7 de enero de 2027 a las 15:30 horas. La de 4 Tech Plus cierra antes, el 17 de diciembre a las 16:00. Quien ya aceptó la primera puede retirar sus títulos y cambiarse: el aviso lo dio la propia Flō Networks."
+    },
+    {
+     "t": "p",
+     "x": "Sobre el precio de cotización promedio de los 30 días previos al 26 de agosto —el último día antes de que se anunciara cualquier oferta—, la propuesta representa una prima de 45%."
+    },
+    {
+     "t": "h2",
+     "x": "Lo que hay detrás"
+    },
+    {
+     "t": "p",
+     "x": "El dinero viene de fuera: Brookfield Asset Management comprometió 1,000 millones de dólares para financiar la operación. Y la lógica es de infraestructura: los 50,000 kilómetros de fibra óptica de Flō Networks se sumarían a los 55,000 de Axtel, armando una red de conectividad entre México y Estados Unidos."
+    },
+    {
+     "t": "p",
+     "x": "Miguel Fernández, director de Flō Networks, lo enmarcó en la carrera del momento: la integración podría atraer inversión en infraestructura de nube e inteligencia artificial."
+    },
+    {
+     "t": "p",
+     "x": "Hay condiciones que todavía pueden descarrilarlo. Las dos ofertas están cruzadas —ninguna se liquida sin la otra—, Flō Networks necesita al menos 95.01% del capital de Controladora Axtel y requiere que el consejo dispense por escrito la cláusula contra la toma de control. La CNBV ya autorizó y la Comisión Nacional Antimonopolio dio dictamen favorable."
+    },
+    {
+     "t": "h2",
+     "x": "Cómo afecta a tu bolsillo"
+    },
+    {
+     "t": "p",
+     "x": "Si tienes acciones de Axtel, el consejo de administración debe emitir su opinión sobre el precio dentro de los 10 días hábiles siguientes al inicio de la oferta, y eso es lo que conviene leer antes de decidir. El folleto advierte además que no hay certeza de que la empresa se deslinde de la bolsa al terminar la operación. Esto es información, no una recomendación."
+    },
+    {
+     "t": "h2",
+     "x": "La otra cara de la moneda"
+    },
+    {
+     "t": "p",
+     "x": "Que una empresa mexicana de telecomunicaciones reciba dos ofertas competidas, con prima de 45% y respaldo de un fondo global, dice algo bueno sobre el apetito por infraestructura digital en México. También dice que el país tiene cada vez menos operadores independientes: la consolidación que mejora las redes es la misma que reduce con quién competir."
+    }
+   ]
+  },
+  {
+   "slug": "reforma-seguros-gastos-medicos-senado-que-cambia",
+   "title": "La reforma a los seguros de gastos médicos: qué cambia para ti y qué advierten las aseguradoras",
+   "dek": "Podrás cambiar de compañía sin perder antigüedad, pero si te atiendes fuera de la red pagarás la diferencia. La AMIS calcula que las primas podrían subir más de 50%.",
+   "category": "tu-bolsillo",
+   "format": "Guía",
+   "date": "2026-12-10",
+   "readMin": 5,
+   "featured": "",
+   "author": "redaccion",
+   "image": "wm-hospital-fachada-dic",
+   "imageAlt": "Fachada de vidrio de un hospital privado",
+   "imageCaption": "Hospital privado en la Ciudad de México (imagen de archivo). Foto: AnaidZP / Wikimedia Commons, CC0.",
+   "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Fachada_HA_Pedregal_(5).jpg",
+   "tags": [
+    "Seguros",
+    "Salud",
+    "Condusef",
+    "Senado",
+    "Gastos médicos"
+   ],
+   "source": {
+    "name": "Bloomberg Línea",
+    "url": "https://www.bloomberglinea.com/latinoamerica/mexico/seguros-de-gastos-medicos-mayores-que-cambiaria-para-los-asegurados-con-la-reforma-del-senado/"
+   },
+   "also": [],
+   "body": [
+    {
+     "t": "p",
+     "x": "El Senado aprobó el miércoles una reforma que toca cinco leyes y cambia las reglas de los seguros de gastos médicos. Pasó por unanimidad en lo general —120 votos— y con 80 a favor y 34 en contra en lo particular. Todavía no entra en vigor: regresó a la Cámara de Diputados."
+    },
+    {
+     "t": "h2",
+     "x": "En cifras"
+    },
+    {
+     "t": "p",
+     "x": "Lo que gana el asegurado: podrá cambiar de compañía sin perder su antigüedad, y pedir modificaciones a las condiciones de su póliza a partir de los 60 años. Se crea la figura del contralor médico y la defensa de los usuarios pasa de la Profeco a la Condusef."
+    },
+    {
+     "t": "p",
+     "x": "Se añade una Gestión Especial por Urgencia Médica: si la vida o un órgano están en riesgo y la aseguradora no notifica medidas en cuatro horas ni resuelve en 24, la Condusef puede intervenir."
+    },
+    {
+     "t": "p",
+     "x": "Lo que pierde: quien elija médico u hospital fuera de la red de su aseguradora tendrá que pagar la diferencia entre el costo real y el monto del tabulador contratado."
+    },
+    {
+     "t": "h2",
+     "x": "Lo que hay detrás"
+    },
+    {
+     "t": "p",
+     "x": "La reforma nació de las quejas por los aumentos de 2026. La presidenta Claudia Sheinbaum contó este jueves que las aseguradoras atribuyeron las alzas a un cambio en el tratamiento fiscal del IVA: «se demostró que no, que incluso era en algunos casos hasta el doble»."
+    },
+    {
+     "t": "p",
+     "x": "El dictamen no contempla un tope porcentual a los incrementos anuales de las pólizas, que era justo el reclamo original."
+    },
+    {
+     "t": "h2",
+     "x": "La otra cara de la moneda"
+    },
+    {
+     "t": "p",
+     "x": "La Asociación Mexicana de Instituciones de Seguros advirtió el 5 de diciembre que la versión aprobada por Diputados podría encarecer las primas más de 50% y dejar sin cobertura a por lo menos 2.3 millones de personas. Calcula que el costo de los siniestros subiría entre 24% y 52%, con una inflación médica proyectada de 14.8% para 2026 y alzas de entre 30% y 140% en las tarifas de varias especialidades."
+    },
+    {
+     "t": "p",
+     "x": "Es el riesgo clásico de este tipo de reformas: proteger mejor a quien tiene seguro puede encarecerlo para todos y empujar a los que apenas lo sostienen a quedarse sin él. Quién tiene razón se sabrá en el precio de las renovaciones."
+    },
+    {
+     "t": "h2",
+     "x": "Cómo afecta a tu bolsillo"
+    },
+    {
+     "t": "p",
+     "x": "Mientras tanto, dos cosas que sí puedes hacer ahora: revisa en tu póliza qué hospitales están dentro de la red, porque ahí es donde se decide cuánto pagas de tu bolsa, y guarda el aviso de renovación con el porcentaje de aumento, que es la prueba si quieres reclamar."
+    },
+    {
+     "t": "p",
+     "x": "Sheinbaum anunció además una mesa de trabajo con aseguradoras, hospitales privados, farmacéuticas y médicos, con las secretarías de Salud y Hacienda, buscando un acuerdo voluntario parecido al PACIC. De ahí puede salir más alivio que de la propia ley."
+    }
+   ]
+  },
+  {
+   "slug": "pemex-pierde-dinero-con-petroleo-caro-exportaciones",
+   "title": "Pemex pierde dinero mientras el petróleo está caro: la cuenta de refinar en casa",
+   "dek": "Reportó 573 millones de dólares de pérdida en el trimestre y dejó de ganar 7,300 millones por quedarse el crudo en el país en lugar de exportarlo.",
+   "category": "economia",
+   "format": "Análisis",
+   "date": "2026-12-10",
+   "readMin": 5,
+   "featured": "",
+   "author": "redaccion",
+   "image": "wm-dos-bocas-mecheros-dic",
+   "imageAlt": "Mecheros encendidos de una refinería de noche",
+   "imageCaption": "Mecheros de la refinería de Dos Bocas, Tabasco. Foto: ProtoplasmaKid / Wikimedia Commons, CC BY-SA 4.0.",
+   "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Mecheros_en_Refinería_de_Dos_Bocas,_Tabasco.JPG",
+   "tags": [
+    "Pemex",
+    "Petróleo",
+    "Gasolina",
+    "Finanzas públicas",
+    "Energía"
+   ],
+   "source": {
+    "name": "Bloomberg Línea",
+    "url": "https://www.bloomberglinea.com/latinoamerica/mexico/como-pemex-se-las-arregla-para-perder-dinero-en-medio-del-repunte-de-precios-del-petroleo/"
+   },
+   "also": [],
+   "body": [
+    {
+     "t": "p",
+     "x": "Mientras ExxonMobil y Shell reportaban ganancias extraordinarias por el petróleo caro, Pemex informó una pérdida de 573 millones de dólares en el tercer trimestre. No es un accidente contable: es el resultado de una decisión de política pública."
+    },
+    {
+     "t": "h2",
+     "x": "En cifras"
+    },
+    {
+     "t": "p",
+     "x": "Las exportaciones de crudo de Pemex cayeron 46% desde el inicio del sexenio hasta julio, a unos 450,000 barriles diarios. Para agosto, cuando el crudo superaba los 94 dólares por barril, habían tocado un mínimo histórico de cerca de 276,000 barriles diarios."
+    },
+    {
+     "t": "p",
+     "x": "Según el cálculo de Jorge Cano, de México Evalúa, la empresa dejó de percibir 145,000 millones de pesos —unos 7,300 millones de dólares— en ganancias potenciales este año por refinar en el país en lugar de exportar."
+    },
+    {
+     "t": "p",
+     "x": "El gobierno le ha entregado unos 14,000 millones de dólares este año para mantenerla solvente, cifra cercana al presupuesto anual de seguridad y defensa. Desde 2018 el apoyo suma unos 130,000 millones."
+    },
+    {
+     "t": "h2",
+     "x": "Lo que hay detrás"
+    },
+    {
+     "t": "p",
+     "x": "«En el agregado a Pemex como empresa, le sale más rentable exportar que refinar», explicó Cano. Cuando refina en México en lugar de vender afuera, «ahí se destruye valor»."
+    },
+    {
+     "t": "p",
+     "x": "La contraparte la puso la secretaria de Energía, Luz Elena González, ante el Senado: «el precio de los productos energéticos no se incrementó en este país en esta crisis, y eso es gracias a Petróleos Mexicanos»."
+    },
+    {
+     "t": "p",
+     "x": "Las dos cosas son ciertas, y ahí está el nudo. Pemex funciona como herramienta de política económica —contener el precio de la gasolina— y no como empresa que busca utilidad. El costo de esa decisión no aparece en el surtidor; aparece en el balance de la petrolera y en el déficit público."
+    },
+    {
+     "t": "h2",
+     "x": "Cómo afecta a tu bolsillo"
+    },
+    {
+     "t": "p",
+     "x": "Del lado bueno: la gasolina en México se mantuvo estable este año mientras en Estados Unidos subió 18% y en Brasil casi 5%. Si cargas tanque cada semana, ese es dinero que no saliste de tu bolsa."
+    },
+    {
+     "t": "p",
+     "x": "Del lado malo: el apoyo a Pemex ayudó a casi duplicar el déficit presupuestario y empujó los bonos soberanos de México hacia el grado especulativo. Eso encarece lo que el país paga por endeudarse, y termina compitiendo con el gasto en salud o educación."
+    },
+    {
+     "t": "h2",
+     "x": "Impacto en México"
+    },
+    {
+     "t": "p",
+     "x": "El contraste con Brasil es incómodo: Petrobras aumentó sus exportaciones 21% anual en el tercer trimestre y registró su segunda mayor ganancia trimestral en tres años. La soberanía energética avanzó —70% de los combustibles ya se refina en México, contra 35% al inicio del sexenio—, pero se está pagando con la rentabilidad de la empresa que la sostiene."
+    }
+   ]
+  },
+  {
+   "slug": "santander-mexico-crecimiento-2027-inversion-2000-millones",
+   "title": "Santander México apuesta 2,000 millones de dólares y ve un crecimiento de 2% en 2027",
+   "dek": "El banco extendió su programa de inversión hasta 2028. Su cartera de crédito superó por primera vez el billón de pesos.",
+   "category": "negocios",
+   "format": "Noticia",
+   "date": "2026-12-10",
+   "readMin": 4,
+   "featured": "",
+   "author": "redaccion",
+   "image": "wm-reforma-skyline-dic",
+   "imageAlt": "Rascacielos del distrito financiero de la Ciudad de México",
+   "imageCaption": "Paseo de la Reforma, distrito financiero de la Ciudad de México. Foto: JavierDo / Wikimedia Commons, CC BY-SA 3.0.",
+   "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Skyline_Paseo_de_la_Reforma_-_panoramio.jpg",
+   "tags": [
+    "Santander",
+    "Banca",
+    "Inversión",
+    "Crecimiento",
+    "Openbank"
+   ],
+   "source": {
+    "name": "Bloomberg Línea",
+    "url": "https://www.bloomberglinea.com/latinoamerica/mexico/santander-mexico-ve-un-crecimiento-de-2-en-2027-y-sigue-con-su-inversion-de-us2000-millones/"
+   },
+   "also": [],
+   "body": [
+    {
+     "t": "p",
+     "x": "Santander México mantiene su programa de inversión de 2,000 millones de dólares en el país y prevé que la economía mexicana crezca 2% en 2027. Lo dijo su director general, Felipe García Ascencio, en un encuentro con medios."
+    },
+    {
+     "t": "h2",
+     "x": "En cifras"
+    },
+    {
+     "t": "p",
+     "x": "El programa lo anunció Ana Botín en febrero de 2025 para el periodo 2025-2027; ahora concluirá en 2028. El banco no explicó la razón del cambio de plazo."
+    },
+    {
+     "t": "p",
+     "x": "El destino: las operaciones del banco en el país, el banco digital Openbank, la plataforma de pagos Getnet y la mejora de inmuebles. Openbank ya superó 1.6 millones de clientes en México, y el grupo suma 9 millones de clientes totalmente digitales, con 76% de sus ventas de productos por canales digitales."
+    },
+    {
+     "t": "p",
+     "x": "Durante 2026 su cartera de crédito total superó por primera vez el billón de pesos. Alonso Cervera, director general adjunto de Estudios, estimó el crecimiento de la economía en 1.9% al cierre de 2026."
+    },
+    {
+     "t": "h2",
+     "x": "Lo que hay detrás"
+    },
+    {
+     "t": "p",
+     "x": "El pronóstico coincide con el consenso: los analistas encuestados por Banxico en noviembre esperan 1.9% para 2026 y 2% para 2027, y S&P Global Ratings —que el 9 de diciembre mantuvo la calificación soberana de México en BBB con perspectiva negativa— proyecta 1.8% este año y 2% anual en promedio entre 2027 y 2029."
+    },
+    {
+     "t": "p",
+     "x": "El dato más revelador de la encuesta de Banxico no es el del PIB. La proporción de analistas que considera que es buen momento para invertir en México subió de 13% a 21% entre octubre y noviembre, y la que lo ve como mal momento bajó de 39% a 29%. Pero 50% sigue sin tener certeza."
+    },
+    {
+     "t": "p",
+     "x": "Los obstáculos que identifican: problemas de gobernanza (38%), condiciones externas (31%) y condiciones económicas internas (20%)."
+    },
+    {
+     "t": "h2",
+     "x": "¿Un impulso o un reto?"
+    },
+    {
+     "t": "p",
+     "x": "Que un banco extranjero sostenga una inversión de 2,000 millones de dólares en un año flojo es una señal de confianza real, no retórica. Pero conviene leer el matiz: el plazo se estiró un año, el crecimiento proyectado es de apenas 2% y la mitad de los analistas no sabe si es buen momento para invertir. La apuesta es por la bancarización y lo digital, no por un auge económico."
+    },
+    {
+     "t": "h2",
+     "x": "Impacto en Yucatán"
+    },
+    {
+     "t": "p",
+     "x": "La parte de esta apuesta que más se nota en el sureste es la digital. Openbank y Getnet llegan donde no hay sucursal, y en una región donde buena parte del comercio sigue operando en efectivo, el crecimiento bancario de los próximos años va a venir más de un teléfono que de una ventanilla."
+    }
+   ]
+  },
+  {
+   "slug": "trump-extiende-tregua-comercial-china-g20",
+   "title": "Trump anuncia que extenderá la tregua comercial con China",
+   "dek": "El acuerdo vencía el 10 de enero. «Lo ampliaremos, lo haremos mejor», dijo antes de reunirse con Xi Jinping en el G20 de Miami.",
+   "category": "mundo",
+   "format": "Noticia",
+   "date": "2026-12-10",
+   "readMin": 4,
+   "featured": "",
+   "author": "redaccion",
+   "image": "wm-yangshan-contenedores-dic",
+   "imageAlt": "Grúas y contenedores en un puerto de aguas profundas",
+   "imageCaption": "Puerto de Yangshan, en Shanghái. Foto: Reb42 / Wikimedia Commons, CC BY 3.0.",
+   "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Yangshan-Port-Containers.jpg",
+   "tags": [
+    "Trump",
+    "China",
+    "Aranceles",
+    "Comercio",
+    "G20"
+   ],
+   "source": {
+    "name": "Bloomberg Línea",
+    "url": "https://www.bloomberglinea.com/mundo/estados-unidos/donald-trump-dice-que-eeuu-extendera-su-tregua-comercial-con-china/"
+   },
+   "also": [],
+   "body": [
+    {
+     "t": "p",
+     "x": "Estados Unidos prorrogará la tregua comercial con China que vence el próximo mes. Lo anunció el presidente Donald Trump a periodistas en la Casa Blanca, antes de reunirse con Xi Jinping en la cumbre del G20 en Miami. «Lo ampliaremos. Lo haremos mejor», dijo."
+    },
+    {
+     "t": "h2",
+     "x": "En cifras"
+    },
+    {
+     "t": "p",
+     "x": "No precisó por cuánto tiempo ni dio detalles, más allá de anticipar que China «va a comprar mucha más soja». La embajada china en Washington no respondió de inmediato."
+    },
+    {
+     "t": "p",
+     "x": "La tregua nació en la reunión entre Trump y Xi en Corea del Sur el año pasado: Estados Unidos redujo aranceles a las importaciones chinas a cambio de que Pekín flexibilizara el suministro de tierras raras y aumentara sus compras agrícolas. En septiembre ambos países la prorrogaron hasta el 10 de enero."
+    },
+    {
+     "t": "p",
+     "x": "Después de la cumbre en Washington publicaron además un plan para reducir aranceles sobre bienes por 30,000 millones de dólares de cada lado: juguetes, utensilios de cocina y artículos para el hogar chinos; productos agrícolas, carbón y equipo médico estadounidenses."
+    },
+    {
+     "t": "h2",
+     "x": "La otra cara de la moneda"
+    },
+    {
+     "t": "p",
+     "x": "La tregua convive con lo contrario. El mes pasado Washington anunció nuevos aranceles a productos chinos por supuesta sobrecapacidad de producción, y advirtió que la tasa podría duplicarse. Un anuncio verbal sin plazo ni letra chica no cancela eso."
+    },
+    {
+     "t": "h2",
+     "x": "Impacto en México"
+    },
+    {
+     "t": "p",
+     "x": "Para México el efecto es indirecto pero real. Cada acuerdo que baja la tensión entre Washington y Pekín le quita urgencia al argumento de acercar las cadenas de producción a Norteamérica, que es la base del caso para el nearshoring. Y cada arancel nuevo a China la devuelve."
+    },
+    {
+     "t": "p",
+     "x": "La cita que conviene seguir es otra: la misma cumbre del G20 donde Trump ve a Xi es donde se reunirán Sheinbaum y Trump, con la revisión del T-MEC de fondo y la posibilidad de un anuncio comercial."
+    }
+   ]
+  },
+  {
    "slug": "inflacion-mexico-noviembre-2026-luz-jitomate-banxico",
    "title": "La luz subió 20.7% y el jitomate 41%: así se movió la inflación en noviembre",
    "dek": "El índice general llegó a 3.88% anual. El fin de los subsidios eléctricos de verano y las heladas en el campo explican casi todo el salto.",
@@ -82,7 +667,7 @@
    "format": "Análisis",
    "date": "2026-12-09",
    "readMin": 5,
-   "featured": "hero",
+   "featured": "",
    "author": "redaccion",
    "image": "wm-verduras-tepoztlan",
    "imageAlt": "Puesto de frutas y verduras en un mercado mexicano",
@@ -180,7 +765,7 @@
    "format": "Análisis",
    "date": "2026-12-09",
    "readMin": 4,
-   "featured": "side",
+   "featured": "",
    "author": "redaccion",
    "image": "wm-aduana-camion",
    "imageAlt": "Agente aduanal dirigiendo un camión de carga en una terminal de contenedores",
@@ -15755,32 +16340,62 @@
    "format": "Noticia"
   }
  ],
- "version": "2026-12-09",
+ "version": "2026-12-10",
  "indicators": {
-  "date": "9 dic 2026",
+  "date": "10 dic 2026",
   "items": [
+   [
+    "Tasa Fed",
+    "4.00-4.25%",
+    "subió 25 pb el 9 de diciembre",
+    "+25 pb"
+   ],
+   [
+    "Inflación EE.UU.",
+    "3.7%",
+    "anual, noviembre",
+    ""
+   ],
+   [
+    "Inflación subyacente EE.UU.",
+    "2.9%",
+    "anual",
+    ""
+   ],
+   [
+    "S&P 500",
+    "-2.91%",
+    "jueves 10 de diciembre",
+    "-2.91%"
+   ],
+   [
+    "Dow Jones",
+    "-3.13%",
+    "casi 1,600 puntos",
+    "-3.13%"
+   ],
+   [
+    "Nvidia",
+    "-47%",
+    "desde el 6 de octubre",
+    "-47%"
+   ],
+   [
+    "Bono EE.UU. 10 años",
+    "4.93%",
+    "rendimiento",
+    ""
+   ],
+   [
+    "Dólar",
+    "máximo desde abr 2025",
+    "índice Bloomberg Dollar Spot",
+    ""
+   ],
    [
     "Inflación México",
     "3.88%",
     "noviembre, anual",
-    "+0.13 pp"
-   ],
-   [
-    "Inflación subyacente",
-    "3.65%",
-    "anual",
-    "-0.15 pp"
-   ],
-   [
-    "Tarifas eléctricas",
-    "+20.74%",
-    "mensual, noviembre",
-    ""
-   ],
-   [
-    "Jitomate",
-    "+41.39%",
-    "mensual, noviembre",
     ""
    ],
    [
@@ -15790,46 +16405,16 @@
     ""
    ],
    [
-    "Tasa Fed",
-    "4.00-4.25%",
-    "esperada hoy",
-    "+25 pb"
-   ],
-   [
-    "Aguinaldo",
-    "15 días",
-    "mínimo, antes del 20 dic",
+    "OPA por Axtel",
+    "$4.00",
+    "por CPO, hasta el 7 de enero",
     ""
    ],
    [
-    "Multa sin aguinaldo",
-    "hasta $586,550",
-    "por trabajador",
+    "Pemex",
+    "-US$573 millones",
+    "pérdida del 3T",
     ""
-   ],
-   [
-    "Equifax-Círculo de Crédito",
-    "US$750 millones",
-    "valor de empresa",
-    ""
-   ],
-   [
-    "Dólar cierre 2026",
-    "$19.25",
-    "pronóstico Citi",
-    ""
-   ],
-   [
-    "Spotify",
-    "-400 empleos",
-    "5% de la plantilla",
-    ""
-   ],
-   [
-    "Salario mínimo 2027",
-    "$348.12",
-    "desde el 1 de enero",
-    "+10.5%"
    ]
   ]
  },
