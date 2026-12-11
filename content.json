@@ -75,6 +75,525 @@
  ],
  "articles": [
   {
+   "slug": "dolar-rompe-20-pesos-fed-pronosticos-2027",
+   "title": "El dólar rompió los 20 pesos: por qué pasó y en cuánto lo ven los analistas",
+   "dek": "Tocó 20.085 el jueves, su nivel más alto en 52 semanas. El diferencial de tasas con Estados Unidos quedó en un mínimo histórico de 200 puntos base.",
+   "category": "tu-bolsillo",
+   "format": "Análisis",
+   "date": "2026-12-11",
+   "readMin": 5,
+   "featured": "hero",
+   "author": "redaccion",
+   "image": "wm-pizarra-dolar-dic",
+   "imageAlt": "Tablero electrónico con tipos de cambio de varias monedas",
+   "imageCaption": "Tablero de tipos de cambio (imagen de archivo). Foto: Dvortygirl / Wikimedia Commons, CC BY-SA 4.0.",
+   "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Exchange_rates_sign.jpg",
+   "tags": [
+    "Dólar",
+    "Peso mexicano",
+    "Banxico",
+    "Fed",
+    "Tipo de cambio"
+   ],
+   "source": {
+    "name": "Bloomberg Línea",
+    "url": "https://www.bloomberglinea.com/latinoamerica/mexico/dolar-en-mexico-rompe-los-mxn20-tras-la-fed-cuanto-costaria-al-cierre-de-2026-y-en-2027/"
+   },
+   "also": [],
+   "body": [
+    {
+     "t": "p",
+     "x": "El dólar superó los 20 pesos. El jueves tocó un máximo de 20.085, su nivel más alto en 52 semanas, y cerró la jornada en 20.0148 según Banxico. Este viernes retrocedió a 19.92, una baja de 0.45%."
+    },
+    {
+     "t": "h2",
+     "x": "Lo que hay detrás"
+    },
+    {
+     "t": "p",
+     "x": "La causa es aritmética. La Fed subió su tasa 25 puntos base el 9 de diciembre, a un rango de 4% a 4.25%, mientras Banxico la había recortado en noviembre a 6.25%. Las dos decisiones juntas estrecharon el diferencial de tasas entre México y Estados Unidos a un rango de 200 a 225 puntos base."
+    },
+    {
+     "t": "p",
+     "x": "Gabriela Siller, de Banco Base, lo explicó así: el diferencial está en un mínimo histórico de 200 puntos base, y eso reduce los incentivos para el carry trade, la estrategia de endeudarse donde las tasas son bajas para invertir donde pagan más. México llevaba años siendo ese destino."
+    },
+    {
+     "t": "p",
+     "x": "Hay un factor adicional que señalaron los analistas de Monex: tras conocerse la inflación estadounidense y las proyecciones del propio banco central, creció el apetito por activos en dólares. La Fed subió de 4.1% a 4.6% la mediana de su proyección de tasa para el cierre de 2027, lo que apunta a dos alzas más el próximo año."
+    },
+    {
+     "t": "h2",
+     "x": "En cifras"
+    },
+    {
+     "t": "p",
+     "x": "Los pronósticos se quedaron cortos. La mediana de la Encuesta Citi para el cierre de 2026 subió de 18.67 a 19.25 pesos en apenas dos semanas, y aun así el mercado ya la rebasó. Para el cierre de 2027, Citi anticipa 19.50 con un rango de 18 a 21 pesos, y los analistas de Banxico ven 19.13."
+    },
+    {
+     "t": "p",
+     "x": "Las dos encuestas se publicaron antes del alza de la Fed, así que esos números ya nacieron viejos."
+    },
+    {
+     "t": "h2",
+     "x": "Cómo afecta a tu bolsillo"
+    },
+    {
+     "t": "p",
+     "x": "La fecha que viene es el 17 de diciembre: Banxico anuncia su última decisión del año, ocho días después de la Fed. El consenso espera que mantenga la tasa en 6.25%."
+    },
+    {
+     "t": "p",
+     "x": "Lo práctico, de aquí a entonces: si tienes un pago en dólares en enero —una suscripción, un proveedor, un viaje— conviene no dejarlo todo expuesto a un solo día de tipo de cambio. Y si guardas dólares, recuerda que un máximo de 52 semanas también es el punto donde más gente decide vender."
+    },
+    {
+     "t": "h2",
+     "x": "Impacto en Yucatán"
+    },
+    {
+     "t": "p",
+     "x": "Para quien recibe remesas o cobra en dólares, cada peso de depreciación es ingreso extra medido en pesos. Para los importadores de Mérida y para el turismo que paga servicios en dólares, es lo contrario. La diferencia entre un negocio y otro está en qué lado de esa moneda cobra."
+    }
+   ]
+  },
+  {
+   "slug": "oracle-cae-70-por-ciento-apuesta-ia-openai",
+   "title": "Oracle se desploma 70%: la factura de apostarlo todo a la inteligencia artificial",
+   "dek": "Es su peor caída desde la burbuja de las puntocom. El contrato de 300,000 millones de dólares con OpenAI, que iba a ser su gran activo, hoy es su mayor duda.",
+   "category": "mercados",
+   "format": "Análisis",
+   "date": "2026-12-11",
+   "readMin": 5,
+   "featured": "side",
+   "author": "redaccion",
+   "image": "wm-centro-datos",
+   "imageAlt": "Filas de racks de servidores en un centro de datos",
+   "imageCaption": "Racks de servidores en un centro de datos. Foto: PiDatacenters / Wikimedia Commons, CC BY-SA 4.0.",
+   "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Racks_Amravati_Data_Center.jpg",
+   "tags": [
+    "Oracle",
+    "OpenAI",
+    "Inteligencia artificial",
+    "Wall Street",
+    "Deuda"
+   ],
+   "source": {
+    "name": "Bloomberg Línea",
+    "url": "https://www.bloomberglinea.com/mercados/la-impactante-caida-de-oracle-70-en-sus-acciones-que-tiene-que-ver-la-ia-en-el-derrumbe/"
+   },
+   "also": [],
+   "body": [
+    {
+     "t": "p",
+     "x": "Las acciones de Oracle acumulan una caída cercana al 70% desde sus máximos de septiembre de 2025. Es el mayor desplome de la empresa desde el estallido de la burbuja de las puntocom, y la tercera peor caída de su historia en bolsa desde que salió a cotizar en 1986."
+    },
+    {
+     "t": "h2",
+     "x": "En cifras"
+    },
+    {
+     "t": "p",
+     "x": "Las dos anteriores fueron peores: 80.9% en 1990 y 84.2% entre septiembre de 2000 y junio de 2002. Solo entre el 15 de octubre y el 9 de diciembre la acción perdió 26.1%."
+    },
+    {
+     "t": "p",
+     "x": "El contrato que explica buena parte de la historia es el que firmó con OpenAI para suministrarle capacidad de cómputo durante cinco años, por cerca de 300,000 millones de dólares. Ese acuerdo representa alrededor de 45% de los ingresos futuros que Oracle tenía comprometidos al cierre de agosto."
+    },
+    {
+     "t": "h2",
+     "x": "Lo que hay detrás"
+    },
+    {
+     "t": "p",
+     "x": "El problema no es la demanda, es cómo se paga. Felipe Oyarzún, analista de XTB Latam, señala tres factores: el endeudamiento, el flujo de caja negativo y la dependencia de OpenAI para rentabilizar esas inversiones."
+    },
+    {
+     "t": "p",
+     "x": "Las dudas se dispararon cuando se supo que los ingresos anualizados de OpenAI se habrían estancado en unos 50,000 millones de dólares, cerca de 20% por debajo de sus propias proyecciones. La acción de Oracle cayó 9.4% ese día."
+    },
+    {
+     "t": "p",
+     "x": "El mercado de deuda cuenta la misma historia: el costo de asegurarse contra un impago de Oracle a cinco años subió de 302 a 391.5 puntos base entre octubre y el 4 de diciembre."
+    },
+    {
+     "t": "p",
+     "x": "El contraste es brutal. En su trimestre anterior, Oracle creció 30% en ingresos y 121% en su negocio de nube, con un flujo de caja libre negativo de 5,000 millones de dólares. La empresa proyecta volver a flujo positivo en la segunda mitad de su año fiscal 2028."
+    },
+    {
+     "t": "h2",
+     "x": "La otra cara de la moneda"
+    },
+    {
+     "t": "p",
+     "x": "Hay una lectura menos dramática: Oracle no tiene un problema de clientes, tiene un problema de calendario. Está pagando hoy, con deuda, una infraestructura que cobrará durante cinco años. Si OpenAI cumple, la apuesta funciona. El 14 de diciembre presenta resultados y ahí se verá si el crecimiento empieza a compensar la inversión."
+    },
+    {
+     "t": "h2",
+     "x": "Cómo afecta a tu bolsillo"
+    },
+    {
+     "t": "p",
+     "x": "Lo que importa aquí no es Oracle, es el patrón. Las empresas que están financiando la infraestructura de la inteligencia artificial con deuda son las mismas que pesan en los índices donde está invertido el ahorro para el retiro de medio mundo. Esta semana, esa factura se empezó a cobrar."
+    }
+   ]
+  },
+  {
+   "slug": "prima-vacacional-mexico-como-se-calcula-cuanto-te-toca",
+   "title": "Prima vacacional: cómo saber cuánto te toca y hasta cuándo puedes reclamarla",
+   "dek": "Es 25% del salario de tus días de vacaciones, como mínimo. Con 12 días y un sueldo de 500 pesos diarios, son 1,500 pesos.",
+   "category": "tu-bolsillo",
+   "format": "Guía",
+   "date": "2026-12-11",
+   "readMin": 4,
+   "featured": "",
+   "author": "redaccion",
+   "image": "wm-progreso-puerto-dic",
+   "imageAlt": "Vista aérea del puerto de Progreso, Yucatán",
+   "imageCaption": "Puerto de Altura de Progreso, Yucatán, en 2017. Foto: Presidencia de la República Mexicana / Wikimedia Commons, CC BY 2.0.",
+   "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Puerto_de_Altura_de_Progreso_Yucatán_Mayo_de_2017.jpg",
+   "tags": [
+    "Prima vacacional",
+    "Vacaciones",
+    "Ley Federal del Trabajo",
+    "ISR",
+    "Profedet"
+   ],
+   "source": {
+    "name": "Bloomberg Línea",
+    "url": "https://www.bloomberglinea.com/latinoamerica/mexico/prima-vacacional-en-mexico-cuanto-deben-pagarte-segun-tus-dias-de-vacaciones-y-como-calcularla/"
+   },
+   "also": [],
+   "body": [
+    {
+     "t": "p",
+     "x": "Diciembre es cuando la mayoría toma vacaciones, y con ellas llega una prestación que muchos cobran sin revisar: la prima vacacional. El artículo 80 de la Ley Federal del Trabajo obliga a pagarla y fija su mínimo."
+    },
+    {
+     "t": "h2",
+     "x": "En cifras"
+    },
+    {
+     "t": "p",
+     "x": "La fórmula es simple: salario diario × días de vacaciones × 0.25. Ese 25% es el piso legal; tu contrato puede dar más, nunca menos. Y es dinero adicional al salario que de todos modos cobras durante los días de descanso."
+    },
+    {
+     "t": "p",
+     "x": "Los días dependen de tu antigüedad. Desde la reforma, el primer año son 12 días laborables, y suben dos por cada año hasta llegar a 20. A partir del sexto año el aumento es de dos días por cada cinco años de antigüedad."
+    },
+    {
+     "t": "p",
+     "x": "Con un salario de 500 pesos diarios y 12 días de vacaciones, la prima mínima es de 1,500 pesos. Con 20 días, 2,500."
+    },
+    {
+     "t": "h2",
+     "x": "Lo que hay detrás"
+    },
+    {
+     "t": "p",
+     "x": "Hay una exención fiscal que conviene conocer: el artículo 93 de la Ley del ISR exime del impuesto la prima vacacional hasta por el equivalente a 15 UMA. Con el valor diario de 117.31 pesos vigente desde febrero, eso son 1,759.65 pesos libres de ISR al año. Lo que exceda sí paga impuesto."
+    },
+    {
+     "t": "p",
+     "x": "La ley no fija fecha de pago. Depende del contrato o de la política de la empresa, y suele coincidir con el inicio de tus vacaciones. Lo que sí fija el artículo 81 es que el patrón debe darte las vacaciones dentro de los seis meses siguientes a cada aniversario laboral, y entregarte cada año una constancia con tu antigüedad, el periodo que te toca y cuándo lo disfrutarás."
+    },
+    {
+     "t": "h2",
+     "x": "Cómo afecta a tu bolsillo"
+    },
+    {
+     "t": "p",
+     "x": "Tres cosas prácticas. Tienes un año para reclamar la prima, contado desde el día siguiente a que venza ese plazo de seis meses. Las vacaciones no se pueden cambiar por dinero mientras sigas trabajando ahí; solo si la relación termina antes del año se paga la parte proporcional. Y la Profedet asesora gratis si tu patrón no cumple."
+    },
+    {
+     "t": "p",
+     "x": "Si en tu trabajo nunca has visto esa constancia anual de antigüedad, ese es el primer papel que conviene pedir: de ahí sale el cálculo de todo lo demás."
+    }
+   ]
+  },
+  {
+   "slug": "petroleo-brent-cae-debajo-85-dolares-aversion-riesgo",
+   "title": "El Brent perfora los 85 dólares por primera vez desde agosto",
+   "dek": "Cayó hasta 6.1% arrastrado por la huida del riesgo en los mercados, pese a los ataques a buques petroleros en Medio Oriente.",
+   "category": "mercados",
+   "format": "Noticia",
+   "date": "2026-12-11",
+   "readMin": 4,
+   "featured": "",
+   "author": "redaccion",
+   "image": "wm-cantarell-dic",
+   "imageAlt": "Plataformas petroleras con quemadores encendidos en el mar",
+   "imageCaption": "Plataformas del complejo Cantarell, en la Sonda de Campeche (imagen de archivo). Foto: Anubis-mx / Wikimedia Commons, CC BY-SA 4.0.",
+   "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Cantarell_2.jpg",
+   "tags": [
+    "Petróleo",
+    "Brent",
+    "Pemex",
+    "Materias primas",
+    "Medio Oriente"
+   ],
+   "source": {
+    "name": "Bloomberg Línea",
+    "url": "https://www.bloomberglinea.com/mercados/petroleo-brent-cae-hasta-61-y-perfora-los-us85-por-barril-por-primera-vez-desde-agosto/"
+   },
+   "also": [],
+   "body": [
+    {
+     "t": "p",
+     "x": "El petróleo Brent cayó por debajo de los 85 dólares por barril por primera vez desde agosto. Los futuros perdieron hasta 6.1% en Londres este viernes."
+    },
+    {
+     "t": "h2",
+     "x": "Lo que hay detrás"
+    },
+    {
+     "t": "p",
+     "x": "Lo llamativo es que ocurre a pesar de la escalada de ataques contra buques petroleros en Medio Oriente, que en otro momento habría disparado el precio. El Comando Central de Estados Unidos informó esta semana que se están exportando volúmenes récord de crudo del Golfo Pérsico pese a los ataques de Irán."
+    },
+    {
+     "t": "p",
+     "x": "Lo que pesó más fue el ánimo de los mercados: la caída de las bolsas por las dudas sobre la inteligencia artificial y la expectativa de más alzas de tasas de la Fed arrastraron también a las materias primas."
+    },
+    {
+     "t": "h2",
+     "x": "Impacto en México"
+    },
+    {
+     "t": "p",
+     "x": "Para las finanzas públicas mexicanas, un crudo más barato aprieta justo donde ya dolía. El presupuesto de 2027 se construyó con un supuesto de precio para la mezcla mexicana, y cada dólar por debajo de ese supuesto es ingreso que no llega."
+    },
+    {
+     "t": "p",
+     "x": "A eso se suma lo que reportamos ayer: Pemex pierde dinero incluso con el petróleo caro, porque exporta menos para refinar en el país. Si ahora el precio baja, se achica el valor de lo poco que sí exporta."
+    },
+    {
+     "t": "h2",
+     "x": "Cómo afecta a tu bolsillo"
+    },
+    {
+     "t": "p",
+     "x": "En el surtidor no lo vas a notar pronto. El precio de la gasolina en México está contenido por estímulos fiscales y por el acuerdo de precios, así que no sube ni baja al ritmo del barril. Donde sí se nota un crudo barato es en el boleto de avión y en el costo del transporte de carga, que tarda semanas en reflejarse."
+    },
+    {
+     "t": "h2",
+     "x": "La otra cara de la moneda"
+    },
+    {
+     "t": "p",
+     "x": "Un petróleo más barato es malo para Pemex y bueno para casi todo lo demás: abarata el transporte, quita presión a la inflación y le da margen a los bancos centrales. Para una economía que importa gasolina y exporta manufactura, la cuenta neta no es tan mala como suena."
+    }
+   ]
+  },
+  {
+   "slug": "netflix-gana-derechos-mundiales-2030-2034-eeuu",
+   "title": "Netflix se queda con los Mundiales de 2030 y 2034 en Estados Unidos",
+   "dek": "Superó a Fox y a Amazon en la puja. Ya tenía los Mundiales femeninos de 2027 y 2031, y acaba de ampliar su oferta de partidos de la NFL.",
+   "category": "negocios",
+   "format": "Noticia",
+   "date": "2026-12-11",
+   "readMin": 3,
+   "featured": "",
+   "author": "redaccion",
+   "image": "wm-netflix-control-dic",
+   "imageAlt": "Control remoto de televisión con botones de plataformas de streaming",
+   "imageCaption": "Control remoto con accesos directos a plataformas de streaming. Foto: Flickr Stock Catalog / Wikimedia Commons, CC BY 2.0.",
+   "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Netflix_button_remote_(40062279010).jpg",
+   "tags": [
+    "Netflix",
+    "Streaming",
+    "Mundial",
+    "Derechos de transmisión",
+    "FIFA"
+   ],
+   "source": {
+    "name": "Bloomberg Línea",
+    "url": "https://www.bloomberglinea.com/negocios/netflix-gana-la-puja-por-derechos-de-transmision-de-los-mundiales-masculinos-de-2030-y-2034-en-eeuu/"
+   },
+   "also": [],
+   "body": [
+    {
+     "t": "p",
+     "x": "Netflix ganó la puja por los derechos de transmisión en Estados Unidos de las Copas Mundiales masculinas de la FIFA de 2030 y 2034, según una persona familiarizada con la licitación. Superó a competidores como Fox y Amazon. Las condiciones no se conocieron de inmediato."
+    },
+    {
+     "t": "h2",
+     "x": "Lo que hay detrás"
+    },
+    {
+     "t": "p",
+     "x": "No es un movimiento aislado. Netflix ya anunció que transmitirá los Mundiales femeninos de 2027 y 2031, amplió recientemente su oferta de partidos de la NFL y ha transmitido el Home Run Derby de las Grandes Ligas, lucha libre de la WWE y peleas de box de alto perfil."
+    },
+    {
+     "t": "p",
+     "x": "La lógica es conocida en la industria: el deporte en vivo es de los pocos contenidos que la gente no puede ver después, y por eso es el que mejor sostiene suscripciones y publicidad. Es exactamente lo que las televisoras tradicionales están perdiendo."
+    },
+    {
+     "t": "h2",
+     "x": "Impacto en México"
+    },
+    {
+     "t": "p",
+     "x": "Los derechos adjudicados son para Estados Unidos, así que no determinan dónde se verá el Mundial en México. Pero marcan la dirección: la pelea por el fútbol se está mudando a las plataformas, y las televisoras abiertas, que en México todavía tienen los derechos, enfrentan a competidores con mucho más dinero y sin la obligación de transmitir en abierto."
+    },
+    {
+     "t": "h2",
+     "x": "Cómo afecta a tu bolsillo"
+    },
+    {
+     "t": "p",
+     "x": "Si la tendencia se repite en México, ver el Mundial dejará de ser gratis y pasará a ser una suscripción más. Es la misma historia de la Fórmula 1, de la NFL y del béisbol: contenidos que estaban en televisión abierta y hoy están repartidos entre plataformas de pago."
+    }
+   ]
+  },
+  {
+   "slug": "goldman-sachs-reduce-contratacion-jovenes-banqueros-ia",
+   "title": "Goldman Sachs evalúa contratar 10% menos jóvenes banqueros por la inteligencia artificial",
+   "dek": "Es de las primeras señales de que Wall Street espera ahorros permanentes de la IA en las áreas que generan ingresos, no solo en las administrativas.",
+   "category": "negocios",
+   "format": "Análisis",
+   "date": "2026-12-11",
+   "readMin": 4,
+   "featured": "",
+   "author": "redaccion",
+   "image": "wm-canary-wharf-dic",
+   "imageAlt": "Edificios de oficinas en el distrito financiero de Canary Wharf, Londres",
+   "imageCaption": "Oficinas en Canary Wharf, Londres. Foto: Lewis Clarke / Wikimedia Commons, CC BY-SA 2.0.",
+   "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:London_,_Tower_Hamlets_-_HSBC_^_Fitch_Ratings_-_geograph.org.uk_-_7539089.jpg",
+   "tags": [
+    "Goldman Sachs",
+    "Inteligencia artificial",
+    "Empleo",
+    "Banca",
+    "Wall Street"
+   ],
+   "source": {
+    "name": "Bloomberg Línea",
+    "url": "https://www.bloomberglinea.com/mundo/estados-unidos/goldman-sachs-evalua-reducir-10-la-contratacion-de-jovenes-banqueros-ante-mejoras-de-productividad-de-la-ia/"
+   },
+   "also": [],
+   "body": [
+    {
+     "t": "p",
+     "x": "Los directivos de Goldman Sachs han discutido reducir al menos 10% la contratación anual de personal junior para su banca de inversión, según fuentes citadas por Bloomberg. El recorte vendría de contratar menos gente de otras firmas y de abrir menos vacantes para el programa de pasantías de verano de 2028."
+    },
+    {
+     "t": "h2",
+     "x": "Lo que hay detrás"
+    },
+    {
+     "t": "p",
+     "x": "El motivo que dan las fuentes es la mejora de productividad que el banco empezó a ver en los puestos de atención al cliente gracias a las herramientas de inteligencia artificial que puso a disposición de su personal. Las conversaciones se centran en los equipos de asesoría y financiamiento, no en los operadores bursátiles."
+    },
+    {
+     "t": "p",
+     "x": "La portavoz Jennifer Zuccarelli matizó: «el programa de analistas de verano siempre será una importante fuente de talento para nuestra firma», y dijo que no han hecho cambios sustanciales en sus planes de contratación."
+    },
+    {
+     "t": "p",
+     "x": "El dato que vuelve esto significativo es otro. Hasta ahora, el ahorro por IA que presumía Wall Street estaba en puestos administrativos. Esta es de las primeras veces que aparece en las áreas que generan los ingresos. John Waldron, presidente del banco y principal candidato a suceder a David Solomon, describió en mayo a la compañía como «una cadena de montaje humana» que enfrenta una creciente automatización."
+    },
+    {
+     "t": "p",
+     "x": "El banco usa tecnología de Anthropic, OpenAI, Alphabet y Microsoft, y entre sus banqueros junior puso en marcha un agente de IA de la startup Rogo para modelización financiera. También ha dado marcha atrás en algunas áreas: en octubre prohibió a la mayor parte de su personal el uso de herramientas de programación con IA."
+    },
+    {
+     "t": "h2",
+     "x": "¿Un impulso o un reto?"
+    },
+    {
+     "t": "p",
+     "x": "El contexto importa: la banca de inversión de Goldman asesoró este año operaciones por más de un billón de dólares, su ritmo más rápido registrado. No está recortando porque le vaya mal, sino porque cree que puede hacer lo mismo con menos gente nueva."
+    },
+    {
+     "t": "p",
+     "x": "Esa es la parte incómoda. El puesto de analista junior en banca ha sido durante décadas la puerta de entrada a una carrera financiera y la escuela donde se aprende el oficio. Si se achica, el efecto no se nota este año: se nota dentro de diez, cuando falten los banqueros que hoy no se están formando."
+    },
+    {
+     "t": "h2",
+     "x": "Impacto en México"
+    },
+    {
+     "t": "p",
+     "x": "Para quien estudia finanzas o administración en México y apunta a una carrera corporativa, la señal es clara: los puestos de entrada que consistían en armar presentaciones y modelos son justo los que la IA hace más barato. Lo que queda es lo que la herramienta no hace: entender al cliente, juzgar riesgos y cerrar tratos."
+    }
+   ]
+  },
+  {
+   "slug": "oit-panorama-laboral-2026-informalidad-america-latina",
+   "title": "Casi la mitad de los trabajadores de América Latina sigue en la informalidad",
+   "dek": "La OIT advierte que la reducción de la informalidad prácticamente se detuvo en 2026 y que el desempleo baja al ritmo más lento en años.",
+   "category": "economia",
+   "format": "Análisis",
+   "date": "2026-12-11",
+   "readMin": 4,
+   "featured": "",
+   "author": "redaccion",
+   "image": "wm-ambulantes-dic",
+   "imageAlt": "Vendedor ambulante entre autos en una avenida",
+   "imageCaption": "Vendedor ambulante en una avenida (imagen de archivo). Foto: Arps9311 / Wikimedia Commons, CC BY-SA 4.0.",
+   "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Vendedores_ambulantes.jpg",
+   "tags": [
+    "OIT",
+    "Empleo",
+    "Informalidad",
+    "América Latina",
+    "Mujeres"
+   ],
+   "source": {
+    "name": "Bloomberg Línea",
+    "url": "https://www.bloomberglinea.com/economia/los-paises-con-mas-desempleo-e-informalidad-en-america-latina-ante-el-estancamiento-laboral-que-advierte-oit/"
+   },
+   "also": [],
+   "body": [
+    {
+     "t": "p",
+     "x": "El Panorama Laboral 2026 de la Organización Internacional del Trabajo trae un dato que parece bueno y no lo es: el desempleo en América Latina y el Caribe bajó de 5.3% a 5.2% en el segundo trimestre. El propio informe advierte que esa baja «no refleja necesariamente una mejora de las condiciones laborales»."
+    },
+    {
+     "t": "h2",
+     "x": "En cifras"
+    },
+    {
+     "t": "p",
+     "x": "La proporción de personas en edad de trabajar que tienen empleo se redujo ligeramente, hasta unas 60 de cada 100. Y 46.9% de las personas ocupadas trabajaba en condiciones de informalidad durante el primer semestre, prácticamente igual que el año anterior."
+    },
+    {
+     "t": "p",
+     "x": "En 6 de los 12 países analizados la informalidad aumentó entre la primera mitad de 2025 y la de 2026. El mayor incremento fue en Argentina, con 1.5 puntos porcentuales. En conjunto, hay cerca de 1.3 millones más de personas con empleos informales que hace un año."
+    },
+    {
+     "t": "p",
+     "x": "La brecha de género sigue intacta: mientras cerca de 75% de los hombres participa en el mercado laboral, entre las mujeres la proporción apenas supera el 52%."
+    },
+    {
+     "t": "h2",
+     "x": "Lo que hay detrás"
+    },
+    {
+     "t": "p",
+     "x": "Gerson Martínez, especialista regional de la OIT en economía laboral, lo resumió: «que baje la tasa de desocupación no siempre significa que se estén creando más puestos de trabajo, ni que estén mejorando las condiciones laborales». El desempleo puede bajar simplemente porque la gente deja de buscar."
+    },
+    {
+     "t": "p",
+     "x": "Eso fue lo que pasó en Brasil, donde la caída del desempleo vino de una contracción más intensa de la participación laboral. En Chile, Argentina, Jamaica y República Dominicana, en cambio, el desempleo aumentó."
+    },
+    {
+     "t": "h2",
+     "x": "Impacto en Yucatán"
+    },
+    {
+     "t": "p",
+     "x": "Yucatán vive la versión local de esta estadística. El estado presume tasas de desempleo bajas, pero buena parte del empleo que sostiene esa cifra está en comercio, turismo y servicios, donde la informalidad y la rotación son altas. Una cifra de desempleo baja con casi la mitad de la gente trabajando sin seguridad social no es un mercado laboral sano."
+    },
+    {
+     "t": "h2",
+     "x": "¿Un impulso o un reto?"
+    },
+    {
+     "t": "p",
+     "x": "El diagnóstico de la OIT apunta a lo mismo que la discusión que ya está sobre la mesa en México: jornada de 46 horas, salario mínimo al alza, registro electrónico de horas. Todas esas reglas aplican al empleo formal. Si el crecimiento económico no genera empleos formales nuevos, mejorar las condiciones de quienes ya están dentro no alcanza para mover el dato que de verdad importa."
+    }
+   ]
+  },
+  {
    "slug": "fed-sube-tasas-dolar-maximo-20-meses-wall-street-cae",
    "title": "La Fed subió, el dólar tocó su máximo en 20 meses y Wall Street se desplomó",
    "dek": "El S&P 500 perdió 2.91% y el Dow casi 1,600 puntos. La inflación estadounidense bajó en el mes pero sigue en 3.7% anual, y el banco central proyecta dos alzas más en 2027.",
@@ -82,7 +601,7 @@
    "format": "Análisis",
    "date": "2026-12-10",
    "readMin": 5,
-   "featured": "hero",
+   "featured": "",
    "author": "redaccion",
    "image": "wm-pizarra-tipo-cambio-dic",
    "imageAlt": "Tablero electrónico con tipos de cambio de varias monedas",
@@ -180,7 +699,7 @@
    "format": "Noticia",
    "date": "2026-12-10",
    "readMin": 4,
-   "featured": "side",
+   "featured": "",
    "author": "redaccion",
    "image": "wm-nvidia-gpu-g71-dic",
    "imageAlt": "Procesador gráfico de Nvidia montado en una tarjeta de circuitos",
@@ -16340,56 +16859,68 @@
    "format": "Noticia"
   }
  ],
- "version": "2026-12-10",
+ "version": "2026-12-11",
  "indicators": {
-  "date": "10 dic 2026",
+  "date": "11 dic 2026",
   "items": [
+   [
+    "Dólar",
+    "$20.0148",
+    "cierre del 10 de diciembre",
+    "máx. 52 semanas"
+   ],
+   [
+    "Diferencial de tasas",
+    "200 pb",
+    "México-EE.UU., mínimo histórico",
+    ""
+   ],
+   [
+    "Tasa Banxico",
+    "6.25%",
+    "decide el 17 de diciembre",
+    ""
+   ],
    [
     "Tasa Fed",
     "4.00-4.25%",
-    "subió 25 pb el 9 de diciembre",
-    "+25 pb"
-   ],
-   [
-    "Inflación EE.UU.",
-    "3.7%",
-    "anual, noviembre",
+    "dos alzas más previstas en 2027",
     ""
    ],
    [
-    "Inflación subyacente EE.UU.",
-    "2.9%",
-    "anual",
+    "Petróleo Brent",
+    "por debajo de US$85",
+    "mínimo desde agosto",
+    "-6.1%"
+   ],
+   [
+    "Oracle",
+    "-70%",
+    "desde máximos de sep 2025",
+    "-70%"
+   ],
+   [
+    "Informalidad en LatAm",
+    "46.9%",
+    "de las personas ocupadas",
     ""
    ],
    [
-    "S&P 500",
-    "-2.91%",
-    "jueves 10 de diciembre",
-    "-2.91%"
+    "Desempleo LatAm",
+    "5.2%",
+    "2T 2026",
+    "-0.1 pp"
    ],
    [
-    "Dow Jones",
-    "-3.13%",
-    "casi 1,600 puntos",
-    "-3.13%"
-   ],
-   [
-    "Nvidia",
-    "-47%",
-    "desde el 6 de octubre",
-    "-47%"
-   ],
-   [
-    "Bono EE.UU. 10 años",
-    "4.93%",
-    "rendimiento",
+    "Prima vacacional",
+    "25%",
+    "mínimo legal del salario vacacional",
     ""
    ],
    [
-    "Dólar",
-    "máximo desde abr 2025",
-    "índice Bloomberg Dollar Spot",
+    "Exención de ISR",
+    "$1,759.65",
+    "15 UMA, prima vacacional",
     ""
    ],
    [
@@ -16399,21 +16930,9 @@
     ""
    ],
    [
-    "Tasa Banxico",
-    "6.25%",
-    "decide la próxima semana",
-    ""
-   ],
-   [
-    "OPA por Axtel",
-    "$4.00",
-    "por CPO, hasta el 7 de enero",
-    ""
-   ],
-   [
-    "Pemex",
-    "-US$573 millones",
-    "pérdida del 3T",
+    "Aguinaldo",
+    "antes del 20 dic",
+    "15 días de salario mínimo",
     ""
    ]
   ]
