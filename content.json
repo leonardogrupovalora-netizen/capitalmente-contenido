@@ -75,6 +75,551 @@
  ],
  "articles": [
   {
+   "slug": "eeuu-exceso-capacidad-mexico-aranceles-g20",
+   "title": "Estados Unidos acusa a México de exceso de capacidad y abre la puerta a nuevos aranceles",
+   "dek": "La investigación de la USTR concluyó que las prácticas comerciales mexicanas justifican «tomar medidas». Llegó dos días antes del G20, y ahí ya nadie espera que se firme el acuerdo.",
+   "category": "negocios",
+   "format": "Análisis",
+   "date": "2026-12-14",
+   "readMin": 5,
+   "featured": "hero",
+   "author": "redaccion",
+   "image": "wm-winder-ustr-b",
+   "imageAlt": "Edificio Winder, sede de la Oficina del Representante Comercial de Estados Unidos en Washington",
+   "imageCaption": "Edificio Winder, sede de la Oficina del Representante Comercial de Estados Unidos, en Washington. Foto: APK / Wikimedia Commons, CC BY 4.0.",
+   "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Winder_Building_-_Washington,_D.C.jpg",
+   "tags": [
+    "Aranceles",
+    "T-MEC",
+    "USTR",
+    "G20",
+    "Exportaciones"
+   ],
+   "source": {
+    "name": "Bloomberg Línea",
+    "url": "https://www.bloomberglinea.com/mundo/estados-unidos/eeuu-acusa-a-mexico-de-exceso-de-capacidad-productiva-y-abre-la-puerta-a-nuevos-aranceles/"
+   },
+   "also": [
+    {
+     "name": "Bloomberg Línea (el acuerdo en el G20)",
+     "url": "https://www.bloomberglinea.com/latinoamerica/mexico/mexico-se-suma-a-estados-unidos-y-rebaja-expectativas-de-un-acuerdo-comercial-en-el-g20/"
+    }
+   ],
+   "body": [
+    {
+     "t": "p",
+     "x": "El viernes por la noche, fuera del horario de oficina en Washington, la Oficina del Representante Comercial de Estados Unidos publicó el informe de su investigación bajo la Sección 301 y concluyó que México realiza actos, políticas y prácticas que «contribuyen al exceso estructural de capacidad y producción». Y añadió la frase que importa: los resultados «proporcionan una base para determinar que es apropiado tomar medidas al respecto»."
+    },
+    {
+     "t": "h2",
+     "x": "En cifras"
+    },
+    {
+     "t": "p",
+     "x": "Hasta ahora México estaba fuera. El anuncio de finales de noviembre impuso aranceles por exceso de capacidad a 14 economías —China, la Unión Europea y una docena más— y dejó inicialmente fuera a México y Noruega, aunque un funcionario estadounidense advirtió entonces que se seguían considerando medidas similares."
+    },
+    {
+     "t": "p",
+     "x": "La investigación arrancó en marzo bajo el artículo 301 de la Ley de Comercio de 1974. Esa vía se considera menos vulnerable a impugnaciones legales que los aranceles generalizados que Trump intentó antes y que la Suprema Corte estadounidense declaró inconstitucionales."
+    },
+    {
+     "t": "h2",
+     "x": "Lo que hay detrás"
+    },
+    {
+     "t": "p",
+     "x": "El momento no es casual: el informe salió dos días antes de la cumbre del G20 en Florida, donde se esperaba que México y Estados Unidos firmaran un acuerdo comercial."
+    },
+    {
+     "t": "p",
+     "x": "Ese acuerdo se enfrió. «Seguimos en negociaciones», dijo la presidenta Claudia Sheinbaum a su llegada el domingo. «Aún no hemos llegado a un acuerdo, porque ellos piden unas cosas y nosotros pedimos otras». El secretario de Economía, Marcelo Ebrard, lo confirmó: «aún quedan cuestiones por resolver», y agregó que ni siquiera hay programada una reunión entre Sheinbaum y Trump. Del lado estadounidense dijeron lo mismo el sábado."
+    },
+    {
+     "t": "p",
+     "x": "Lo que estaba sobre la mesa, según una persona familiarizada con las conversaciones, era reducir los aranceles a los automóviles, el acero y el aluminio mexicanos a cambio de que México comprara más productos estadounidenses, en particular gas natural. Los equipos se acercaron en lo técnico la semana pasada en Washington, pero la decisión final siempre fue de Trump."
+    },
+    {
+     "t": "h2",
+     "x": "Impacto en México"
+    },
+    {
+     "t": "p",
+     "x": "Tres sectores quedan expuestos si la medida avanza: el automotriz, el acero y el aluminio, que son justo los que se negociaban. Son también los que concentran el empleo manufacturero del norte y el Bajío."
+    },
+    {
+     "t": "p",
+     "x": "Hay un patrón que conviene ver completo. La semana pasada Estados Unidos activó por décima vez en 2026 el mecanismo laboral del T-MEC contra una planta mexicana, siete de esos casos entre septiembre y diciembre. Ahora llega el informe de exceso de capacidad. Son herramientas distintas apuntando en la misma dirección, en plena revisión del tratado."
+    },
+    {
+     "t": "h2",
+     "x": "La otra cara de la moneda"
+    },
+    {
+     "t": "p",
+     "x": "Un informe que dice que es «apropiado tomar medidas» no es un arancel. Es una base legal construida para resistir tribunales, y también una carta de negociación con el reloj corriendo: mientras exista y no se aplique, pesa en la mesa. México tiene margen para evitar que se materialice, y eso es exactamente lo que Ebrard está negociando."
+    },
+    {
+     "t": "h2",
+     "x": "Cómo afecta a tu bolsillo"
+    },
+    {
+     "t": "p",
+     "x": "Si trabajas o vendes a una empresa exportadora, lo que conviene seguir no es el titular del G20, es si la USTR publica una lista de productos y tasas. Ese es el momento en que esto deja de ser diplomacia y se vuelve costo."
+    }
+   ]
+  },
+  {
+   "slug": "aguinaldo-2026-descuentos-permitidos-prohibidos-isr",
+   "title": "Aguinaldo: qué descuentos sí puede hacerte tu empresa y cuáles son ilegales",
+   "dek": "La falta de utilidades no justifica recortarlo. Hasta 3,519.30 pesos están exentos de ISR y tienes un año para reclamar si te lo pagan mal.",
+   "category": "tu-bolsillo",
+   "format": "Guía",
+   "date": "2026-12-14",
+   "readMin": 4,
+   "featured": "side",
+   "author": "redaccion",
+   "image": "wm-monedas-aguinaldo-b",
+   "imageAlt": "Pila de monedas",
+   "imageCaption": "Monedas apiladas (imagen de archivo). Foto: Dori / Wikimedia Commons, CC0.",
+   "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Stack_of_coins_0214(cropped).jpg",
+   "tags": [
+    "Aguinaldo",
+    "Profedet",
+    "ISR",
+    "Derechos laborales",
+    "Fin de año"
+   ],
+   "source": {
+    "name": "Bloomberg Línea",
+    "url": "https://www.bloomberglinea.com/latinoamerica/mexico/aguinaldo-2026-que-descuentos-puede-hacer-tu-empresa-y-cuales-prohibe-la-ley-segun-profedet/"
+   },
+   "also": [],
+   "body": [
+    {
+     "t": "p",
+     "x": "Quedan seis días. El aguinaldo debe pagarse antes del 20 de diciembre y equivale a por lo menos 15 días de salario, o la parte proporcional si no trabajaste el año completo. La pregunta que llega cada diciembre es por qué el depósito no coincide con la cuenta que uno hizo."
+    },
+    {
+     "t": "h2",
+     "x": "En cifras"
+    },
+    {
+     "t": "p",
+     "x": "La Profedet lo dice sin matices: «el aguinaldo es un derecho irrenunciable». Las empresas no pueden descontarle una parte ni reducirlo de manera unilateral, salvo por los descuentos que permite el artículo 110 de la Ley Federal del Trabajo. La falta de utilidades o las dificultades económicas del negocio no son excusa."
+    },
+    {
+     "t": "p",
+     "x": "Hay un punto que suele aplicarse mal: los periodos de incapacidad por maternidad, las licencias de paternidad y las incapacidades por accidente de trabajo cuentan como tiempo efectivamente laborado y no deben reducir el monto. En el caso de los accidentes laborales, aplica incluso si el trabajador no estaba asegurado."
+    },
+    {
+     "t": "h2",
+     "x": "Lo que hay detrás"
+    },
+    {
+     "t": "p",
+     "x": "El descuento que sí es legal y casi siempre explica la diferencia es el ISR. Según la Prodecon, hasta 3,519.30 pesos del aguinaldo están exentos del impuesto en 2026; solo el excedente paga."
+    },
+    {
+     "t": "p",
+     "x": "Ese monto equivale a 30 veces la UMA. Si tu aguinaldo es de 8,000 pesos, por ejemplo, la retención se calcula sobre los 4,480.70 que superan la exención, no sobre el total."
+    },
+    {
+     "t": "h2",
+     "x": "Cómo afecta a tu bolsillo"
+    },
+    {
+     "t": "p",
+     "x": "Tres cosas prácticas. Primera: pide el recibo y revisa qué concepto explica cada descuento; si no está en el artículo 110, no procede. Segunda: si te pagan de menos, incompleto o fuera de plazo, tienes un año a partir del 20 de diciembre para reclamar. Tercera: la Profedet asesora y representa gratis, no necesitas abogado para empezar."
+    },
+    {
+     "t": "h2",
+     "x": "La otra cara de la moneda"
+    },
+    {
+     "t": "p",
+     "x": "Desde el lado del patrón, diciembre concentra aguinaldos, cierre fiscal y, este año, la preparación del salario mínimo y de la jornada de 46 horas que entran el 1 de enero. Nada de eso autoriza a recortar la prestación, pero explica por qué tantas empresas pequeñas la pagan en el último día hábil: no es mala fe, es flujo de efectivo mal planeado."
+    }
+   ]
+  },
+  {
+   "slug": "construccion-crece-106-actividad-industrial-mexico-octubre",
+   "title": "La construcción crece 10.6% y sostiene a la industria mexicana",
+   "dek": "Fue el sector que más avanzó en octubre, empujado por la obra pública. Aun así, los analistas de Banxico ya ven 38% de probabilidad de que el PIB caiga en el cuarto trimestre.",
+   "category": "yucatan-crece",
+   "format": "Análisis",
+   "date": "2026-12-14",
+   "readMin": 4,
+   "featured": "",
+   "author": "redaccion",
+   "image": "wm-trabajadores-obra-b",
+   "imageAlt": "Siluetas de trabajadores sobre el armado de varilla de una obra",
+   "imageCaption": "Trabajadores de la construcción en México (imagen de archivo). Foto: Tomascastelazo / Wikimedia Commons, CC BY-SA 4.0.",
+   "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Construction_workers_in_Mexico.jpg",
+   "tags": [
+    "Construcción",
+    "Inegi",
+    "Obra pública",
+    "PIB",
+    "Industria"
+   ],
+   "source": {
+    "name": "Bloomberg Línea",
+    "url": "https://www.bloomberglinea.com/latinoamerica/mexico/construccion-crece-106-anual-y-empuja-la-actividad-industrial-de-mexico-en-octubre/"
+   },
+   "also": [],
+   "body": [
+    {
+     "t": "p",
+     "x": "La actividad industrial de México repuntó en octubre y el motor fue uno solo: la construcción. El Indicador Mensual de la Actividad Industrial del Inegi, publicado el viernes, creció 1.3% mensual y 3.1% anual con cifras desestacionalizadas."
+    },
+    {
+     "t": "h2",
+     "x": "En cifras"
+    },
+    {
+     "t": "p",
+     "x": "La construcción avanzó 10.6% anual y 4.6% mensual, muy por encima del resto de la industria. Con cifras originales el salto es todavía mayor: 11.2% anual."
+    },
+    {
+     "t": "p",
+     "x": "Dentro del sector, lo que jala son las obras de ingeniería civil y la edificación. Entre enero y octubre la construcción acumula 4.7% de crecimiento anual, con 11.7% en ingeniería civil, 4% en edificación y 0.9% en los trabajos especializados."
+    },
+    {
+     "t": "p",
+     "x": "El origen del impulso está en el presupuesto público: la inversión física del sector público creció 8% real anual entre enero y septiembre, con un salto de 60.5% en septiembre respecto al mismo mes del año anterior, según Hacienda."
+    },
+    {
+     "t": "h2",
+     "x": "La otra cara de la moneda"
+    },
+    {
+     "t": "p",
+     "x": "El mismo viernes, los analistas consultados por Banxico subieron a 38% la probabilidad de que el PIB caiga en el cuarto trimestre. Una industria que crece 3.1% y una economía que podría contraerse no son contradictorias: significan que el crecimiento está concentrado en un sector y, dentro de él, en el gasto del gobierno."
+    },
+    {
+     "t": "p",
+     "x": "Esa es la fragilidad. Un crecimiento sostenido por obra pública dura lo que dura el presupuesto, y el de 2027 destina 1.6 billones de pesos solo a intereses de la deuda."
+    },
+    {
+     "t": "h2",
+     "x": "Impacto en Yucatán"
+    },
+    {
+     "t": "p",
+     "x": "Para el sureste este dato se siente directo: la obra de ingeniería civil es la categoría donde entran los proyectos de infraestructura que han movido la economía regional en los últimos años. Mientras esa inversión siga, la construcción local sostiene empleo y arrastra a proveedores, transporte y materiales."
+    },
+    {
+     "t": "p",
+     "x": "El riesgo es el mismo de siempre en una región que creció al ritmo de la obra pública: cuando el presupuesto federal aprieta, el ajuste llega primero a los proyectos que todavía no arrancan."
+    },
+    {
+     "t": "h2",
+     "x": "Cómo afecta a tu bolsillo"
+    },
+    {
+     "t": "p",
+     "x": "Si trabajas en construcción o le vendes al sector, 2027 trae dos costos nuevos el mismo día: el salario mínimo sube 10.5% y la jornada baja a 46 horas. Con la demanda alta de hoy, es buen momento para renegociar precios de obra antes de que esos costos entren en vigor."
+    }
+   ]
+  },
+  {
+   "slug": "deutsche-bank-caida-wall-street-diferente-2008-2020",
+   "title": "Deutsche Bank: esta caída de Wall Street no se parece a la de 2008 ni a la de 2020",
+   "dek": "El S&P 500 acumula 9.6% de caída desde su máximo de octubre, pero faltan las señales que acompañaron a las crisis anteriores. El banco identifica tres cosas que podrían cambiarlo.",
+   "category": "mercados",
+   "format": "Análisis",
+   "date": "2026-12-14",
+   "readMin": 4,
+   "featured": "",
+   "author": "redaccion",
+   "image": "wm-nyse-2017-b",
+   "imageAlt": "Fachada con columnas de la Bolsa de Nueva York",
+   "imageCaption": "Bolsa de Nueva York. Foto: Arild Vågen / Wikimedia Commons, CC BY-SA 4.0.",
+   "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:New_York_Stock_Exchange_August_2017_02.jpg",
+   "tags": [
+    "Wall Street",
+    "Deutsche Bank",
+    "S&P 500",
+    "Volatilidad",
+    "Crisis"
+   ],
+   "source": {
+    "name": "Bloomberg Línea",
+    "url": "https://www.bloomberglinea.com/mercados/por-que-la-caida-de-wall-street-es-diferente-a-la-de-2008-y-2020-segun-deutsche-bank/"
+   },
+   "also": [],
+   "body": [
+    {
+     "t": "p",
+     "x": "Con el S&P 500 acumulando 9.6% de caída desde su máximo de principios de octubre, la pregunta que circula en los mercados es si esto es el principio de algo peor. Deutsche Bank responde que no se parece, y lo sustenta con números."
+    },
+    {
+     "t": "h2",
+     "x": "En cifras"
+    },
+    {
+     "t": "p",
+     "x": "«Muchas de las características clave de las ventas masivas pasadas simplemente no están presentes hoy», escribe Henry Allen, estratega macroeconómico del banco."
+    },
+    {
+     "t": "p",
+     "x": "La comparación es contundente. En la crisis financiera global el S&P 500 perdió 56.8% entre su máximo y su mínimo, y los diferenciales de los bonos estadounidenses de alto rendimiento llegaron a 1,971 puntos base en diciembre de 2008. Hoy están en 372."
+    },
+    {
+     "t": "p",
+     "x": "En la pandemia, el índice cayó más de un tercio en poco más de un mes y el VIX cerró en 82.69 puntos, su mayor lectura del siglo. Incluso los aranceles del Día de la Liberación de 2025 provocaron una caída superior a 10% en dos sesiones, la quinta mayor pérdida en dos jornadas desde la Segunda Guerra Mundial."
+    },
+    {
+     "t": "h2",
+     "x": "Lo que hay detrás"
+    },
+    {
+     "t": "p",
+     "x": "La diferencia de fondo está en la economía real. En 2008 la tasa de desempleo estadounidense pasó de 4.4% en mayo de 2007 a 10% en octubre de 2009; hoy el mercado laboral se enfría pero sigue en 4%. Y el mercado de crédito, que es donde suelen aparecer primero las crisis sistémicas, no muestra el estrés de aquellos episodios."
+    },
+    {
+     "t": "h2",
+     "x": "La otra cara de la moneda"
+    },
+    {
+     "t": "p",
+     "x": "Que no sea 2008 no significa que sea inofensivo. La caída actual nació de las dudas sobre si el gasto en inteligencia artificial va a rendir lo prometido, y esa es una corrección de valuaciones, no de solvencia. Puede ser larga sin ser catastrófica, que es justo el escenario más incómodo para quien invierte a plazos cortos."
+    },
+    {
+     "t": "h2",
+     "x": "Cómo afecta a tu bolsillo"
+    },
+    {
+     "t": "p",
+     "x": "Para una afore o un fondo de retiro con componente internacional, una caída de 9.6% en el índice estadounidense se siente en el estado de cuenta de diciembre. La lectura útil del informe no es que ya pasó lo peor, sino que las señales que anticipan una crisis de verdad —crédito congelado y desempleo disparado— hoy no están. Esto es información general, no una recomendación de inversión."
+    }
+   ]
+  },
+  {
+   "slug": "empresas-mas-valiosas-america-latina-wall-street-2026",
+   "title": "Las 10 empresas más valiosas de América Latina en Wall Street",
+   "dek": "Brasil y México concentran cerca del 90% del valor de mercado. Petrobras encabeza la lista y Southern Copper la encabezaría si se contara por el origen de su capital.",
+   "category": "listas",
+   "format": "Noticia",
+   "date": "2026-12-14",
+   "readMin": 3,
+   "featured": "",
+   "author": "redaccion",
+   "image": "wm-avenida-paulista-b",
+   "imageAlt": "Fachada de un edificio de oficinas en la avenida Paulista de São Paulo",
+   "imageCaption": "Edificio en la avenida Paulista, el corazón financiero de São Paulo. Foto: Wilfredo Rodríguez / Wikimedia Commons, CC BY-SA 4.0.",
+   "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Facade_of_the_Edifício_Banco_Sul_Americano,_Avenida_Paulista,_São_Paulo.jpg",
+   "tags": [
+    "Wall Street",
+    "Petrobras",
+    "MercadoLibre",
+    "Nu Holdings",
+    "Grupo México"
+   ],
+   "source": {
+    "name": "Bloomberg Línea",
+    "url": "https://www.bloomberglinea.com/mercados/las-10-empresas-mas-valiosas-de-latinoamerica-en-wall-street-al-cierre-de-2026/"
+   },
+   "also": [],
+   "body": [
+    {
+     "t": "p",
+     "x": "Brasil y México concentran cerca de 90% de la capitalización bursátil de las grandes empresas latinoamericanas que cotizan en Wall Street, según el listado armado por Greyhound Trading con datos al 10 de diciembre. Petrobras encabeza la lista."
+    },
+    {
+     "t": "h2",
+     "x": "En cifras"
+    },
+    {
+     "t": "p",
+     "x": "El caso que merece asterisco es Southern Copper: su capitalización ronda los 123,000 millones de dólares y, aunque está constituida en Estados Unidos, la controla Grupo México y concentra operaciones en México y Perú. Si se contara por el origen del capital controlador, ocuparía el primer lugar."
+    },
+    {
+     "t": "h2",
+     "x": "Lo que hay detrás"
+    },
+    {
+     "t": "p",
+     "x": "Paula Chaves, analista de mercados de Greyhound Trading, explica qué movió al dinero este año: «durante 2026 hemos observado una mayor preferencia del capital por compañías con capacidad de generación de caja, rentabilidad consolidada y distribución de dividendos»."
+    },
+    {
+     "t": "p",
+     "x": "Es decir, el inversionista dejó de pagar por promesas y volvió a pagar por flujo. Eso explica por qué las petroleras, mineras y bancos dominan un ranking que hace unos años apuntaba hacia las tecnológicas."
+    },
+    {
+     "t": "p",
+     "x": "Con todo, Chaves señala que MercadoLibre y Nu Holdings «mantienen un importante potencial de crecimiento empresarial gracias a la digitalización, la inclusión financiera y la transformación de los hábitos de consumo en América Latina»."
+    },
+    {
+     "t": "h2",
+     "x": "Impacto en México"
+    },
+    {
+     "t": "p",
+     "x": "Que Brasil y México se repartan casi todo el valor no es una señal de fortaleza regional, sino de concentración: el resto de América Latina apenas aparece. Para México, el peso de Grupo México y las grandes industriales en ese listado confirma de qué depende su presencia en los mercados internacionales, y es materia prima."
+    }
+   ]
+  },
+  {
+   "slug": "wall-street-recomienda-comprar-anthropic-tras-opi",
+   "title": "Nueve casas de análisis recomiendan comprar Anthropic tras su salida a bolsa",
+   "dek": "Goldman Sachs y Morgan Stanley encabezan la cobertura. La acción sube 47% desde la OPI de noviembre, la mayor del año con 119,500 millones de dólares.",
+   "category": "negocios",
+   "format": "Noticia",
+   "date": "2026-12-14",
+   "readMin": 3,
+   "featured": "",
+   "author": "redaccion",
+   "image": "wm-mathilda-place-b",
+   "imageAlt": "Edificio de oficinas en Sunnyvale, California",
+   "imageCaption": "Edificio de oficinas en Silicon Valley (imagen de archivo). Foto: Coolcaesar / Wikimedia Commons, CC BY 4.0.",
+   "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:150_Mathilda_Place.jpg",
+   "tags": [
+    "Anthropic",
+    "Inteligencia artificial",
+    "OPI",
+    "Nasdaq",
+    "Wall Street"
+   ],
+   "source": {
+    "name": "Bloomberg Línea",
+    "url": "https://www.bloomberglinea.com/mercados/wall-street-respalda-a-anthropic-con-recomendaciones-de-compra-tras-su-salida-a-bolsa/"
+   },
+   "also": [
+    {
+     "name": "Bloomberg Línea (Nasdaq 100)",
+     "url": "https://www.bloomberglinea.com/negocios/anthropic-y-otras-cuatro-empresas-ingresaran-al-nasdaq-100-estas-son-las-que-salen/"
+    }
+   ],
+   "body": [
+    {
+     "t": "p",
+     "x": "Al menos nueve casas de análisis, entre ellas Goldman Sachs y Morgan Stanley, iniciaron este lunes la cobertura de Anthropic con recomendaciones equivalentes a «comprar». Las coberturas se publicaron al vencer las restricciones que siguen a una salida a bolsa."
+    },
+    {
+     "t": "h2",
+     "x": "En cifras"
+    },
+    {
+     "t": "p",
+     "x": "Los precios objetivo van de 148 a 175 dólares por acción, con Morgan Stanley como la más optimista. La acción acumula 47% de alza desde su debut de noviembre, después de un arranque inestable."
+    },
+    {
+     "t": "p",
+     "x": "La oferta pública inicial fue de 119,500 millones de dólares, la mayor del año. La lideraron Goldman Sachs y Morgan Stanley, con otros 20 bancos de inversión participando en la operación."
+    },
+    {
+     "t": "p",
+     "x": "La empresa entrará además al índice Nasdaq 100 junto con otras cuatro compañías."
+    },
+    {
+     "t": "h2",
+     "x": "Lo que hay detrás"
+    },
+    {
+     "t": "p",
+     "x": "El argumento de los analistas es de mercado, no de producto. Jefferies escribió que la empresa «está captando una cuota empresarial desproporcionada, donde el gasto es más estable y el crecimiento mucho más duradero de lo que cree el consenso». Barclays apunta al tamaño del mercado al que apunta: el trabajo intelectual global, que valúa en 26 billones de dólares."
+    },
+    {
+     "t": "h2",
+     "x": "La otra cara de la moneda"
+    },
+    {
+     "t": "p",
+     "x": "Conviene leer quién firma las recomendaciones: las nueve casas que ahora dicen «comprar» incluyen a los bancos que colocaron la oferta y cobraron por ella. No las invalida, pero es el patrón habitual al vencer el periodo de silencio, y por eso los inversionistas institucionales suelen esperar a la cobertura de las casas que no participaron."
+    },
+    {
+     "t": "p",
+     "x": "El contexto tampoco es menor: estas notas salen la misma semana en que Oracle se encamina a su peor año bursátil en 25 años por su apuesta en inteligencia artificial, y con el S&P 500 casi 10% abajo de su máximo justamente por dudas sobre ese gasto."
+    },
+    {
+     "t": "h2",
+     "x": "Cómo afecta a tu bolsillo"
+    },
+    {
+     "t": "p",
+     "x": "Su entrada al Nasdaq 100 significa que los fondos indizados a ese índice tendrán que comprarla, y eso incluye instrumentos donde está invertido ahorro para el retiro en México. Esto es información, no una recomendación de inversión."
+    }
+   ]
+  },
+  {
+   "slug": "wall-street-dolar-mas-fuerte-2027-ia-tasas-fed",
+   "title": "Wall Street apuesta por un dólar aún más fuerte en 2027",
+   "dek": "JPMorgan, Deutsche Bank y Morgan Stanley esperan que el repunte siga. Hace un año el consenso era exactamente el contrario.",
+   "category": "mercados",
+   "format": "Análisis",
+   "date": "2026-12-14",
+   "readMin": 4,
+   "featured": "",
+   "author": "redaccion",
+   "image": "wm-billete-100-dolares-c",
+   "imageAlt": "Billete de 100 dólares estadounidenses",
+   "imageCaption": "Billete de 100 dólares, serie 2009. Imagen: Bureau of Engraving and Printing / Wikimedia Commons, dominio público.",
+   "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Obverse_of_the_series_2009_$100_Federal_Reserve_Note.jpg",
+   "tags": [
+    "Dólar",
+    "JPMorgan",
+    "Fed",
+    "Peso mexicano",
+    "Inteligencia artificial"
+   ],
+   "source": {
+    "name": "Bloomberg Línea",
+    "url": "https://www.bloomberglinea.com/mercados/wall-street-anticipa-un-dolar-mas-fuerte-en-2027-por-el-auge-de-la-ia-y-las-alzas-de-tasas-de-la-fed/"
+   },
+   "also": [],
+   "body": [
+    {
+     "t": "p",
+     "x": "Hace un año el consenso de Wall Street era que el dólar seguiría cayendo. La operación de moda se llamaba «Sell America» y venía acompañada de advertencias sobre el fin de la hegemonía del dólar. Doce meses después, la moneda acaba de registrar su mejor racha alcista en dos años y cotiza en su nivel más alto desde abril de 2025."
+    },
+    {
+     "t": "h2",
+     "x": "Lo que hay detrás"
+    },
+    {
+     "t": "p",
+     "x": "Dos fuerzas explican el giro, y las dos son estadounidenses: el auge de la inteligencia artificial, que atrae capital del mundo entero, y el alza de tasas de la Fed, que lo paga mejor que nadie."
+    },
+    {
+     "t": "p",
+     "x": "«En muchos sentidos, el dólar es la única opción válida», resumió Ed Al-Hussainy, gestor de Columbia Threadneedle Investments. «Los tipos de interés son más altos, los activos de riesgo en EE.UU. están obteniendo mejores resultados que los del resto del mundo. Y la era de la inteligencia artificial ya está aquí»."
+    },
+    {
+     "t": "p",
+     "x": "JPMorgan, Deutsche Bank y Morgan Stanley esperan que la fortaleza se prolongue durante 2027; JPMorgan incluso especula con varios años de dólar fuerte. Las preocupaciones por el déficit presupuestario y por cuenta corriente estadounidense, que dominaban la conversación, pasaron a segundo plano."
+    },
+    {
+     "t": "h2",
+     "x": "En cifras"
+    },
+    {
+     "t": "p",
+     "x": "El giro tomó por sorpresa a los estrategas que arrancaron el año proyectando que el dólar prolongaría su caída de 8.1% de 2025. Lo que cambió el guion fue una crisis energética derivada de la guerra con Irán que, sumada al auge de la IA, reavivó la inflación y obligó a la Fed a subir tasas en lugar de recortarlas."
+    },
+    {
+     "t": "h2",
+     "x": "Impacto en México"
+    },
+    {
+     "t": "p",
+     "x": "Para el peso, este pronóstico es el telón de fondo de lo que ya pasó la semana pasada, cuando rompió los 20 por dólar. El diferencial de tasas con Estados Unidos quedó en un mínimo histórico de 200 puntos base, y si la Fed cumple con las dos alzas que proyecta para 2027, se estrecha más."
+    },
+    {
+     "t": "p",
+     "x": "Banxico decide el miércoles 17 y el consenso espera que mantenga su tasa en 6.25%, precisamente para no apretar más esa diferencia."
+    },
+    {
+     "t": "h2",
+     "x": "Cómo afecta a tu bolsillo"
+    },
+    {
+     "t": "p",
+     "x": "Si tu negocio importa insumos o paga servicios en dólares, conviene presupuestar 2027 con un tipo de cambio más alto que el de hoy, no con el promedio de 2026. Y si recibes ingresos en dólares, es lo contrario: el año que viene ese ingreso puede valer más en pesos. Esto es información general, no una recomendación de inversión."
+    }
+   ]
+  },
+  {
    "slug": "jitomate-caro-diciembre-2026-precio-kilo-heladas",
    "title": "El jitomate a 109 pesos el kilo: por qué subió y hasta cuándo",
    "dek": "Aumentó 41.39% en noviembre y fue el segundo producto que más empujó la inflación. Las heladas de diciembre pueden alargar el problema.",
@@ -82,7 +627,7 @@
    "format": "Análisis",
    "date": "2026-12-11",
    "readMin": 4,
-   "featured": "hero",
+   "featured": "",
    "author": "redaccion",
    "image": "wm-verduras-tepoztlan-b",
    "imageAlt": "Puesto de frutas y verduras en un mercado mexicano",
@@ -164,7 +709,7 @@
    "format": "Noticia",
    "date": "2026-12-11",
    "readMin": 4,
-   "featured": "side",
+   "featured": "",
    "author": "redaccion",
    "image": "wm-aduana-camion-b",
    "imageAlt": "Camión de carga en una terminal aduanal",
@@ -17095,32 +17640,44 @@
    "format": "Noticia"
   }
  ],
- "version": "2026-12-11",
+ "version": "2026-12-14",
  "indicators": {
-  "date": "11 dic 2026",
+  "date": "14 dic 2026",
   "items": [
    [
-    "Jitomate bola",
-    "$109.50",
-    "el kilo en CDMX (Profeco)",
+    "S&P 500",
+    "-9.6%",
+    "desde su máximo de octubre",
+    "-9.6%"
+   ],
+   [
+    "Bonos alto rendimiento",
+    "372 pb",
+    "diferencial en EE.UU.",
     ""
    ],
    [
-    "Jitomate",
-    "+41.39%",
-    "mensual, noviembre",
-    "+41.39%"
+    "Construcción México",
+    "+10.6%",
+    "anual, octubre",
+    "+10.6%"
    ],
    [
-    "Frutas y verduras",
-    "+17.88%",
-    "anual",
+    "Actividad industrial",
+    "+3.1%",
+    "anual, octubre",
+    "+3.1%"
+   ],
+   [
+    "Probabilidad de caída del PIB",
+    "38%",
+    "4T, analistas de Banxico",
     ""
    ],
    [
-    "Inflación México",
-    "3.88%",
-    "noviembre, anual",
+    "Aguinaldo exento de ISR",
+    "$3,519.30",
+    "en 2026",
     ""
    ],
    [
@@ -17128,12 +17685,6 @@
     "$20.0148",
     "cierre del 10 de diciembre",
     "máx. 52 semanas"
-   ],
-   [
-    "Diferencial de tasas",
-    "200 pb",
-    "México-EE.UU., mínimo histórico",
-    ""
    ],
    [
     "Tasa Banxico",
@@ -17148,27 +17699,21 @@
     ""
    ],
    [
-    "T-MEC laboral",
-    "10 casos",
-    "en lo que va de 2026",
+    "Petrobras",
+    "1ª",
+    "empresa más valiosa de LatAm en Wall Street",
     ""
    ],
    [
-    "Petróleo Brent",
-    "por debajo de US$85",
-    "mínimo desde agosto",
-    "-6.1%"
-   ],
-   [
-    "Prima vacacional",
-    "25%",
-    "mínimo legal",
+    "Inflación México",
+    "3.88%",
+    "noviembre, anual",
     ""
    ],
    [
-    "Aguinaldo",
-    "antes del 20 dic",
-    "15 días de salario mínimo",
+    "Jitomate",
+    "+41.39%",
+    "mensual, noviembre",
     ""
    ]
   ]
