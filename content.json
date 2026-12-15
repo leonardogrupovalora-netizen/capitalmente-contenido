@@ -75,6 +75,522 @@
  ],
  "articles": [
   {
+   "slug": "acuerdo-comercial-mexico-eeuu-suspenso-g20-seccion-301",
+   "title": "El acuerdo comercial con Estados Unidos queda en suspenso: no hubo reunión en el G20",
+   "dek": "Sheinbaum y Trump solo intercambiaron saludos. Ebrard viajará a Washington para intentar frenar los aranceles de la Sección 301.",
+   "category": "negocios",
+   "format": "Análisis",
+   "date": "2026-12-15",
+   "readMin": 5,
+   "featured": "hero",
+   "author": "redaccion",
+   "image": "wm-puente-laredo-b",
+   "imageAlt": "Vista aérea del puente internacional de comercio de Laredo con filas de camiones de carga",
+   "imageCaption": "Puente World Trade, en Laredo, Texas, por donde cruza buena parte del comercio entre México y Estados Unidos. Foto: U.S. Customs and Border Protection / Wikimedia Commons, dominio público.",
+   "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:World_Trade_Crossing_International_Bridge_in_Laredo,_Texas_(35598341390).jpg",
+   "tags": [
+    "T-MEC",
+    "Aranceles",
+    "G20",
+    "Sheinbaum",
+    "Exportaciones"
+   ],
+   "source": {
+    "name": "Bloomberg Línea",
+    "url": "https://www.bloomberglinea.com/latinoamerica/mexico/acuerdo-comercial-mexico-eeuu-queda-en-suspenso-y-capturado-en-nuevo-episodio-de-tension/"
+   },
+   "also": [
+    {
+     "name": "Bloomberg Línea (México y Canadá)",
+     "url": "https://www.bloomberglinea.com/latinoamerica/mexico/mexico-y-canada-dialogaran-sobre-comercio-en-el-g20-ante-estancamiento-con-eeuu/"
+    }
+   ],
+   "body": [
+    {
+     "t": "p",
+     "x": "La presidenta Claudia Sheinbaum llegó al G20 de Miami con la expectativa de firmar el acuerdo comercial que llevaba meses negociándose. No hubo reunión bilateral: ella y Donald Trump solo intercambiaron «saludos formales» y posaron para la foto de familia."
+    },
+    {
+     "t": "h2",
+     "x": "Lo que hay detrás"
+    },
+    {
+     "t": "p",
+     "x": "Lo que descarriló la firma fue el informe que publicamos ayer: el viernes por la noche, en la víspera de la cumbre, la administración Trump acusó a México de exceso de capacidad industrial y abrió la puerta a nuevos aranceles bajo la Sección 301."
+    },
+    {
+     "t": "p",
+     "x": "«Desde el viernes acordamos que no se iba a firmar el acuerdo ahora», dijo Sheinbaum a N+ antes de la plenaria. «Tiene que ser algo en lo que ambos estemos de acuerdo, no puede ser en contra de México»."
+    },
+    {
+     "t": "p",
+     "x": "El acuerdo que estaba sobre la mesa buscaba reducir los aranceles al acero, el aluminio y los automóviles mexicanos a cambio de que México comprara más productos estadounidenses, en particular gas natural."
+    },
+    {
+     "t": "h2",
+     "x": "En cifras"
+    },
+    {
+     "t": "p",
+     "x": "El siguiente paso ya tiene fecha pero no resultado: el secretario de Economía, Marcelo Ebrard, viajará a Washington para nuevas conversaciones con su contraparte y tratar de frenar la imposición de aranceles por la Sección 301."
+    },
+    {
+     "t": "p",
+     "x": "Mientras tanto, México movió ficha en otra dirección. Los emisarios comerciales del primer ministro canadiense Mark Carney —el ministro Dominic LeBlanc y la negociadora Janice Charette— se reunieron con Ebrard al margen de la cumbre, y Carney, Sheinbaum y Lula sostienen una reunión trilateral. Ninguno de los dos líderes norteamericanos tiene prevista una reunión formal con Trump."
+    },
+    {
+     "t": "h2",
+     "x": "Impacto en México"
+    },
+    {
+     "t": "p",
+     "x": "Para la industria exportadora esto significa seguir operando con la misma incertidumbre arancelaria con la que lleva meses, ahora con una amenaza adicional en el expediente. Acero, aluminio y automotriz son los sectores en la línea de fuego, y concentran buena parte del empleo manufacturero del norte y el Bajío."
+    },
+    {
+     "t": "p",
+     "x": "El calendario aprieta: la revisión formal del T-MEC se acerca y tanto México como Canadá querían llegar a ella con una exención arancelaria ya firmada. Ninguno de los dos la consiguió."
+    },
+    {
+     "t": "h2",
+     "x": "La otra cara de la moneda"
+    },
+    {
+     "t": "p",
+     "x": "No firmar un mal acuerdo no es lo mismo que fracasar. Sheinbaum dijo en la plenaria que México y Estados Unidos tienen la relación comercial más importante del mundo, y esa es justamente la carta de México: lo que se discute es el precio de una integración que a ninguno de los dos le conviene romper. El riesgo real no es quedarse sin acuerdo en diciembre, sino llegar a la revisión del tratado con el expediente de la Sección 301 abierto."
+    },
+    {
+     "t": "h2",
+     "x": "Cómo afecta a tu bolsillo"
+    },
+    {
+     "t": "p",
+     "x": "El canal por el que esto llega a la calle es el peso. Cada episodio de tensión comercial lo presiona, y el peso ya está arriba de 20 por dólar. Banxico decide el miércoles con ese telón de fondo."
+    }
+   ]
+  },
+  {
+   "slug": "remesas-mexico-2026-bid-63736-millones",
+   "title": "México recibirá 63,736 millones de dólares en remesas este año",
+   "dek": "De cada 100 dólares que llegan a América Latina, 35 son para México. Es el año 17 consecutivo de crecimiento, pese al nuevo impuesto estadounidense.",
+   "category": "tu-bolsillo",
+   "format": "Noticia",
+   "date": "2026-12-15",
+   "readMin": 4,
+   "featured": "side",
+   "author": "redaccion",
+   "image": "wm-dolares-remesas",
+   "imageAlt": "Fajos de billetes de cien dólares",
+   "imageCaption": "Billetes de 100 dólares (imagen de archivo). Foto: Maklay62 / Wikimedia Commons, CC0.",
+   "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Money-1428594_1920.jpg",
+   "tags": [
+    "Remesas",
+    "BID",
+    "Migración",
+    "Dólar",
+    "Consumo"
+   ],
+   "source": {
+    "name": "Bloomberg Línea",
+    "url": "https://www.bloomberglinea.com/economia/los-paises-de-latinoamerica-que-recibiran-mas-dolares-y-euros-del-exterior-via-remesas-en-2026-segun-el-bid/"
+   },
+   "also": [],
+   "body": [
+    {
+     "t": "p",
+     "x": "Las remesas que llegan a América Latina y el Caribe sumarán unos 180,910 millones de dólares en 2026, 4.5% más que el año pasado, según el informe anual del Banco Interamericano de Desarrollo. Es el decimoséptimo año consecutivo de crecimiento."
+    },
+    {
+     "t": "h2",
+     "x": "En cifras"
+    },
+    {
+     "t": "p",
+     "x": "México vuelve a ser el mayor receptor con 63,736 millones de dólares, seguido de Guatemala con 26,946 millones, el Caribe con 21,750, Colombia con 13,506 y Honduras con 13,465."
+    },
+    {
+     "t": "p",
+     "x": "Puesto de otra forma: de cada 100 dólares que recibe la región, unos 35 son para México, 33 para Centroamérica, 20 para Sudamérica y 12 para el Caribe."
+    },
+    {
+     "t": "h2",
+     "x": "Lo que hay detrás"
+    },
+    {
+     "t": "p",
+     "x": "El dato llamativo es que el flujo creció pese a que desde 2026 Estados Unidos aplica un impuesto de 1% a las remesas pagadas en efectivo. «Las remesas han mostrado una notable resiliencia», dijo Felipe Muñoz Gómez, jefe de la Unidad de Migración del BID. «Son un sostén importante para millones de familias en la región»."
+    },
+    {
+     "t": "p",
+     "x": "En Centroamérica el crecimiento de 6.5% ocurre sobre una base ya muy alta: en 2025 los flujos subieron cerca de 20%, en parte por envíos extraordinarios de ahorros."
+    },
+    {
+     "t": "h2",
+     "x": "Cómo afecta a tu bolsillo"
+    },
+    {
+     "t": "p",
+     "x": "Hay un efecto que ahora mismo juega a favor de quien recibe: con el dólar arriba de 20 pesos, cada envío rinde más en moneda local que hace un año. Esa es la cara buena de la depreciación, y explica por qué el consumo en los estados con más migración aguanta mejor que el promedio nacional."
+    },
+    {
+     "t": "p",
+     "x": "Lo que conviene revisar es la comisión. Entre enviar en efectivo —ahora con 1% de impuesto en Estados Unidos— y hacerlo por transferencia digital, la diferencia en un envío mensual se acumula en varios miles de pesos al año."
+    },
+    {
+     "t": "h2",
+     "x": "Impacto en Yucatán"
+    },
+    {
+     "t": "p",
+     "x": "Yucatán no está entre los estados que más remesas reciben, pero el sureste sí se beneficia del efecto indirecto: el dinero que llega a hogares de Chiapas, Veracruz y Tabasco se gasta en comercio y servicios regionales. Es ingreso que no depende del ciclo económico mexicano, y eso lo vuelve un colchón cuando la economía local se enfría."
+    }
+   ]
+  },
+  {
+   "slug": "megacable-adquisiciones-2027-consolidacion-telecomunicaciones",
+   "title": "Megacable sale de compras: busca adquisiciones en 2027 y se abre a ser comprada",
+   "dek": "Terminó su expansión de fibra óptica y eso liberó efectivo. Trabaja con JPMorgan y ya intentó quedarse con las operaciones mexicanas de AT&T.",
+   "category": "negocios",
+   "format": "Noticia",
+   "date": "2026-12-15",
+   "readMin": 3,
+   "featured": "",
+   "author": "redaccion",
+   "image": "wm-fibra-optica-b",
+   "imageAlt": "Haz de cables de fibra óptica",
+   "imageCaption": "Cables de fibra óptica. Foto: Asurnipal / Wikimedia Commons, CC BY-SA 4.0.",
+   "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Optical_fiber_cable-01ASD.jpg",
+   "tags": [
+    "Megacable",
+    "Telecomunicaciones",
+    "Fusiones",
+    "América Móvil",
+    "JPMorgan"
+   ],
+   "source": {
+    "name": "Bloomberg Línea",
+    "url": "https://www.bloomberglinea.com/latinoamerica/mexico/megacable-explora-posibles-adquisiciones-en-mexico-para-2027/"
+   },
+   "also": [],
+   "body": [
+    {
+     "t": "p",
+     "x": "Megacable está estudiando compras para 2027. Terminó su expansión de red de fibra óptica, eso liberó liquidez, y ahora trabaja principalmente con JPMorgan explorando operaciones. Su director general, Enrique Yamuni, dijo en entrevista que la empresa está abierta tanto a adquirir competidores como a ser adquirida."
+    },
+    {
+     "t": "h2",
+     "x": "En cifras"
+    },
+    {
+     "t": "p",
+     "x": "La compañía, con sede en Guadalajara, quiere pasar de 17% a 25% de cuota de mercado en los próximos dos años y medio en las ciudades donde amplió su red: Ciudad de México, Monterrey y Ciudad Juárez."
+    },
+    {
+     "t": "p",
+     "x": "Ya intentó una compra grande y la perdió: presentó una oferta por las operaciones mexicanas de AT&T. «No lo conseguimos, y no estoy seguro de por qué. Creemos que nuestra oferta era muy buena, pero el vendedor no nos eligió», dijo Yamuni."
+    },
+    {
+     "t": "h2",
+     "x": "Lo que hay detrás"
+    },
+    {
+     "t": "p",
+     "x": "El argumento de fondo es la estructura del mercado: la telefonía fija mexicana tiene cuatro operadores principales y está, en palabras de Yamuni, muy saturada frente a otros países de América. Eso deja «un amplio margen para la consolidación»."
+    },
+    {
+     "t": "p",
+     "x": "Hay una fecha que puede cambiar el tablero: en 2027 se revisa la declaración de preponderancia de América Móvil. Yamuni espera que las autoridades mejoren las condiciones en que los competidores acceden a la infraestructura de esa empresa, incluidas las redes de fibra y los postes eléctricos."
+    },
+    {
+     "t": "h2",
+     "x": "¿Un impulso o un reto?"
+    },
+    {
+     "t": "p",
+     "x": "Para el usuario, más consolidación es una moneda de dos caras. Un competidor más grande puede de verdad disputarle mercado al dominante y empujar precios a la baja; pero pasar de cuatro operadores a tres en un mercado ya concentrado históricamente ha significado lo contrario. Lo que decida el regulador en 2027 sobre el acceso a infraestructura pesa más que cualquier compra."
+    }
+   ]
+  },
+  {
+   "slug": "cobre-minimo-un-ano-dudas-ia-alzas-tasas",
+   "title": "El cobre cae a su nivel más bajo en un año y se aleja de su récord",
+   "dek": "Tocó 11,490 dólares por tonelada, lejos de los casi 15,000 de septiembre. Las dudas sobre el gasto en inteligencia artificial y el dólar fuerte lo arrastran.",
+   "category": "mercados",
+   "format": "Noticia",
+   "date": "2026-12-15",
+   "readMin": 3,
+   "featured": "",
+   "author": "redaccion",
+   "image": "wm-chuquicamata-c",
+   "imageAlt": "Vista de los bancos de explotación de una mina de cobre a cielo abierto",
+   "imageCaption": "Mina de cobre de Chuquicamata, en Calama, Chile. Foto: Diego Delso / Wikimedia Commons, CC BY-SA 4.0.",
+   "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Mina_de_Chuquicamata,_Calama,_Chile,_2016-02-01,_DD_120.JPG",
+   "tags": [
+    "Cobre",
+    "Materias primas",
+    "Grupo México",
+    "Fed",
+    "Inteligencia artificial"
+   ],
+   "source": {
+    "name": "Bloomberg Línea",
+    "url": "https://www.bloomberglinea.com/mercados/cobre-profundiza-su-caida-y-toca-su-nivel-mas-bajo-en-un-ano-por-temores-sobre-la-ia-y-nuevas-alzas-de-tasas/"
+   },
+   "also": [],
+   "body": [
+    {
+     "t": "p",
+     "x": "El cobre llegó a caer 1.4% el martes, hasta 11,490.50 dólares por tonelada en la Bolsa de Metales de Londres, su nivel más bajo en un año, antes de recuperar la mayor parte de las pérdidas."
+    },
+    {
+     "t": "h2",
+     "x": "En cifras"
+    },
+    {
+     "t": "p",
+     "x": "La distancia con el récord es considerable: en septiembre el metal rozó los 15,000 dólares por tonelada. Hace apenas una semana cotizaba por encima de 12,200."
+    },
+    {
+     "t": "h2",
+     "x": "Lo que hay detrás"
+    },
+    {
+     "t": "p",
+     "x": "Tres fuerzas empujan en la misma dirección: las expectativas de nuevas alzas de tasas de la Fed, la fortaleza del dólar y el nerviosismo bursátil sobre si el gasto en inteligencia artificial es sostenible."
+    },
+    {
+     "t": "p",
+     "x": "El detonante del martes fueron la caída del índice Kospi de Corea del Sur —un termómetro del comercio ligado a la IA— y los comentarios del presidente de la Fed de San Luis, Alberto Musalem, quien dijo que las tasas todavía estimulan la economía estadounidense y que hacen falta más subidas para llevar la inflación al 2%."
+    },
+    {
+     "t": "h2",
+     "x": "Impacto en México"
+    },
+    {
+     "t": "p",
+     "x": "El cobre es la materia prima que más conecta a México con este ciclo: Grupo México es uno de los mayores productores del mundo y su filial Southern Copper figura entre las empresas latinoamericanas más valiosas en Wall Street, con una capitalización cercana a los 123,000 millones de dólares."
+    },
+    {
+     "t": "p",
+     "x": "Un cobre a la baja golpea sus ingresos y, por el tamaño de la empresa, se nota en el índice de la Bolsa Mexicana y en los fondos que lo replican."
+    },
+    {
+     "t": "h2",
+     "x": "La otra cara de la moneda"
+    },
+    {
+     "t": "p",
+     "x": "El mismo informe trae un dato que apunta en sentido contrario: la Bolsa de Londres tuvo que intervenir por tercera vez en el mercado del aluminio por una contracción histórica de oferta. En metales industriales, la demanda estructural por electrificación sigue ahí; lo que cambió es el apetito financiero de corto plazo."
+    }
+   ]
+  },
+  {
+   "slug": "bitcoin-debajo-45000-diciembre-tasas-computacion-cuantica",
+   "title": "El bitcoin pierde una quinta parte de su valor en lo que va de diciembre",
+   "dek": "Cayó por debajo de los 45,000 dólares. Las dudas sobre la computación cuántica y la expectativa de más alzas de tasas lo dejaron moviéndose como una acción tecnológica.",
+   "category": "mercados",
+   "format": "Noticia",
+   "date": "2026-12-15",
+   "readMin": 3,
+   "featured": "",
+   "author": "redaccion",
+   "image": "wm-bitcoin-mano-b",
+   "imageAlt": "Mano sosteniendo una moneda física de bitcoin",
+   "imageCaption": "Representación física de un bitcoin (imagen de archivo). Foto: Shixart1985 / Wikimedia Commons, CC BY 2.0.",
+   "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Close-up_of_a_Bitcoin_physical_coin_in_a_womans_hand_and_a_laptop_on_her_lap.jpg",
+   "tags": [
+    "Bitcoin",
+    "Criptomonedas",
+    "Tasas de interés",
+    "Volatilidad",
+    "Ether"
+   ],
+   "source": {
+    "name": "Bloomberg Línea",
+    "url": "https://www.bloomberglinea.com/cripto/bitcoin-cae-por-debajo-de-us45000-ante-temores-por-las-tasas-y-la-desaceleracion-economica/"
+   },
+   "also": [],
+   "body": [
+    {
+     "t": "p",
+     "x": "El bitcoin perforó los 45,000 dólares durante la sesión asiática del martes. Llegó a hundirse 3.9% y cotizaba alrededor de 44,700. El ether cayó hasta 4%, hasta unos 1,380 dólares, y las criptomonedas de menor capitalización lo siguieron."
+    },
+    {
+     "t": "h2",
+     "x": "En cifras"
+    },
+    {
+     "t": "p",
+     "x": "Desde el 2 de diciembre, el bitcoin ha perdido más de 20% de su valor: una quinta parte en dos semanas."
+    },
+    {
+     "t": "h2",
+     "x": "Lo que hay detrás"
+    },
+    {
+     "t": "p",
+     "x": "El detonante inicial fue técnico y poco común: los temores sobre la seguridad criptográfica de los activos digitales frente a los avances en inteligencia artificial y computación cuántica. A eso se sumó lo macroeconómico, que es lo que mandó esta semana: tasas más altas y expectativas de un crecimiento más lento vuelven menos atractivo cualquier activo de riesgo."
+    },
+    {
+     "t": "p",
+     "x": "Lo que resume el episodio es cómo se está comportando. El bitcoin cayó al mismo tiempo que las bolsas asiáticas, por las mismas dudas sobre la IA, sin un factor propio detrás."
+    },
+    {
+     "t": "h2",
+     "x": "La otra cara de la moneda"
+    },
+    {
+     "t": "p",
+     "x": "Esa correlación es el dato que más debería interesar a quien compró bitcoin. Durante años el argumento de venta fue que servía para diversificar, porque se movía distinto a las acciones. Diciembre está mostrando lo contrario: se mueve como una acción tecnológica, y en la misma dirección, justo cuando la diversificación haría falta."
+    },
+    {
+     "t": "h2",
+     "x": "Cómo afecta a tu bolsillo"
+    },
+    {
+     "t": "p",
+     "x": "Si tienes exposición a criptomonedas, la lectura práctica no es si va a rebotar, sino revisar cuánto de tu cartera está expuesto a un solo tema: las criptomonedas y las acciones de inteligencia artificial están cayendo por el mismo motivo. Esto es información general, no una recomendación de inversión."
+    }
+   ]
+  },
+  {
+   "slug": "economia-china-pierde-impulso-produccion-industrial-consumo",
+   "title": "La economía de China se enfría: la producción industrial crece menos de lo esperado",
+   "dek": "El avance de las fábricas se desaceleró por segundo mes y la inversión en activos fijos se contrajo 8.9%. El consumo interno sigue deprimido.",
+   "category": "mundo",
+   "format": "Noticia",
+   "date": "2026-12-15",
+   "readMin": 3,
+   "featured": "",
+   "author": "redaccion",
+   "image": "wm-yangshan-c",
+   "imageAlt": "Grúas y contenedores en un puerto de aguas profundas",
+   "imageCaption": "Puerto de Yangshan, en Shanghái. Foto: Reb42 / Wikimedia Commons, CC BY 3.0.",
+   "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Yangshan-Port-Containers.jpg",
+   "tags": [
+    "China",
+    "Producción industrial",
+    "Consumo",
+    "Exportaciones",
+    "Materias primas"
+   ],
+   "source": {
+    "name": "Bloomberg Línea",
+    "url": "https://www.bloomberglinea.com/economia/economia-de-china-pierde-impulso-produccion-industrial-crece-menos-de-lo-esperado-y-consumo-sigue-debil/"
+   },
+   "also": [],
+   "body": [
+    {
+     "t": "p",
+     "x": "La economía china entró al último mes del año perdiendo impulso. La producción de fábricas y minas creció 4.6% anual en noviembre, su segunda desaceleración consecutiva y por debajo de casi todas las previsiones de los economistas encuestados por Bloomberg."
+    },
+    {
+     "t": "h2",
+     "x": "En cifras"
+    },
+    {
+     "t": "p",
+     "x": "La inversión en activos fijos agravó su contracción hasta 8.9% en los primeros once meses del año. Las ventas al por menor crecieron apenas 0.5%, menos de lo previsto."
+    },
+    {
+     "t": "p",
+     "x": "«Es realmente difícil encontrar algún motivo de optimismo en las cifras generales que hemos visto hoy en todos los ámbitos, desde el consumo hasta la producción», dijo Peiqian Liu, economista para Asia de Fidelity International."
+    },
+    {
+     "t": "h2",
+     "x": "Lo que hay detrás"
+    },
+    {
+     "t": "p",
+     "x": "El dato desmonta una idea cómoda: que el auge exportador chino alcanzaría para sostener a sus fábricas. No está alcanzando, y la demanda interna sigue deprimida."
+    },
+    {
+     "t": "p",
+     "x": "Liu matiza con lo que llama una economía «de dos velocidades»: las ventas de bienes y automóviles se han convertido en un lastre, mientras los servicios y el consumo en línea se mantienen estables."
+    },
+    {
+     "t": "h2",
+     "x": "Impacto en México"
+    },
+    {
+     "t": "p",
+     "x": "China es el principal comprador de materias primas del mundo, y su enfriamiento es parte de lo que explica el cobre en mínimos de un año. Para América Latina, una China que consume menos metal y menos petróleo es menos ingreso por exportaciones."
+    },
+    {
+     "t": "p",
+     "x": "Para México hay un segundo canal, menos visible: cuando la demanda interna china se debilita, su producción busca salida en otros mercados. Es exactamente el argumento del exceso de capacidad que Estados Unidos está usando ahora también contra México."
+    }
+   ]
+  },
+  {
+   "slug": "goldman-recorta-crecimiento-eeuu-2027-recesion-20-por-ciento",
+   "title": "Goldman recorta su pronóstico para Estados Unidos y sube la probabilidad de recesión a 20%",
+   "dek": "Bajó el crecimiento de 2027 a 2% por el endurecimiento financiero y las dudas sobre la inversión en inteligencia artificial. Revisó su propio escenario un mes después de publicarlo.",
+   "category": "economia",
+   "format": "Noticia",
+   "date": "2026-12-15",
+   "readMin": 3,
+   "featured": "",
+   "author": "redaccion",
+   "image": "wm-fed-washington-b",
+   "imageAlt": "Fachada del edificio de la Reserva Federal en Washington",
+   "imageCaption": "Sede de la Reserva Federal en Washington. Foto: Tony Webster / Wikimedia Commons, CC BY 2.0.",
+   "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:The_Federal_Reserve_-_Washington_DC.jpg",
+   "tags": [
+    "Goldman Sachs",
+    "Estados Unidos",
+    "Recesión",
+    "Fed",
+    "Inteligencia artificial"
+   ],
+   "source": {
+    "name": "Bloomberg Línea",
+    "url": "https://www.bloomberglinea.com/mundo/estados-unidos/goldman-sachs-recorta-su-prevision-de-crecimiento-de-eeuu-para-2027-por-volatilidad-financiera/"
+   },
+   "also": [],
+   "body": [
+    {
+     "t": "p",
+     "x": "Goldman Sachs rebajó su pronóstico de crecimiento para Estados Unidos poco más de un mes después de haber publicado sus perspectivas para 2027. Lo recortó 30 puntos base, a 2%, comparando el cuarto trimestre de 2027 contra el de este año."
+    },
+    {
+     "t": "h2",
+     "x": "En cifras"
+    },
+    {
+     "t": "p",
+     "x": "También subió su probabilidad de recesión a doce meses de 15% a «un 20%, que sigue siendo bajo»."
+    },
+    {
+     "t": "h2",
+     "x": "Lo que hay detrás"
+    },
+    {
+     "t": "p",
+     "x": "Los economistas Jessica Rindels y David Mericle citan dos causas en su nota a clientes: el endurecimiento de las condiciones financieras por las decisiones de la Reserva Federal, que subió tasas la semana pasada y apuntó a más alzas, y «las preocupaciones sobre la sostenibilidad del auge de la inversión en inteligencia artificial»."
+    },
+    {
+     "t": "p",
+     "x": "El propio banco ya había señalado en noviembre que una decepción con el gasto de capital en IA era uno de los riesgos del año. Lo que cambió en un mes es que ese riesgo dejó de ser hipotético."
+    },
+    {
+     "t": "h2",
+     "x": "Impacto en México"
+    },
+    {
+     "t": "p",
+     "x": "La economía mexicana crece al ritmo de la demanda estadounidense. Con el consenso en 2% para México en 2027 y ahora Estados Unidos revisado también a 2%, el margen se estrecha: no hay motor externo que compense una demanda interna floja."
+    },
+    {
+     "t": "h2",
+     "x": "La otra cara de la moneda"
+    },
+    {
+     "t": "p",
+     "x": "Conviene leer el número completo: 20% de probabilidad de recesión significa 80% de probabilidad de que no la haya, y el propio banco lo califica de bajo. El dato no anuncia una crisis; mide cuánto se ha encarecido el dinero y cuánta duda hay sobre un solo tema, la inteligencia artificial, del que hoy depende buena parte del crecimiento estadounidense."
+    }
+   ]
+  },
+  {
    "slug": "eeuu-exceso-capacidad-mexico-aranceles-g20",
    "title": "Estados Unidos acusa a México de exceso de capacidad y abre la puerta a nuevos aranceles",
    "dek": "La investigación de la USTR concluyó que las prácticas comerciales mexicanas justifican «tomar medidas». Llegó dos días antes del G20, y ahí ya nadie espera que se firme el acuerdo.",
@@ -82,7 +598,7 @@
    "format": "Análisis",
    "date": "2026-12-14",
    "readMin": 5,
-   "featured": "hero",
+   "featured": "",
    "author": "redaccion",
    "image": "wm-winder-ustr-b",
    "imageAlt": "Edificio Winder, sede de la Oficina del Representante Comercial de Estados Unidos en Washington",
@@ -176,7 +692,7 @@
    "format": "Guía",
    "date": "2026-12-14",
    "readMin": 4,
-   "featured": "side",
+   "featured": "",
    "author": "redaccion",
    "image": "wm-monedas-aguinaldo-b",
    "imageAlt": "Pila de monedas",
@@ -17640,51 +18156,63 @@
    "format": "Noticia"
   }
  ],
- "version": "2026-12-14",
+ "version": "2026-12-15",
  "indicators": {
-  "date": "14 dic 2026",
+  "date": "15 dic 2026",
   "items": [
    [
-    "S&P 500",
-    "-9.6%",
-    "desde su máximo de octubre",
-    "-9.6%"
+    "Remesas a México",
+    "US$63,736 M",
+    "estimado 2026 (BID)",
+    "+4.5% región"
    ],
    [
-    "Bonos alto rendimiento",
-    "372 pb",
-    "diferencial en EE.UU.",
+    "Remesas a LatAm",
+    "US$180,910 M",
+    "2026, 17º año de alza",
+    "+4.5%"
+   ],
+   [
+    "Cobre",
+    "US$11,490",
+    "por tonelada, mínimo de un año",
+    "-1.4%"
+   ],
+   [
+    "Bitcoin",
+    "US$44,700",
+    "por debajo de 45 mil",
+    "-3.9%"
+   ],
+   [
+    "Producción industrial China",
+    "+4.6%",
+    "anual, noviembre",
     ""
    ],
    [
-    "Construcción México",
-    "+10.6%",
-    "anual, octubre",
-    "+10.6%"
-   ],
-   [
-    "Actividad industrial",
-    "+3.1%",
-    "anual, octubre",
-    "+3.1%"
-   ],
-   [
-    "Probabilidad de caída del PIB",
-    "38%",
-    "4T, analistas de Banxico",
+    "Ventas al menudeo China",
+    "+0.5%",
+    "anual, noviembre",
     ""
    ],
    [
-    "Aguinaldo exento de ISR",
-    "$3,519.30",
-    "en 2026",
-    ""
+    "Crecimiento EE.UU. 2027",
+    "2.0%",
+    "Goldman, antes 2.3%",
+    "-30 pb"
+   ],
+   [
+    "Probabilidad de recesión",
+    "20%",
+    "EE.UU. a 12 meses (Goldman)",
+    "+5 pp"
    ],
    [
     "Dólar",
     "$20.0148",
     "cierre del 10 de diciembre",
-    "máx. 52 semanas"
+    ""
    ],
    [
     "Tasa Banxico",
@@ -17699,21 +18227,9 @@
     ""
    ],
    [
-    "Petrobras",
-    "1ª",
-    "empresa más valiosa de LatAm en Wall Street",
-    ""
-   ],
-   [
-    "Inflación México",
-    "3.88%",
-    "noviembre, anual",
-    ""
-   ],
-   [
-    "Jitomate",
-    "+41.39%",
-    "mensual, noviembre",
+    "Construcción México",
+    "+10.6%",
+    "anual, octubre",
     ""
    ]
   ]
