@@ -85,10 +85,10 @@
    "featured": "",
    "author": "redaccion",
    "byline": "Paulina Méndez",
-   "image": "wm-parador-uaymitun",
-   "imageAlt": "Mirador y palapa del Parador Turístico de Uaymitún, sobre la carretera Progreso–Telchac",
-   "imageCaption": "Parador Turístico de Uaymitún, en el kilómetro 15 de la carretera costera de Yucatán. Foto: -Luyten- / Wikimedia Commons, dominio público.",
-   "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Uaymitun.jpg",
+   "image": "wm-flamingos-grua",
+   "imageAlt": "Colonia de flamingos en la costa de Yucatán con edificios y una grúa de construcción al fondo",
+   "imageCaption": "Flamingos en la costa de Yucatán, con edificios y una grúa de construcción en el horizonte. Foto: Esteban-dupinet / Wikimedia Commons, CC BY-SA 4.0.",
+   "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Flamencos_en_medio_del_crecimiento_urbano.jpg",
    "tags": [
     "Uaymitún",
     "Inmobiliario",
@@ -101,7 +101,7 @@
    "body": [
     {
      "t": "p",
-     "x": "Uaymitún, en la costa de Yucatán, dejó de ser solo la parada para ver flamencos: hoy es uno de los tramos más cotizados para invertir en el corredor Progreso–Telchac. Playa tranquila, cercanía con Mérida y precios de entrada todavía accesibles explican por qué cada vez más compradores voltean hacia este tramo de la costa."
+     "x": "**Uaymitún, en la costa de Yucatán, dejó de ser solo la parada para ver flamingos: hoy es uno de los tramos más cotizados para invertir en el corredor Progreso–Telchac.** Playa tranquila, cercanía con Mérida y precios de entrada todavía accesibles explican por qué cada vez más compradores voltean hacia este tramo de la costa."
     },
     {
      "t": "p",
@@ -112,32 +112,49 @@
      "x": "¿Cuánto cuesta un terreno en Uaymitún? En cifras"
     },
     {
-     "t": "p",
-     "x": "Lote frente al mar, corredor Progreso–Telchac: 1.2 a 2 millones de pesos por metro lineal de playa ([Tribuna de México](https://tribunademexico.com/advierten-burbuja-inmobiliaria-en-yucatan-por-precios-record-y-saturacion-urbana/), mayo 2026)."
-    },
-    {
-     "t": "p",
-     "x": "Lotes a pasos del mar en Uaymitún y San Benito: 3,200 a 6,750 pesos por m², en precios de lista ([Lamudi](https://www.lamudi.com.mx/yucatan/ixil/uaymitun/terreno/for-sale/), diciembre 2026)."
-    },
-    {
-     "t": "p",
-     "x": "Boleto de entrada: desde unos 725 mil pesos por 160 m² en preventa ([Lamudi](https://www.lamudi.com.mx/yucatan/ixil/uaymitun/terreno/for-sale/), diciembre 2026)."
-    },
-    {
-     "t": "p",
-     "x": "Plusvalía anual estimada en la costa: 8 a 15%, según comercializadoras ([Futura Capital](https://futuracapital.mx/blog/precio-metro-cuadrado-sisal-yucatan) y [Senso Real Estate](https://sensorealestate.com/es/blog/vivir-playa-progreso-chelem/))."
-    },
-    {
-     "t": "p",
-     "x": "Renta por noche en temporada alta, en Progreso y Chicxulub: 3,000 a 6,000 pesos ([Senso Real Estate](https://sensorealestate.com/es/blog/vivir-playa-progreso-chelem/))."
-    },
-    {
-     "t": "p",
-     "x": "Ocupación anual de una casa vacacional: 55 a 65% ([Senso Real Estate](https://sensorealestate.com/es/blog/vivir-playa-progreso-chelem/))."
-    },
-    {
-     "t": "p",
-     "x": "Ocupación en fines de semana de verano en Progreso: más de 95% ([Por Esto](https://www.poresto.com/yucatan/2026/7/11/progreso-vive-lleno-total-casas-de-playa-superan-el-95-de-ocupacion-en-vacaciones.html), julio 2026)."
+     "t": "table",
+     "head": [
+      "Indicador",
+      "Dato",
+      "Fuente"
+     ],
+     "rows": [
+      [
+       "Lote frente al mar, corredor Progreso–Telchac",
+       "1.2 a 2 millones de pesos por metro lineal de playa",
+       "[Tribuna de México](https://tribunademexico.com/advierten-burbuja-inmobiliaria-en-yucatan-por-precios-record-y-saturacion-urbana/), mayo 2026"
+      ],
+      [
+       "Lotes a pasos del mar en Uaymitún y San Benito",
+       "3,200 a 6,750 pesos por m² (precios de lista)",
+       "[Lamudi](https://www.lamudi.com.mx/yucatan/ixil/uaymitun/terreno/for-sale/), diciembre 2026"
+      ],
+      [
+       "Boleto de entrada",
+       "Desde unos 725 mil pesos por 160 m² en preventa",
+       "[Lamudi](https://www.lamudi.com.mx/yucatan/ixil/uaymitun/terreno/for-sale/), diciembre 2026"
+      ],
+      [
+       "Plusvalía anual estimada en la costa",
+       "8 a 15%, según comercializadoras",
+       "[Futura Capital](https://futuracapital.mx/blog/precio-metro-cuadrado-sisal-yucatan), [Senso Real Estate](https://sensorealestate.com/es/blog/vivir-playa-progreso-chelem/)"
+      ],
+      [
+       "Renta por noche en temporada alta (Progreso y Chicxulub)",
+       "3,000 a 6,000 pesos",
+       "[Senso Real Estate](https://sensorealestate.com/es/blog/vivir-playa-progreso-chelem/)"
+      ],
+      [
+       "Ocupación anual de una casa vacacional",
+       "55 a 65%",
+       "[Senso Real Estate](https://sensorealestate.com/es/blog/vivir-playa-progreso-chelem/)"
+      ],
+      [
+       "Ocupación en fines de semana de verano (Progreso)",
+       "Más de 95%",
+       "[Por Esto](https://www.poresto.com/yucatan/2026/7/11/progreso-vive-lleno-total-casas-de-playa-superan-el-95-de-ocupacion-en-vacaciones.html), julio 2026"
+      ]
+     ]
     },
     {
      "t": "p",
@@ -149,15 +166,21 @@
     },
     {
      "t": "p",
-     "x": "La primera fila ya casi no existe. El frente de playa entre Progreso y Telchac se cotiza por metro lineal y hay operaciones que rondan los 15 millones de pesos por terreno. Con ese techo, la demanda se recorre a la segunda y tercera fila, donde están los lotes de Uaymitún que hoy se ofrecen por menos de un millón."
+     "x": "**La primera fila ya casi no existe.** El frente de playa entre Progreso y Telchac se cotiza por metro lineal y hay operaciones que rondan los 15 millones de pesos por terreno. Con ese techo, la demanda se recorre a la segunda y tercera fila, donde están los lotes de Uaymitún que hoy se ofrecen por menos de un millón."
     },
     {
      "t": "p",
-     "x": "Mérida empuja. La vivienda en Yucatán cerró 2025 con un precio promedio de 2.25 millones de pesos y un alza anual de 10.6%. Cuando la capital se encarece, la casa de playa a menos de una hora se vuelve la siguiente compra de la clase media alta y del inversionista foráneo."
+     "x": "**Mérida empuja.** La vivienda en Yucatán cerró 2025 con un precio promedio de 2.25 millones de pesos y un alza anual de 10.6%. Cuando la capital se encarece, la casa de playa a menos de una hora se vuelve la siguiente compra de la clase media alta y del inversionista foráneo."
     },
     {
      "t": "p",
-     "x": "El turismo regresó al kilómetro 15. El Parador Turístico de Uaymitún reabrió en julio de 2026, tras seis años cerrado, con mirador gratuito para observar flamencos y zona de comida. Es inversión pública que le da a la zona algo que no tenía: un motivo para detenerse, no solo para pasar."
+     "x": "**El turismo regresó al kilómetro 15.** El Parador Turístico de Uaymitún reabrió en julio de 2026, tras seis años cerrado, con mirador gratuito para observar flamingos y zona de comida. Es inversión pública que le da a la zona algo que no tenía: un motivo para detenerse, no solo para pasar."
+    },
+    {
+     "t": "img",
+     "src": "wm-flamingos-ria",
+     "alt": "Grupo de flamingos en una ría de la costa de Yucatán",
+     "cap": "Los flamingos son el principal atractivo del mirador de Uaymitún. Foto: Adam Baker / Wikimedia Commons, CC BY 2.0."
     },
     {
      "t": "h2",
@@ -165,15 +188,21 @@
     },
     {
      "t": "p",
-     "x": "El lote es la puerta de entrada. Con un boleto menor a un millón de pesos permite tomar posición en la zona, capturar la plusvalía al vender o construir más adelante. No genera renta por sí solo: su ganancia llega con el tiempo."
+     "x": "**El lote es la puerta de entrada.** Con un boleto menor a un millón de pesos permite tomar posición en la zona, capturar la plusvalía al vender o construir más adelante. No genera renta por sí solo: su ganancia llega con el tiempo."
     },
     {
      "t": "p",
-     "x": "Una casa sí genera flujo, pero por temporadas. En Semana Santa de 2026, una casa frente al mar con alberca en Chicxulub se rentó entre 25 mil y 60 mil pesos por semana, hasta 30% más que un año antes. En verano, las casas de playa de Progreso rebasaron 95% de ocupación los fines de semana."
+     "x": "**Una casa sí genera flujo, pero por temporadas.** En Semana Santa de 2026, una casa frente al mar con alberca en Chicxulub se rentó entre 25 mil y 60 mil pesos por semana, hasta 30% más que un año antes. En verano, las casas de playa de Progreso rebasaron 95% de ocupación los fines de semana."
+    },
+    {
+     "t": "img",
+     "src": "wm-casas-telchac",
+     "alt": "Casas frente al mar al atardecer en la costa de Yucatán",
+     "cap": "Casas frente al mar en Telchac Puerto, en el mismo corredor costero. Foto: AlejandroLinaresGarcia / Wikimedia Commons, CC BY-SA 4.0."
     },
     {
      "t": "p",
-     "x": "El ejercicio. Una casa que cobre 3,000 pesos por noche y se ocupe 55% del año ingresa cerca de 600 mil pesos brutos. Sobre una propiedad de 5 millones, eso es alrededor de 12% antes de gastos. Es un cálculo ilustrativo, no una proyección: falta restar administración, comisiones de plataforma, mantenimiento por salitre, luz e impuestos."
+     "x": "**El ejercicio.** Una casa que cobre 3,000 pesos por noche y se ocupe 55% del año ingresa cerca de 600 mil pesos brutos. Sobre una propiedad de 5 millones, eso es alrededor de 12% antes de gastos. Es un cálculo ilustrativo, no una proyección: falta restar administración, comisiones de plataforma, mantenimiento por salitre, luz e impuestos."
     },
     {
      "t": "p",
@@ -184,56 +213,32 @@
      "x": "Lo que conviene saber antes de invertir en la playa"
     },
     {
-     "t": "p",
-     "x": "Compara con operaciones reales. Los precios publicados son de lista; pide referencias de ventas cerradas en la zona."
-    },
-    {
-     "t": "p",
-     "x": "Mercado en maduración. Tras varios años de alzas, voces del sector anticipan que los precios se moderen. Buena ubicación y papeles en regla marcan la diferencia."
-    },
-    {
-     "t": "p",
-     "x": "Servicios. Pregunta por agua, luz y drenaje: en la costa, algunos desarrollos aún operan con pozo y fosa séptica."
-    },
-    {
-     "t": "p",
-     "x": "Presupuesto de obra. Construir en la playa cuesta entre 15 y 25% más que en Mérida, y la luz entre 15 y 30% más."
-    },
-    {
-     "t": "p",
-     "x": "Zona federal. Los primeros 20 metros desde la línea de mar son de la nación y no se construyen."
-    },
-    {
-     "t": "p",
-     "x": "Horizonte. Un lote rinde más a quien puede esperar al comprador correcto."
-    },
-    {
-     "t": "p",
-     "x": "Clima. La temporada de huracanes va de junio a noviembre; el seguro es parte de la cuenta."
+     "t": "list",
+     "kind": "bullet",
+     "items": [
+      "**Compara con operaciones reales.** Los precios publicados son de lista; pide referencias de ventas cerradas en la zona.",
+      "**Mercado en maduración.** Tras varios años de alzas, voces del sector anticipan que los precios se moderen. Buena ubicación y papeles en regla marcan la diferencia.",
+      "**Servicios.** Pregunta por agua, luz y drenaje: en la costa, algunos desarrollos aún operan con pozo y fosa séptica.",
+      "**Presupuesto de obra.** Construir en la playa cuesta entre 15 y 25% más que en Mérida, y la luz entre 15 y 30% más.",
+      "**Zona federal.** Los primeros 20 metros desde la línea de mar son de la nación y no se construyen.",
+      "**Horizonte.** Un lote rinde más a quien puede esperar al comprador correcto.",
+      "**Clima.** La temporada de huracanes va de junio a noviembre; el seguro es parte de la cuenta."
+     ]
     },
     {
      "t": "h2",
      "x": "Qué revisar antes de comprar un terreno en la playa"
     },
     {
-     "t": "p",
-     "x": "1. Papeles. Que sea propiedad privada con escritura, no terreno ejidal ni cesión de derechos."
-    },
-    {
-     "t": "p",
-     "x": "2. Permisos. Uso de suelo y autorización ambiental del desarrollo."
-    },
-    {
-     "t": "p",
-     "x": "3. Servicios. Quién lleva agua, luz y drenaje, cuándo y a qué costo."
-    },
-    {
-     "t": "p",
-     "x": "4. Costo total. Al precio del lote hay que sumar escrituración, avalúo, impuestos y, si se construye, el sobrecosto de la costa."
-    },
-    {
-     "t": "p",
-     "x": "5. Salida. A quién se le venderá y en cuánto tiempo. Sin plan de salida, la plusvalía se queda en papel."
+     "t": "list",
+     "kind": "ordered",
+     "items": [
+      "**Papeles.** Que sea propiedad privada con escritura, no terreno ejidal ni cesión de derechos.",
+      "**Permisos.** Uso de suelo y autorización ambiental del desarrollo.",
+      "**Servicios.** Quién lleva agua, luz y drenaje, cuándo y a qué costo.",
+      "**Costo total.** Al precio del lote hay que sumar escrituración, avalúo, impuestos y, si se construye, el sobrecosto de la costa.",
+      "**Salida.** A quién se le venderá y en cuánto tiempo. Sin plan de salida, la plusvalía se queda en papel."
+     ]
     },
     {
      "t": "p",
@@ -244,7 +249,7 @@
      "x": "Preguntas frecuentes sobre invertir en Uaymitún"
     },
     {
-     "t": "h2",
+     "t": "h3",
      "x": "¿Es buena inversión Uaymitún?"
     },
     {
@@ -252,7 +257,7 @@
      "x": "Tiene tres factores a favor: cercanía con Mérida, frente de playa cada vez más escaso y alta demanda vacacional en temporada. El resultado depende del precio de compra y del plazo."
     },
     {
-     "t": "h2",
+     "t": "h3",
      "x": "¿Dónde está Uaymitún?"
     },
     {
@@ -260,7 +265,7 @@
      "x": "En la costa norte de Yucatán, sobre la carretera Progreso–Telchac Puerto. Su parador turístico está en el kilómetro 15, a menos de una hora de Mérida."
     },
     {
-     "t": "h2",
+     "t": "h3",
      "x": "¿Cuánto cuesta un terreno en Uaymitún?"
     },
     {
@@ -268,7 +273,7 @@
      "x": "Los lotes a pasos del mar se anuncian entre 3,200 y 6,750 pesos por m². En preventa hay opciones desde unos 725 mil pesos por 160 m². Frente al mar el precio se mide por metro lineal: de 1.2 a 2 millones de pesos."
     },
     {
-     "t": "h2",
+     "t": "h3",
      "x": "¿Cuánta plusvalía tiene Uaymitún?"
     },
     {
@@ -276,7 +281,7 @@
      "x": "Las comercializadoras hablan de 8 a 15% anual en la costa yucateca. No hay un índice oficial que lo confirme, así que conviene tomarlo como estimación y no como garantía."
     },
     {
-     "t": "h2",
+     "t": "h3",
      "x": "¿Qué deja más, un terreno o una casa de playa?"
     },
     {
@@ -284,7 +289,7 @@
      "x": "Son negocios distintos. El terreno solo gana si sube de precio y se vende. La casa genera renta vacacional, pero exige construir, administrar y dar mantenimiento."
     },
     {
-     "t": "h2",
+     "t": "h3",
      "x": "¿Cuánto se gana rentando una casa de playa en Yucatán?"
     },
     {
@@ -292,7 +297,7 @@
      "x": "En temporada alta, una casa bien ubicada en Progreso o Chicxulub cobra de 3,000 a 6,000 pesos por noche. La ocupación anual ronda 55 a 65%, concentrada en Semana Santa y verano."
     },
     {
-     "t": "h2",
+     "t": "h3",
      "x": "¿Se puede construir frente al mar?"
     },
     {
@@ -300,7 +305,7 @@
      "x": "No en los primeros 20 metros desde la línea de mar: esa franja es zona federal y pertenece a la nación."
     },
     {
-     "t": "h2",
+     "t": "h3",
      "x": "¿Un extranjero puede comprar en la playa de Yucatán?"
     },
     {
@@ -308,7 +313,7 @@
      "x": "Sí, mediante un fideicomiso bancario. Abrirlo cuesta entre 35 mil y 60 mil pesos, más una cuota anual de 9 mil a 18 mil."
     },
     {
-     "t": "h2",
+     "t": "h3",
      "x": "¿Qué debo cuidar al comprar un terreno en la costa?"
     },
     {
@@ -320,34 +325,20 @@
      "x": "Fuentes"
     },
     {
-     "t": "p",
-     "x": "[Advierten burbuja inmobiliaria en Yucatán](https://tribunademexico.com/advierten-burbuja-inmobiliaria-en-yucatan-por-precios-record-y-saturacion-urbana/), Tribuna de México, 7 de mayo de 2026: precios por metro lineal, precio promedio de vivienda, servicios y postura de Grupo Masiv."
-    },
-    {
-     "t": "p",
-     "x": "[Parador Turístico de Uaymitún vuelve a recibir visitantes](https://www.yucatan.gob.mx/saladeprensa/ver_nota.php?id=11501), Gobierno de Yucatán, 23 de julio de 2026."
-    },
-    {
-     "t": "p",
-     "x": "[Rentas frente al mar en Semana Santa 2026](https://www.posta.com.mx/yucatan/rentas-de-casas-frente-al-mar-en-yucatan-suben-hasta-30--en-semana-santa-2026/vl2180762), Posta, 23 de marzo de 2026."
-    },
-    {
-     "t": "p",
-     "x": "[Casas de playa superan 95% de ocupación](https://www.poresto.com/yucatan/2026/7/11/progreso-vive-lleno-total-casas-de-playa-superan-el-95-de-ocupacion-en-vacaciones.html), Por Esto, 11 de julio de 2026."
-    },
-    {
-     "t": "p",
-     "x": "[Terrenos en venta en Uaymitún](https://www.lamudi.com.mx/yucatan/ixil/uaymitun/terreno/for-sale/), Lamudi, consultado el 17 de diciembre de 2026: cinco anuncios, precios de lista."
-    },
-    {
-     "t": "p",
-     "x": "[Precio del metro cuadrado en la costa](https://futuracapital.mx/blog/precio-metro-cuadrado-sisal-yucatan), Futura Capital, 14 de mayo de 2026: estimación de plusvalía, sin fuente identificada."
-    },
-    {
-     "t": "p",
-     "x": "[Vivir en la playa: Progreso, Chelem y Chicxulub](https://sensorealestate.com/es/blog/vivir-playa-progreso-chelem/), Senso Real Estate, 1 de diciembre de 2026: tarifas, ocupación y costos, estimaciones de mercado."
+     "t": "list",
+     "kind": "bullet",
+     "items": [
+      "[Advierten burbuja inmobiliaria en Yucatán](https://tribunademexico.com/advierten-burbuja-inmobiliaria-en-yucatan-por-precios-record-y-saturacion-urbana/), Tribuna de México, 7 de mayo de 2026: precios por metro lineal, precio promedio de vivienda, servicios y postura de Grupo Masiv.",
+      "[Parador Turístico de Uaymitún vuelve a recibir visitantes](https://www.yucatan.gob.mx/saladeprensa/ver_nota.php?id=11501), Gobierno de Yucatán, 23 de julio de 2026.",
+      "[Rentas frente al mar en Semana Santa 2026](https://www.posta.com.mx/yucatan/rentas-de-casas-frente-al-mar-en-yucatan-suben-hasta-30--en-semana-santa-2026/vl2180762), Posta, 23 de marzo de 2026.",
+      "[Casas de playa superan 95% de ocupación](https://www.poresto.com/yucatan/2026/7/11/progreso-vive-lleno-total-casas-de-playa-superan-el-95-de-ocupacion-en-vacaciones.html), Por Esto, 11 de julio de 2026.",
+      "[Terrenos en venta en Uaymitún](https://www.lamudi.com.mx/yucatan/ixil/uaymitun/terreno/for-sale/), Lamudi, consultado el 17 de diciembre de 2026: cinco anuncios, precios de lista.",
+      "[Precio del metro cuadrado en la costa](https://futuracapital.mx/blog/precio-metro-cuadrado-sisal-yucatan), Futura Capital, 14 de mayo de 2026: estimación de plusvalía, sin fuente identificada.",
+      "[Vivir en la playa: Progreso, Chelem y Chicxulub](https://sensorealestate.com/es/blog/vivir-playa-progreso-chelem/), Senso Real Estate, 1 de diciembre de 2026: tarifas, ocupación y costos, estimaciones de mercado."
+     ]
     }
-   ]
+   ],
+   "rev": 2
   },
   {
    "slug": "banxico-decision-17-diciembre-2026-peso-sin-salvavidas",
@@ -19462,7 +19453,7 @@
    "format": "Noticia"
   }
  ],
- "version": "2026-12-17b",
+ "version": "2026-12-17c",
  "indicators": {
   "date": "17 dic 2026",
   "items": [
