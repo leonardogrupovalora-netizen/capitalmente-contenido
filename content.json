@@ -75,6 +75,526 @@
  ],
  "articles": [
   {
+   "slug": "banxico-decision-17-diciembre-2026-peso-sin-salvavidas",
+   "title": "Banxico decide hoy y el peso llega como la peor moneda del mundo",
+   "dek": "El consenso espera que mantenga la tasa en 6.25%. En tres meses el peso perdió 13% frente al dólar, la mayor caída entre las 31 principales divisas.",
+   "category": "tu-bolsillo",
+   "format": "Análisis",
+   "date": "2026-12-17",
+   "readMin": 5,
+   "featured": "hero",
+   "author": "redaccion",
+   "image": "wm-banxico-inba",
+   "imageAlt": "Fachada del edificio del Banco de México en el Centro Histórico de la Ciudad de México",
+   "imageCaption": "Sede del Banco de México, en el Centro Histórico de la Ciudad de México. Foto: Alfonso21 / Wikimedia Commons, CC BY-SA 3.0.",
+   "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Banco_de_México_&_INBA.jpg",
+   "tags": [
+    "Banxico",
+    "Peso mexicano",
+    "Tasas de interés",
+    "Inflación",
+    "Dólar"
+   ],
+   "source": {
+    "name": "Bloomberg Línea",
+    "url": "https://www.bloomberglinea.com/latinoamerica/mexico/banxico-decide-tasa-de-interes-que-espera-el-mercado-y-como-llega-el-peso-frente-al-dolar/"
+   },
+   "also": [
+    {
+     "name": "Bloomberg Línea (el peso sin salvavidas)",
+     "url": "https://www.bloomberglinea.com/latinoamerica/mexico/mexico-se-dispone-a-mantener-los-tipos-de-interes-que-dejaria-al-peso-sin-un-salvavidas/"
+    }
+   ],
+   "body": [
+    {
+     "t": "p",
+     "x": "El Banco de México anuncia hoy a las 13:00 horas su última decisión de política monetaria del año. Las 27 estimaciones de la encuesta de Bloomberg apuntan a lo mismo: mantener la tasa en 6.25%. Lo interesante no es el número, es la situación en la que llega el peso."
+    },
+    {
+     "t": "h2",
+     "x": "En cifras"
+    },
+    {
+     "t": "p",
+     "x": "La moneda mexicana se desplomó más de 13% frente al dólar en los últimos tres meses. Es la mayor caída entre las 31 principales divisas que sigue Bloomberg, y va camino de su peor trimestre desde que Claudia Sheinbaum fue electa en 2024."
+    },
+    {
+     "t": "p",
+     "x": "La inflación de noviembre quedó en 3.88% anual, dentro del rango de variabilidad de Banxico, que es de un punto porcentual alrededor de su objetivo de 3%."
+    },
+    {
+     "t": "h2",
+     "x": "Lo que hay detrás"
+    },
+    {
+     "t": "p",
+     "x": "El origen de la caída tiene fecha: septiembre, cuando Banxico adoptó una postura más expansiva de lo esperado justo mientras la Reserva Federal subía tasas. Desde entonces el diferencial entre las dos tasas se fue cerrando, y con él, el atractivo de tener pesos."
+    },
+    {
+     "t": "p",
+     "x": "«Sin duda, la valoración vuelve a ofrecer un margen de protección», dijo Kamakshya Trivedi, estratega jefe de divisas y mercados emergentes de Goldman Sachs. «Pero para adoptar una postura optimista sobre el peso, me gustaría ver un giro de Banxico hacia una política monetaria más restrictiva, algo que aún no ha ocurrido»."
+    },
+    {
+     "t": "p",
+     "x": "Ese giro no va a llegar hoy. En noviembre el banco central recortó la tasa en una votación dividida —tres votos contra dos— y avisó que la mantendría «por un tiempo prolongado». Los analistas de JPMorgan advierten que seguir estrechando el diferencial con Estados Unidos dejaría a la moneda bajo presión."
+    },
+    {
+     "t": "h2",
+     "x": "Cómo afecta a tu bolsillo"
+    },
+    {
+     "t": "p",
+     "x": "Tres efectos prácticos de un peso en estos niveles. Si compras en dólares —suscripciones, insumos importados, un viaje—, enero te va a salir más caro que el año pasado. Si recibes remesas o cobras en dólares, cada envío rinde más. Y si tienes ahorro a tasa fija, una tasa que se queda en 6.25% significa que los rendimientos de 2026 son el techo, no el piso."
+    },
+    {
+     "t": "p",
+     "x": "El consenso de analistas ve la tasa todavía en 6.25% para finales de 2027, aunque entre las instituciones consultadas por Citi hay perspectivas distintas."
+    },
+    {
+     "t": "h2",
+     "x": "La otra cara de la moneda"
+    },
+    {
+     "t": "p",
+     "x": "Un peso débil no es solo mala noticia. Abarata la manufactura mexicana medida en dólares justo cuando el país negocia aranceles con Estados Unidos, y engorda el valor en pesos de las remesas, que este año suman 63,736 millones de dólares. El problema no es el nivel del tipo de cambio: es la velocidad con la que se movió, porque eso es lo que impide a las empresas presupuestar."
+    },
+    {
+     "t": "h2",
+     "x": "Impacto en Yucatán"
+    },
+    {
+     "t": "p",
+     "x": "Para el turismo de la costa yucateca, un dólar caro es ventaja: el visitante extranjero gasta más en pesos. Para quien importa equipo, materiales de construcción o mercancía, es lo contrario. En una economía regional que vive de las dos cosas, el saldo depende de qué lado de la caja estés."
+    }
+   ]
+  },
+  {
+   "slug": "bce-sube-tasas-tercera-vez-2026-inflacion-energia",
+   "title": "El BCE sube las tasas por tercera vez en el año",
+   "dek": "La tasa de depósito llega a 2.75%. El banco central europeo culpa al choque energético del conflicto en Medio Oriente, que resultó «más persistente» de lo previsto.",
+   "category": "mundo",
+   "format": "Noticia",
+   "date": "2026-12-17",
+   "readMin": 3,
+   "featured": "side",
+   "author": "redaccion",
+   "image": "wm-bce-frankfurt-amanecer",
+   "imageAlt": "Sede del Banco Central Europeo y el skyline de Fráncfort al amanecer",
+   "imageCaption": "Sede del Banco Central Europeo, en Fráncfort. Foto: DXR / Wikimedia Commons, CC BY-SA 4.0.",
+   "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Seat_of_the_European_Central_Bank_and_Frankfurt_Skyline_at_dawn_20150422_1.jpg",
+   "tags": [
+    "BCE",
+    "Europa",
+    "Tasas de interés",
+    "Inflación",
+    "Energía"
+   ],
+   "source": {
+    "name": "Bloomberg Línea",
+    "url": "https://www.bloomberglinea.com/economia/el-bce-sube-las-tasas-de-interes-por-tercera-vez-para-contrarrestar-el-aumento-de-la-inflacion/"
+   },
+   "also": [],
+   "body": [
+    {
+     "t": "p",
+     "x": "El Banco Central Europeo subió las tasas de interés por tercera vez este año. La tasa de depósito aumentó 0.25 puntos porcentuales, hasta 2.75%, exactamente como esperaban todos los analistas encuestados por Bloomberg."
+    },
+    {
+     "t": "h2",
+     "x": "En cifras"
+    },
+    {
+     "t": "p",
+     "x": "El organismo dio pocas señales sobre sus próximos pasos y repitió que decidirá reunión por reunión."
+    },
+    {
+     "t": "h2",
+     "x": "Lo que hay detrás"
+    },
+    {
+     "t": "p",
+     "x": "La explicación está en la energía. «El choque energético que comenzó en marzo ha demostrado ser más persistente en los últimos meses», señaló el comunicado. «Se espera que esto genere mayores presiones inflacionarias, especialmente en el corto plazo. Aunque hasta ahora el impacto en la inflación subyacente y los salarios ha sido limitado, los efectos totales del choque aún se están desarrollando»."
+    },
+    {
+     "t": "p",
+     "x": "Es el mismo guion que se está escribiendo en todas partes: el conflicto en Medio Oriente encareció la energía, la energía empujó la inflación y los bancos centrales están subiendo tasas en respuesta. La Fed lo hizo la semana pasada; Banxico decide hoy."
+    },
+    {
+     "t": "h2",
+     "x": "Impacto en México"
+    },
+    {
+     "t": "p",
+     "x": "Un BCE que sube tasas al mismo tiempo que la Fed significa que el dinero se está encareciendo en los dos grandes bloques a la vez. Para los mercados emergentes, eso reduce el capital disponible y encarece el financiamiento externo, que es justo lo que ha presionado al peso en los últimos tres meses."
+    },
+    {
+     "t": "h2",
+     "x": "La otra cara de la moneda"
+    },
+    {
+     "t": "p",
+     "x": "Hay un matiz que el propio BCE subraya: el golpe todavía no se traslada ni a la inflación subyacente ni a los salarios. Si el precio de la energía se estabiliza, este ciclo de alzas puede ser corto. El riesgo es el contrario: que un choque que empezó como energético termine instalado en los precios de todo lo demás."
+    }
+   ]
+  },
+  {
+   "slug": "gafi-mexico-finanzas-ilicitas-seguimiento-reforzado",
+   "title": "El GAFI reprueba a México en lavado de dinero y lo pone en seguimiento reforzado",
+   "dek": "Calificó como «baja» su eficacia para investigar el lavado y recuperar activos. Dio la nota más baja posible en supervisión del sector inmobiliario.",
+   "category": "economia",
+   "format": "Análisis",
+   "date": "2026-12-17",
+   "readMin": 4,
+   "featured": "",
+   "author": "redaccion",
+   "image": "wm-chateau-muette-ocde",
+   "imageAlt": "Château de la Muette en París, sede de la OCDE donde se aloja el GAFI",
+   "imageCaption": "Château de la Muette, en París, sede de la OCDE, donde tiene su secretaría el GAFI. Foto: MySociety / Wikimedia Commons, CC BY 2.0.",
+   "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Château_de_la_Muette,_Paris_19_March_2019_001.jpg",
+   "tags": [
+    "GAFI",
+    "Lavado de dinero",
+    "Inmobiliario",
+    "Regulación",
+    "Bancos"
+   ],
+   "source": {
+    "name": "Bloomberg Línea",
+    "url": "https://www.bloomberglinea.com/latinoamerica/mexico/mexico-sigue-teniendo-dificultades-para-combatir-las-finanzas-ilicitas-advierte-el-gafi/"
+   },
+   "also": [],
+   "body": [
+    {
+     "t": "p",
+     "x": "El Grupo de Acción Financiera Internacional, con sede en París, y su contraparte latinoamericana publicaron este jueves su evaluación de México, y el resultado es peor que el de 2018: bajaron varias calificaciones de eficacia."
+    },
+    {
+     "t": "h2",
+     "x": "En cifras"
+    },
+    {
+     "t": "p",
+     "x": "México obtuvo un nivel de eficacia «bajo» en la recuperación de activos y en la investigación y el enjuiciamiento de los delitos de lavado de dinero. Y recibió las calificaciones más bajas posibles en dos rubros: la supervisión de sectores de riesgo, entre ellos el inmobiliario, y la identificación de los propietarios reales de las empresas."
+    },
+    {
+     "t": "p",
+     "x": "Como consecuencia, México quedó —junto con Estados Unidos— en la categoría de «seguimiento reforzado»."
+    },
+    {
+     "t": "h2",
+     "x": "Lo que hay detrás"
+    },
+    {
+     "t": "p",
+     "x": "El matiz importa: el seguimiento reforzado no es la «lista gris». Esa es la designación que de verdad pesa, porque bancos y empresas internacionales la usan para evaluar riesgo de contraparte y encarece cada operación con el país señalado. México sigue bajo escrutinio, pero no en esa lista."
+    },
+    {
+     "t": "p",
+     "x": "El diagnóstico de fondo es que la ley mejoró y la aplicación no. México lleva años actualizando su marco contra los ingresos ilícitos; lo que el GAFI califica no es el texto legal, es cuántos casos se investigan, se sancionan y cuántos activos se recuperan."
+    },
+    {
+     "t": "h2",
+     "x": "Impacto en México"
+    },
+    {
+     "t": "p",
+     "x": "Que el sector inmobiliario aparezca entre los peor supervisados no es un detalle técnico. Significa que la compraventa de bienes raíces sigue siendo, a ojos del organismo, una vía abierta para colocar dinero de origen ilícito, y que las obligaciones de identificación de clientes no se están vigilando como deberían."
+    },
+    {
+     "t": "h2",
+     "x": "¿Un impulso o un reto?"
+    },
+    {
+     "t": "p",
+     "x": "Para quien opera en el sector formal, un escrutinio más estricto es una carga administrativa más: más identificación de clientes, más reportes, más tiempo por operación. Pero la alternativa es peor. Una eventual inclusión en la lista gris encarecería el financiamiento de todo el país, y la distancia entre el seguimiento reforzado y esa lista es justamente lo que México tiene que demostrar en los próximos años."
+    }
+   ]
+  },
+  {
+   "slug": "ramirez-de-la-o-control-productos-chinos-tmec-aduanas",
+   "title": "«China es el elefante en la habitación»: la receta de Ramírez de la O para salvar el T-MEC",
+   "dek": "El exsecretario de Hacienda propone controlar los productos chinos que entran a México para dar garantías a Estados Unidos en la revisión del tratado.",
+   "category": "negocios",
+   "format": "Análisis",
+   "date": "2026-12-17",
+   "readMin": 4,
+   "featured": "",
+   "author": "redaccion",
+   "image": "wm-terminal-lazaro",
+   "imageAlt": "Grúas y contenedores en la terminal portuaria de Lázaro Cárdenas",
+   "imageCaption": "Terminal Portuaria de Contenedores de Lázaro Cárdenas, Michoacán. Foto: Puerto Lázaro Cárdenas / Wikimedia Commons, CC BY-SA 4.0.",
+   "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:TECI.JPG",
+   "tags": [
+    "T-MEC",
+    "China",
+    "Aduanas",
+    "Comercio",
+    "Aranceles"
+   ],
+   "source": {
+    "name": "Bloomberg Línea",
+    "url": "https://www.bloomberglinea.com/latinoamerica/mexico/ramirez-de-la-o-sugiere-a-sheinbaum-control-de-productos-chinos-para-dar-seguridad-a-eeuu/"
+   },
+   "also": [],
+   "body": [
+    {
+     "t": "p",
+     "x": "Rogelio Ramírez de la O, exsecretario de Hacienda, puso sobre la mesa la medida que el gobierno mexicano ha evitado nombrar: controlar la entrada de productos chinos. «China es el elefante en la habitación», dijo en una conversación organizada por el Atlantic Council sobre el comercio entre México y Estados Unidos en 2027."
+    },
+    {
+     "t": "h2",
+     "x": "Lo que hay detrás"
+    },
+    {
+     "t": "p",
+     "x": "Su argumento es de contrapartida. «Ahora necesitamos entrar en una nueva etapa, y esa nueva etapa consiste en lograr avances concretos en materia de aduanas y en el control que debería aplicarse a los productos procedentes de China», señaló. «En la medida en que se puedan controlar, se podrá brindar a Estados Unidos la seguridad de que se cumplirán los demás requisitos»."
+    },
+    {
+     "t": "p",
+     "x": "La razón de que a México le exijan esto, explicó, es el déficit comercial global que Estados Unidos tiene con China. Washington sospecha que parte de esa mercancía entra a Norteamérica por la puerta mexicana."
+    },
+    {
+     "t": "p",
+     "x": "Ramírez de la O, hoy copresidente del Grupo de Trabajo Binacional sobre Seguridad Económica y Competitividad del Atlantic Council, advierte que México debe actualizar su perspectiva: las condiciones para pertenecer al T-MEC serán cada vez más exigentes."
+    },
+    {
+     "t": "h2",
+     "x": "Impacto en México"
+    },
+    {
+     "t": "p",
+     "x": "La propuesta llega en la semana en que las negociaciones con Estados Unidos quedaron en suspenso y Washington abrió un expediente de exceso de capacidad contra México. Control aduanero a China es, en ese contexto, la moneda de cambio que el exsecretario sugiere ofrecer."
+    },
+    {
+     "t": "h2",
+     "x": "La otra cara de la moneda"
+    },
+    {
+     "t": "p",
+     "x": "El costo no es menor y conviene decirlo. Buena parte del comercio minorista mexicano, de la industria del calzado al comercio electrónico, se abastece de producto chino barato. Un control aduanero efectivo encarecería esa mercancía para el consumidor y para miles de pequeños importadores."
+    },
+    {
+     "t": "p",
+     "x": "La decisión de fondo es la que México lleva años posponiendo: a qué socio comercial se parece más. El T-MEC exige integrarse a una cadena norteamericana; el abasto barato viene de Asia. Hasta ahora el país ha querido las dos cosas."
+    },
+    {
+     "t": "h2",
+     "x": "Cómo afecta a tu bolsillo"
+    },
+    {
+     "t": "p",
+     "x": "Si tu negocio importa de China, este es el tema que conviene seguir en 2027: cualquier endurecimiento aduanero cambia tus costos y tus tiempos de entrega antes de que cambie cualquier arancel."
+    }
+   ]
+  },
+  {
+   "slug": "union-europea-multa-tiktok-2000-millones-funciones-adictivas",
+   "title": "La Unión Europea multa a TikTok con 2,000 millones de dólares por diseñar una app adictiva",
+   "dek": "Es la mayor sanción bajo las reglas europeas de contenido en línea. La Comisión señaló el scroll infinito, la reproducción automática y el feed «Para ti».",
+   "category": "mundo",
+   "format": "Noticia",
+   "date": "2026-12-17",
+   "readMin": 3,
+   "featured": "",
+   "author": "redaccion",
+   "image": "wm-tiktok-sede",
+   "imageAlt": "Edificio de la sede de TikTok",
+   "imageCaption": "Sede de TikTok en Culver City, California. Foto: Coolcaesar / Wikimedia Commons, CC BY 4.0.",
+   "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:TikTok_Headquarters.jpg",
+   "tags": [
+    "TikTok",
+    "Unión Europea",
+    "Regulación",
+    "Menores",
+    "ByteDance"
+   ],
+   "source": {
+    "name": "Bloomberg Línea",
+    "url": "https://www.bloomberglinea.com/negocios/union-europea-multa-a-tiktok-con-us2000-millones-por-sus-funciones-adictivas/"
+   },
+   "also": [],
+   "body": [
+    {
+     "t": "p",
+     "x": "La Unión Europea sancionó a TikTok con 1,910 millones de euros, unos 2,000 millones de dólares, por funciones diseñadas para mantener enganchados a los usuarios. Es la mayor multa impuesta hasta ahora bajo la normativa europea de contenido en línea."
+    },
+    {
+     "t": "h2",
+     "x": "En cifras"
+    },
+    {
+     "t": "p",
+     "x": "La Comisión Europea justificó el monto por la «naturaleza y gravedad» de la infracción y por el hecho de que una «parte significativa» de los 189 millones de usuarios de la plataforma en Europa son menores de edad."
+    },
+    {
+     "t": "p",
+     "x": "Las funciones señaladas son tres: el desplazamiento infinito, los videos cortos que se reproducen automáticamente y el feed algorítmico «Para ti». Según la comisión, incitan a niños y usuarios vulnerables a un uso «compulsivo»."
+    },
+    {
+     "t": "h2",
+     "x": "Lo que hay detrás"
+    },
+    {
+     "t": "p",
+     "x": "La frase que resume el caso la dijo Henna Virkkunen, jefa de tecnología de la comisión: «la aplicación funciona como una máquina tragamonedas, a la que incluso los menores pueden acceder las 24 horas del día, los 7 días de la semana»."
+    },
+    {
+     "t": "p",
+     "x": "La multa cierra una investigación de varios años y marca un precedente: no sanciona el contenido que circula en la plataforma, sino el diseño del producto. Es la diferencia entre regular lo que se publica y regular cómo está construida la aplicación."
+    },
+    {
+     "t": "h2",
+     "x": "Impacto en México"
+    },
+    {
+     "t": "p",
+     "x": "México no tiene una norma equivalente, así que el efecto directo es nulo. El indirecto sí cuenta: cuando una plataforma rediseña funciones para cumplir en Europa, suele aplicar el cambio globalmente porque mantener dos versiones sale caro."
+    },
+    {
+     "t": "h2",
+     "x": "¿Un impulso o un reto?"
+    },
+    {
+     "t": "p",
+     "x": "Para quien vive de las redes —y eso incluye a buena parte del comercio y el marketing mexicano—, una regulación que toca el diseño del feed puede cambiar el alcance orgánico de un día para otro. Vale la pena seguirlo no como noticia europea, sino como el anticipo de reglas que terminan llegando a todos lados."
+    }
+   ]
+  },
+  {
+   "slug": "citi-oro-bitcoin-amenaza-ia-cifrado",
+   "title": "Citi: la amenaza de la IA al cifrado juega a favor del oro y en contra del bitcoin",
+   "dek": "Desde las advertencias sobre los riesgos de descifrado, el bitcoin cayó 33% y el oro subió más de 5%. El argumento de «oro digital» queda en entredicho.",
+   "category": "mercados",
+   "format": "Análisis",
+   "date": "2026-12-17",
+   "readMin": 4,
+   "featured": "",
+   "author": "redaccion",
+   "image": "wm-lingote-francia",
+   "imageAlt": "Lingote y barra de oro del Banco de Francia",
+   "imageCaption": "Lingote y barra de oro del Banco de Francia. Foto: Ibex73 / Wikimedia Commons, CC BY 4.0.",
+   "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Gold_ingot_and_bar_of_Banque_de_France.jpg",
+   "tags": [
+    "Oro",
+    "Bitcoin",
+    "Citi",
+    "Inteligencia artificial",
+    "Inversión"
+   ],
+   "source": {
+    "name": "Bloomberg Línea",
+    "url": "https://www.bloomberglinea.com/mercados/oro-vs-bitcoin-la-amenaza-de-la-ia-puede-favorecer-al-metal-precioso-segun-citi/"
+   },
+   "also": [],
+   "body": [
+    {
+     "t": "p",
+     "x": "Los avances de la inteligencia artificial que amenazan la seguridad criptográfica del bitcoin podrían terminar beneficiando a un activo de cinco mil años: el oro físico. Es la tesis de Citi."
+    },
+    {
+     "t": "h2",
+     "x": "En cifras"
+    },
+    {
+     "t": "p",
+     "x": "Los números del banco respaldan el argumento. Desde que el gobierno estadounidense y la industria tecnológica advirtieron sobre los riesgos para los sistemas de cifrado que protegen a las criptomonedas, el bitcoin ha perdido cerca de 33% y el oro ha subido más de 5%."
+    },
+    {
+     "t": "h2",
+     "x": "Lo que hay detrás"
+    },
+    {
+     "t": "p",
+     "x": "«Las preocupaciones más amplias sobre el descifrado relacionado con la IA podrían respaldar la demanda de oro físico si se ve afectada la confianza del público en los activos financieros», escribió Kenny Hu, analista de Citi."
+    },
+    {
+     "t": "p",
+     "x": "El punto es más profundo que un movimiento de precios. El oro y el bitcoin compartían un mismo argumento de venta: escasez y existencia fuera del sistema bancario. La diferencia que ahora pesa es física. Un lingote no depende de que un algoritmo de cifrado siga siendo seguro; una criptomoneda sí."
+    },
+    {
+     "t": "h2",
+     "x": "La otra cara de la moneda"
+    },
+    {
+     "t": "p",
+     "x": "Conviene no exagerar la amenaza. Ni el gobierno estadounidense ni la industria han dicho que el cifrado del bitcoin esté roto; advirtieron sobre riesgos futuros, y la propia comunidad cripto trabaja en estándares resistentes a la computación cuántica. Lo que cayó no es la tecnología, es la confianza, y eso se mueve mucho más rápido."
+    },
+    {
+     "t": "h2",
+     "x": "Cómo afecta a tu bolsillo"
+    },
+    {
+     "t": "p",
+     "x": "El oro también cae: acumula alrededor de 15% de pérdida en 2026. La lección del año no es «comprar oro», es que ningún activo cumple solo el papel de refugio, y que un argumento de inversión puede desmoronarse por una razón que nadie tenía en la hoja de cálculo. Esto es información general, no una recomendación de inversión."
+    }
+   ]
+  },
+  {
+   "slug": "desempleo-eeuu-181000-minimo-ciberataques-sistemas-estatales",
+   "title": "El desempleo en EE.UU. toca su mínimo desde los años 60, pero el dato está roto",
+   "dek": "Las solicitudes cayeron a 181,000. Varios estados desconectaron sus sistemas tras una ola de ciberataques, y eso impidió que mucha gente pudiera solicitar el apoyo.",
+   "category": "mercados",
+   "format": "Noticia",
+   "date": "2026-12-17",
+   "readMin": 3,
+   "featured": "",
+   "author": "redaccion",
+   "image": "wm-feria-empleo",
+   "imageAlt": "Personas en una feria de empleo frente a un quiosco de ofertas de trabajo",
+   "imageCaption": "Feria de empleo en Estados Unidos (imagen de archivo). Foto: Sgt. 1st Class Joel Quebec / Ejército de EE.UU., dominio público.",
+   "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Hiring_Our_Heroes_veteran’s_job_fair_held_at_Fort_Jackson_120306-A-IL912-097.jpg",
+   "tags": [
+    "Empleo",
+    "Estados Unidos",
+    "Ciberataques",
+    "Fed",
+    "Datos económicos"
+   ],
+   "source": {
+    "name": "Bloomberg Línea",
+    "url": "https://www.bloomberglinea.com/mundo/estados-unidos/solicitudes-de-desempleo-en-eeuu-caen-a-181000-su-nivel-mas-bajo-desde-la-decada-de-1960/"
+   },
+   "also": [],
+   "body": [
+    {
+     "t": "p",
+     "x": "Las solicitudes iniciales de subsidio por desempleo en Estados Unidos cayeron 14,000, hasta 181,000, en la semana que terminó el 12 de diciembre. Es el nivel más bajo desde la década de 1960 y quedó muy por debajo de las 195,000 que esperaban los economistas. También es un dato que conviene leer con cuidado."
+    },
+    {
+     "t": "h2",
+     "x": "Lo que hay detrás"
+    },
+    {
+     "t": "p",
+     "x": "Una serie de incidentes de ciberseguridad llevó a varios estados a desconectar o restringir el acceso a sus sistemas de seguro de desempleo. Algunos seguían fuera de servicio esta semana. Si el sistema para solicitar el apoyo no funciona, las solicitudes no se registran, y el número baja sin que haya menos desempleados."
+    },
+    {
+     "t": "p",
+     "x": "El Departamento del Trabajo informó la semana pasada que su Oficina del Inspector General tiene abierta una investigación penal sobre los ciberataques."
+    },
+    {
+     "t": "h2",
+     "x": "¿Un impulso o un reto?"
+    },
+    {
+     "t": "p",
+     "x": "El problema de fondo es que este indicador es de los que mira la Reserva Federal para decidir tasas, y llega contaminado justo cuando el mercado laboral estadounidense daba señales de enfriamiento: en noviembre el país perdió 6,000 empleos cuando se esperaban 90,000 nuevos."
+    },
+    {
+     "t": "p",
+     "x": "Un dato que parece fuerte por un fallo técnico puede empujar la lectura equivocada en un banco central que ya avisó que viene con más alzas."
+    },
+    {
+     "t": "h2",
+     "x": "Impacto en México"
+    },
+    {
+     "t": "p",
+     "x": "La economía mexicana crece al ritmo de la demanda estadounidense y el peso se mueve con las expectativas de tasas de la Fed. Que los indicadores de empleo de ese país estén distorsionados añade ruido a las dos cosas al mismo tiempo."
+    }
+   ]
+  },
+  {
    "slug": "stellantis-paros-plantas-mexico-saltillo-toluca-2027",
    "title": "Stellantis para sus plantas de Saltillo y Toluca en enero",
    "dek": "Nueve fábricas de Norteamérica quedarán inactivas por semanas en el primer trimestre. Las acciones de la dueña de Jeep y Ram caen más de 70% en el año.",
@@ -82,7 +602,7 @@
    "format": "Análisis",
    "date": "2026-12-16",
    "readMin": 4,
-   "featured": "hero",
+   "featured": "",
    "author": "redaccion",
    "image": "wm-ram-1500",
    "imageAlt": "Camioneta Ram 1500 en un camino de terracería",
@@ -167,7 +687,7 @@
    "format": "Noticia",
    "date": "2026-12-16",
    "readMin": 4,
-   "featured": "side",
+   "featured": "",
    "author": "redaccion",
    "image": "wm-itamaraty-espejo",
    "imageAlt": "Palacio de Itamaraty en Brasilia, con su espejo de agua",
@@ -18667,56 +19187,68 @@
    "format": "Noticia"
   }
  ],
- "version": "2026-12-16",
+ "version": "2026-12-17",
  "indicators": {
-  "date": "16 dic 2026",
+  "date": "17 dic 2026",
   "items": [
    [
-    "Stellantis",
-    "-70%",
-    "sus acciones en 2026",
-    "-8.4% hoy"
-   ],
-   [
-    "Nasdaq 100",
-    "-17.6%",
-    "desde su máximo del 6 de octubre",
-    "-17.6%"
-   ],
-   [
-    "Bitcoin en 2026",
-    "-50%",
-    "pierde la mitad de su valor",
-    "-50%"
-   ],
-   [
-    "Brent en 2026",
-    "+37%",
-    "el mejor del año",
-    "+37%"
-   ],
-   [
-    "Oro en 2026",
-    "-15%",
-    "aun así supera al bitcoin",
-    "-15%"
-   ],
-   [
-    "Inditex",
-    "€180,100 M",
-    "supera a LVMH (€178,800 M)",
+    "Tasa Banxico",
+    "6.25%",
+    "decide hoy a las 13:00",
     ""
    ],
    [
-    "LVMH",
-    "-43%",
-    "sus acciones en 2026",
-    "-43%"
+    "Peso en 3 meses",
+    "-13%",
+    "la peor de 31 monedas",
+    "-13%"
    ],
    [
-    "Apple y Micron",
-    "US$8,500 M",
-    "alianza para memoria de módems 5G",
+    "Inflación México",
+    "3.88%",
+    "noviembre, anual",
+    ""
+   ],
+   [
+    "Tasa de depósito BCE",
+    "2.75%",
+    "tercera alza del año",
+    "+25 pb"
+   ],
+   [
+    "Tasa Fed",
+    "4.00-4.25%",
+    "dos alzas más previstas en 2027",
+    ""
+   ],
+   [
+    "Multa a TikTok",
+    "€1,910 M",
+    "récord por contenido en línea",
+    ""
+   ],
+   [
+    "Bitcoin desde las alertas",
+    "-33%",
+    "por riesgos de cifrado",
+    "-33%"
+   ],
+   [
+    "Oro en el mismo periodo",
+    "+5%",
+    "según cálculos de Citi",
+    "+5%"
+   ],
+   [
+    "Desempleo EE.UU.",
+    "181,000",
+    "solicitudes, mínimo desde los 60",
+    "-14,000"
+   ],
+   [
+    "GAFI",
+    "eficacia baja",
+    "México en seguimiento reforzado",
     ""
    ],
    [
@@ -18726,22 +19258,10 @@
     ""
    ],
    [
-    "Tasa Banxico",
-    "6.25%",
-    "decide mañana 17 de diciembre",
-    ""
-   ],
-   [
-    "Tasa Fed",
-    "4.00-4.25%",
-    "dos alzas más previstas en 2027",
-    ""
-   ],
-   [
-    "Inflación México",
-    "3.88%",
-    "noviembre, anual",
-    ""
+    "Salario mínimo 2027",
+    "$348.12",
+    "desde el 1 de enero",
+    "+10.5%"
    ]
   ]
  },
