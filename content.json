@@ -85,10 +85,10 @@
    "featured": "",
    "author": "redaccion",
    "byline": "Paulina Méndez",
-   "image": "wm-flamingos-grua",
-   "imageAlt": "Colonia de flamingos en la costa de Yucatán con edificios y una grúa de construcción al fondo",
-   "imageCaption": "Flamingos en la costa de Yucatán, con edificios y una grúa de construcción en el horizonte. Foto: Esteban-dupinet / Wikimedia Commons, CC BY-SA 4.0.",
-   "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Flamencos_en_medio_del_crecimiento_urbano.jpg",
+   "image": "wm-uaymitun-mirador",
+   "imageAlt": "Mirador de madera del Parador Turístico de Uaymitún sobre la ría, al atardecer",
+   "imageCaption": "El mirador del Parador Turístico de Uaymitún, en el kilómetro 15 de la carretera costera de Yucatán.",
+   "imageCreditUrl": "",
    "tags": [
     "Uaymitún",
     "Inmobiliario",
@@ -178,9 +178,9 @@
     },
     {
      "t": "img",
-     "src": "wm-flamingos-ria",
-     "alt": "Grupo de flamingos en una ría de la costa de Yucatán",
-     "cap": "Los flamingos son el principal atractivo del mirador de Uaymitún. Foto: Adam Baker / Wikimedia Commons, CC BY 2.0."
+     "src": "wm-uaymitun-flamingos",
+     "alt": "Cuatro flamingos en el agua junto a un islote de mangle en la ría de Uaymitún",
+     "cap": "Los flamingos de la ría de Uaymitún, el atractivo que dio nombre al parador."
     },
     {
      "t": "h2",
@@ -239,6 +239,12 @@
       "**Costo total.** Al precio del lote hay que sumar escrituración, avalúo, impuestos y, si se construye, el sobrecosto de la costa.",
       "**Salida.** A quién se le venderá y en cuánto tiempo. Sin plan de salida, la plusvalía se queda en papel."
      ]
+    },
+    {
+     "t": "img",
+     "src": "wm-uaymitun-atardecer",
+     "alt": "Atardecer sobre la ría de Uaymitún visto desde el andador de madera",
+     "cap": "Atardecer sobre la ría, desde el andador del parador."
     },
     {
      "t": "p",
@@ -338,7 +344,7 @@
      ]
     }
    ],
-   "rev": 2
+   "rev": 3
   },
   {
    "slug": "banxico-decision-17-diciembre-2026-peso-sin-salvavidas",
@@ -19453,7 +19459,7 @@
    "format": "Noticia"
   }
  ],
- "version": "2026-12-17c",
+ "version": "2026-12-17d",
  "indicators": {
   "date": "17 dic 2026",
   "items": [
