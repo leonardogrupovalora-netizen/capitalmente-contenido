@@ -85,9 +85,9 @@
    "featured": "",
    "author": "redaccion",
    "byline": "Paulina Méndez",
-   "image": "wm-uaymitun-mirador",
-   "imageAlt": "Mirador de madera del Parador Turístico de Uaymitún sobre la ría, al atardecer",
-   "imageCaption": "El mirador del Parador Turístico de Uaymitún, en el kilómetro 15 de la carretera costera de Yucatán.",
+   "image": "wm-uaymitun-casas",
+   "imageAlt": "Casas de playa blancas entre palmeras en una calle de arena de la costa de Yucatán",
+   "imageCaption": "Casas de veraneo en la costa de Uaymitún, sobre el corredor Progreso–Telchac.",
    "imageCreditUrl": "",
    "tags": [
     "Uaymitún",
@@ -178,9 +178,9 @@
     },
     {
      "t": "img",
-     "src": "wm-uaymitun-flamingos",
-     "alt": "Cuatro flamingos en el agua junto a un islote de mangle en la ría de Uaymitún",
-     "cap": "Los flamingos de la ría de Uaymitún, el atractivo que dio nombre al parador."
+     "src": "wm-uaymitun-mirador2",
+     "alt": "Mirador de madera del Parador Turístico de Uaymitún sobre la ría",
+     "cap": "El mirador del parador, reabierto en julio de 2026, en el kilómetro 15 de la carretera costera."
     },
     {
      "t": "h2",
@@ -191,14 +191,14 @@
      "x": "**El lote es la puerta de entrada.** Con un boleto menor a un millón de pesos permite tomar posición en la zona, capturar la plusvalía al vender o construir más adelante. No genera renta por sí solo: su ganancia llega con el tiempo."
     },
     {
-     "t": "p",
-     "x": "**Una casa sí genera flujo, pero por temporadas.** En Semana Santa de 2026, una casa frente al mar con alberca en Chicxulub se rentó entre 25 mil y 60 mil pesos por semana, hasta 30% más que un año antes. En verano, las casas de playa de Progreso rebasaron 95% de ocupación los fines de semana."
+     "t": "img",
+     "src": "wm-uaymitun-lote",
+     "alt": "Terreno baldío con vegetación entre dos casas ya construidas en la costa",
+     "cap": "Un lote sin construir entre dos casas terminadas: así se ve la segunda fila en la costa."
     },
     {
-     "t": "img",
-     "src": "wm-casas-telchac",
-     "alt": "Casas frente al mar al atardecer en la costa de Yucatán",
-     "cap": "Casas frente al mar en Telchac Puerto, en el mismo corredor costero. Foto: AlejandroLinaresGarcia / Wikimedia Commons, CC BY-SA 4.0."
+     "t": "p",
+     "x": "**Una casa sí genera flujo, pero por temporadas.** En Semana Santa de 2026, una casa frente al mar con alberca en Chicxulub se rentó entre 25 mil y 60 mil pesos por semana, hasta 30% más que un año antes. En verano, las casas de playa de Progreso rebasaron 95% de ocupación los fines de semana."
     },
     {
      "t": "p",
@@ -242,9 +242,9 @@
     },
     {
      "t": "img",
-     "src": "wm-uaymitun-atardecer",
-     "alt": "Atardecer sobre la ría de Uaymitún visto desde el andador de madera",
-     "cap": "Atardecer sobre la ría, desde el andador del parador."
+     "src": "wm-uaymitun-flamingos2",
+     "alt": "Cuatro flamingos en el agua junto a un islote de mangle en la ría de Uaymitún",
+     "cap": "Los flamingos de la ría, el atractivo que le dio nombre al parador."
     },
     {
      "t": "p",
@@ -344,7 +344,7 @@
      ]
     }
    ],
-   "rev": 5
+   "rev": 6
   },
   {
    "slug": "banxico-decision-17-diciembre-2026-peso-sin-salvavidas",
@@ -19459,7 +19459,7 @@
    "format": "Noticia"
   }
  ],
- "version": "2026-12-18a",
+ "version": "2026-12-18b",
  "indicators": {
   "date": "17 dic 2026",
   "items": [
