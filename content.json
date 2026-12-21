@@ -75,6 +75,662 @@
  ],
  "articles": [
   {
+   "slug": "zona-federal-maritima-yucatan-construir-playa",
+   "title": "Zona federal: los primeros 20 metros de tu terreno de playa no son tuyos",
+   "dek": "Qué es la zona federal marítimo terrestre, qué puedes construir en ella y por qué desde enero de 2027 la concesión cuesta 151% más en Progreso.",
+   "category": "arquitectura",
+   "format": "Guía",
+   "date": "2026-12-21",
+   "readMin": 8,
+   "featured": "",
+   "author": "redaccion",
+   "byline": "Paulina Méndez",
+   "image": "wm-uay-casas-arena",
+   "imageAlt": "Casas de playa blancas junto a un lote de arena en la costa de Uaymitún, Yucatán",
+   "imageCaption": "Casas construidas a unos metros de la arena en Uaymitún, en el corredor Progreso–Telchac.",
+   "imageCreditUrl": "",
+   "tags": [
+    "Zona federal",
+    "Inmobiliario",
+    "Yucatán",
+    "Terrenos",
+    "Progreso",
+    "Casas de playa"
+   ],
+   "also": [],
+   "body": [
+    {
+     "t": "p",
+     "x": "**Quien compra un terreno \"frente al mar\" en la costa de Yucatán compra algo que termina 20 metros antes del agua.** Esa franja de arena es propiedad de la nación, no se vende, no se escritura y no se puede cerrar. Y a partir del 1 de enero de 2027 va a costar 151% más usarla en todo el municipio de Progreso."
+    },
+    {
+     "t": "p",
+     "x": "Es la regla que más pleitos provoca en el corredor Progreso–Telchac y la que casi nadie explica antes de firmar. Esto es lo que dice la ley, lo que sí se puede hacer en esos 20 metros y lo que cambia el año que entra."
+    },
+    {
+     "t": "h2",
+     "x": "Qué es exactamente la zona federal marítimo terrestre"
+    },
+    {
+     "t": "p",
+     "x": "La zona federal marítimo terrestre —ZOFEMAT para la autoridad, \"zona federal\" para todos los demás— es una faja de **20 metros de ancho de tierra firme, transitable y contigua a la playa**. No se mide desde donde rompe la ola el día que fuiste a ver el terreno: se mide a partir de la pleamar máxima registrada, es decir, desde donde ha llegado la marea más alta."
+    },
+    {
+     "t": "p",
+     "x": "En costas sin playa, con formaciones rocosas o acantilados, la franja se determina igual en 20 metros, pero solo cuando la inclinación del terreno es de 30 grados o menos de forma continua. En Yucatán, con su litoral plano y arenoso, el criterio que aplica casi siempre es el primero."
+    },
+    {
+     "t": "p",
+     "x": "La franja no es propiedad privada ni puede serlo. Las playas, la zona federal y los terrenos ganados al mar son **bienes de dominio público de la federación**, administrados por la Secretaría de Medio Ambiente y Recursos Naturales a través de su Dirección General de Zona Federal Marítimo Terrestre y Ambientes Costeros. Eso significa tres cosas prácticas:"
+    },
+    {
+     "t": "list",
+     "x": {
+      "style": "bullet",
+      "items": [
+       "No se compra ni se vende. Ningún notario puede escriturarla y ninguna escritura la incluye, por más que el anuncio diga \"frente al mar\".",
+       "No se puede cerrar. La ley establece que las playas y la zona federal pueden disfrutarse por cualquier persona; una barda, una reja o un portón que impida el paso es irregular, aunque lleve veinte años ahí.",
+       "Se usa con permiso. La única forma legal de ocuparla es una concesión otorgada por la federación, con una vigencia determinada y el pago de un derecho anual."
+      ]
+     }
+    },
+    {
+     "t": "h2",
+     "x": "Qué sí se puede hacer en esos 20 metros"
+    },
+    {
+     "t": "p",
+     "x": "Se puede usar, y mucha gente lo hace de forma perfectamente legal. La vía es el trámite SEMARNAT-01-001, la solicitud de concesión de zona federal marítimo terrestre, que desde el acuerdo de simplificación publicado este año admite documentos en formato digital. La concesión se pide por una superficie específica —normalmente el frente del lote por los 20 metros de fondo— y se otorga con un uso determinado."
+    },
+    {
+     "t": "p",
+     "x": "Los tres usos que importan para una casa de playa son:"
+    },
+    {
+     "t": "list",
+     "x": {
+      "style": "bullet",
+      "items": [
+       "**Protección.** La superficie se mantiene en su estado natural: no se construye nada y no se realizan actividades de lucro. Es la cuota más barata.",
+       "**Ornato.** Palapas, camastros, sombrillas, jardinería. Un uso de recreación sin fines de lucro. Paga la misma cuota que protección.",
+       "**General.** Todo lo demás, incluida cualquier construcción y cualquier aprovechamiento comercial. Es la cuota más cara, y es la que pagan hoteles, clubes de playa y casas con obra sobre la franja."
+      ]
+     }
+    },
+    {
+     "t": "p",
+     "x": "Construir cualquier obra en la zona federal requiere además un permiso específico de construcción ante la misma secretaría. La concesión autoriza ocupar; el permiso autoriza edificar. Son dos cosas distintas y la segunda se olvida con frecuencia."
+    },
+    {
+     "t": "h2",
+     "x": "Lo que cambia el 1 de enero de 2027"
+    },
+    {
+     "t": "p",
+     "x": "El 13 de noviembre de 2026 se publicó en el Diario Oficial de la Federación el decreto que reforma la Ley Federal de Derechos. Entre los 27 cambios hay uno que casi no se ha comentado fuera de Quintana Roo y que pega de lleno en la costa yucateca: **el municipio de Progreso cambia de zona tarifaria**."
+    },
+    {
+     "t": "p",
+     "x": "El artículo 232-D clasifica a los municipios costeros del país en once zonas, y el 232-C fija la cuota anual por metro cuadrado de cada zona. Progreso estaba en la ZONA VI, junto con Ensenada, Comondú, Alvarado y Tecolutla. Con la reforma queda en la **ZONA VIII**, al lado de Manzanillo, Puerto Peñasco, Bahía de Banderas, Veracruz y Boca del Río. El salto en la cuota es este:"
+    },
+    {
+     "t": "table",
+     "x": {
+      "head": [
+       "Uso de la superficie",
+       "Cuota 2026 (Zona VI)",
+       "Cuota 2027 (Zona VIII)",
+       "Variación"
+      ],
+      "rows": [
+       [
+        "Protección u ornato",
+        "$9.08 por m² al año",
+        "$22.90 por m² al año",
+        "+152%"
+       ],
+       [
+        "Agricultura, ganadería, pesca y acuacultura",
+        "$0.216 por m² al año",
+        "$0.216 por m² al año",
+        "Sin cambio"
+       ],
+       [
+        "General",
+        "$26.23 por m² al año",
+        "$65.91 por m² al año",
+        "+151%"
+       ]
+      ],
+      "cap": "Cuotas del artículo 232-C de la Ley Federal de Derechos. Progreso pasa de la Zona VI a la Zona VIII a partir del 1 de enero de 2027."
+     }
+    },
+    {
+     "t": "p",
+     "x": "Traducido a un caso normal: un lote con 10 metros de frente al mar concesiona 200 m² de zona federal. Con uso general pagaba alrededor de **5,246 pesos al año** y pasará a pagar cerca de **13,182 pesos**. Un club de playa con 50 metros de frente —1,000 m² de franja— sube de unos 26,230 a unos 65,910 pesos anuales."
+    },
+    {
+     "t": "p",
+     "x": "El cambio aplica a todo el municipio de Progreso, que incluye Chicxulub Puerto, Chelem, Chuburná Puerto y Uaymitún. Los municipios vecinos del corredor no aparecen en la lista reformada, así que un terreno en Telchac Puerto o en Dzemul conserva por ahora su cuota anterior. Es un dato que conviene tener en la mano al comparar dos lotes de puertos distintos."
+    },
+    {
+     "t": "h2",
+     "x": "Qué revisar antes de comprar un lote con frente de playa"
+    },
+    {
+     "t": "p",
+     "x": "La zona federal no desaparece con una escritura limpia: convive con ella. Antes de firmar vale la pena pedir cuatro cosas al vendedor."
+    },
+    {
+     "t": "list",
+     "x": {
+      "style": "ordered",
+      "items": [
+       "**El título de concesión**, si existe. Verifica la superficie amparada, el uso autorizado y la fecha de vencimiento. Una concesión vencida no se hereda con el terreno: se tramita de nuevo.",
+       "**Los comprobantes de pago del derecho.** Estar al corriente es requisito para prorrogar o modificar la concesión. Un adeudo acumulado se convierte en tu problema el día que quieras renovar.",
+       "**La cesión de derechos.** Si hay concesión vigente, el cambio de titular no es automático: se solicita ante la federación como cesión de derechos del título.",
+       "**El deslinde.** Si la construcción existente invade la franja sin permiso, la irregularidad ya está ahí. Un levantamiento topográfico cuesta mucho menos que una demolición."
+      ]
+     }
+    },
+    {
+     "t": "h2",
+     "x": "Preguntas frecuentes"
+    },
+    {
+     "t": "h3",
+     "x": "¿Puedo cerrar el acceso a la playa frente a mi casa?"
+    },
+    {
+     "t": "p",
+     "x": "No. La ley establece que las playas y la zona federal marítimo terrestre pueden disfrutarse por toda persona, con muy pocas limitaciones. Una concesión da derecho a usar la superficie, no a impedir el paso de los demás."
+    },
+    {
+     "t": "h3",
+     "x": "¿Desde dónde se miden los 20 metros?"
+    },
+    {
+     "t": "p",
+     "x": "Desde la pleamar máxima registrada, hacia tierra adentro. Por eso dos terrenos contiguos pueden tener franjas de distinto ancho útil, y por eso el deslinde oficial no siempre coincide con lo que se ve en el sitio."
+    },
+    {
+     "t": "h3",
+     "x": "¿La concesión se puede vender o heredar?"
+    },
+    {
+     "t": "p",
+     "x": "Los derechos del título se pueden ceder, pero el trámite se hace ante la autoridad federal y requiere estar al corriente en el pago de derechos. No se transmite solo con el contrato de compraventa del terreno."
+    },
+    {
+     "t": "h3",
+     "x": "¿Qué pasa si ya construí sobre la zona federal sin permiso?"
+    },
+    {
+     "t": "p",
+     "x": "La obra es irregular y queda expuesta a inspección y sanción por parte de la autoridad ambiental, además de que impide regularizar la concesión. La vía es solicitar la concesión y el permiso de construcción correspondientes; mientras más tiempo pasa, más cara sale la regularización."
+    },
+    {
+     "t": "h3",
+     "x": "¿Un extranjero puede tener una concesión de zona federal?"
+    },
+    {
+     "t": "p",
+     "x": "Las personas morales extranjeras pueden hacerlo a través de un fideicomiso con una institución financiera mexicana. Es el mismo instrumento que se usa para la propiedad en la franja de 50 kilómetros de la costa."
+    },
+    {
+     "t": "p",
+     "x": "Si estás evaluando un terreno en este tramo de la costa, en nuestra [guía para invertir en Uaymitún](https://capitalmente.com.mx/invertir-uaymitun-yucatan-plusvalia-precios/) están los precios por metro cuadrado, la rentabilidad de la renta vacacional y la lista completa de documentos que conviene pedir."
+    }
+   ],
+   "source": null,
+   "rev": 1
+  },
+  {
+   "slug": "fideicomiso-extranjeros-uaymitun-comprar-playa",
+   "title": "Fideicomiso en Uaymitún: comprar en la playa sin ser mexicano",
+   "dek": "Uaymitún está dentro de la zona restringida: un extranjero puede comprar ahí, pero no con título directo. Costos reales del fideicomiso y el aumento de enero de 2027.",
+   "category": "arquitectura",
+   "format": "Guía",
+   "date": "2026-12-21",
+   "readMin": 9,
+   "featured": "",
+   "author": "redaccion",
+   "byline": "Paulina Méndez",
+   "image": "wm-uay-casa-entrada",
+   "imageAlt": "Entrada de una casa de descanso moderna en Uaymitún, con vegetación y calle de arena",
+   "imageCaption": "Casa de descanso en Uaymitún. Para una persona extranjera, el título lo tiene el banco fiduciario.",
+   "imageCreditUrl": "",
+   "tags": [
+    "Uaymitún",
+    "Fideicomiso",
+    "Inmobiliario",
+    "Yucatán",
+    "Extranjeros",
+    "Zona restringida"
+   ],
+   "also": [],
+   "body": [
+    {
+     "t": "p",
+     "x": "**Un extranjero puede ser dueño de una casa en la playa de Uaymitún. Lo que no puede es tener el título a su nombre.** La diferencia no es un tecnicismo: define el instrumento que se firma, lo que cuesta cada año y lo que pasa a los 50 años."
+    },
+    {
+     "t": "p",
+     "x": "Es la primera pregunta que hace cualquier comprador extranjero que llega al corredor Progreso–Telchac, y la respuesta tiene medio siglo funcionando: se llama fideicomiso. En enero de 2027 sube de precio, porque el permiso federal que lo habilita pasa de 21,648.83 a 27,000 pesos. Esto es lo que conviene saber antes de que eso ocurra."
+    },
+    {
+     "t": "h2",
+     "x": "Por qué existe la restricción"
+    },
+    {
+     "t": "p",
+     "x": "El artículo 27 de la Constitución prohíbe que una persona extranjera adquiera el dominio directo de tierras y aguas dentro de la llamada **zona restringida**: una franja de 100 kilómetros a lo largo de las fronteras y **50 kilómetros a lo largo de las costas**."
+    },
+    {
+     "t": "p",
+     "x": "Esos 50 kilómetros no son solo la primera fila de playa. Medidos desde el litoral, cubren todo el corredor costero de Yucatán —Celestún, Progreso, Chicxulub, **Uaymitún**, Telchac, San Crisanto, Santa Clara, Dzilam— y alcanzan también a Mérida, que está a unos 35 kilómetros del mar. Uaymitún, en el kilómetro 15 de la carretera costera, queda de lleno dentro: cualquier lote de ese tramo comprado por una persona extranjera requiere fideicomiso, esté frente al mar o en segunda fila."
+    },
+    {
+     "t": "p",
+     "x": "La Ley de Inversión Extranjera resolvió el problema sin tocar la Constitución: el inmueble se pone en un fideicomiso bancario. El banco figura como titular; el comprador extranjero es el fideicomisario, con todos los derechos de uso y disposición."
+    },
+    {
+     "t": "h2",
+     "x": "Qué derechos da realmente el fideicomiso"
+    },
+    {
+     "t": "p",
+     "x": "La duda razonable de cualquier comprador es si está comprando una propiedad o rentando una ilusión. El fideicomiso de zona restringida otorga al fideicomisario el derecho a:"
+    },
+    {
+     "t": "list",
+     "x": {
+      "style": "bullet",
+      "items": [
+       "Usar y ocupar el inmueble sin limitación de tiempo dentro de la vigencia.",
+       "Rentarlo, incluida la renta vacacional, y cobrar esos ingresos.",
+       "Construir, remodelar y ampliar, con los permisos municipales que correspondan.",
+       "Venderlo a quien quiera, mexicano o extranjero, e instruir al banco para transmitirlo.",
+       "Designar sustitutos, de modo que a su fallecimiento el inmueble pase a sus herederos sin juicio sucesorio en México."
+      ]
+     }
+    },
+    {
+     "t": "p",
+     "x": "El banco no puede disponer del inmueble ni usarlo como garantía propia; su papel es administrativo. El plazo legal del fideicomiso es de **50 años, renovable** por otros tantos mediante solicitud presentada antes del vencimiento."
+    },
+    {
+     "t": "h2",
+     "x": "Cuánto cuesta, con cifras"
+    },
+    {
+     "t": "p",
+     "x": "Los costos se dividen en dos: los derechos que cobra el gobierno federal, fijados en la Ley Federal de Derechos y actualizados cada año, y las comisiones del banco fiduciario, que se negocian. Estos son los primeros, con el cambio que entra en vigor el 1 de enero de 2027:"
+    },
+    {
+     "t": "table",
+     "x": {
+      "head": [
+       "Trámite ante la SRE",
+       "2026",
+       "2027",
+       "Variación"
+      ],
+      "rows": [
+       [
+        "Permiso para constituir el fideicomiso en zona restringida",
+        "$21,648.83",
+        "$27,000.00",
+        "+25%"
+       ],
+       [
+        "Examen de la solicitud",
+        "$596.29",
+        "—",
+        "—"
+       ],
+       [
+        "Modificación del permiso",
+        "$9,740.31",
+        "—",
+        "—"
+       ],
+       [
+        "Aviso de adquisición con fines no residenciales (sociedad con cláusula de admisión de extranjeros)",
+        "$1,473.64",
+        "$13,000.00",
+        "+782%"
+       ],
+       [
+        "Convenio de renuncia para adquirir fuera de la zona restringida",
+        "$5,252.02",
+        "$8,000.00",
+        "+52%"
+       ]
+      ],
+      "cap": "Derechos del artículo 25 de la Ley Federal de Derechos. El decreto que los modifica se publicó el 13 de noviembre de 2026 y entra en vigor el 1 de enero de 2027."
+     }
+    },
+    {
+     "t": "p",
+     "x": "A eso hay que sumarle lo que cobra el banco. El rango de mercado para la apertura del fideicomiso va de **1,500 a 3,000 dólares**, pago único al cierre, y la cuota anual de administración se mueve entre **500 y 1,000 dólares**, según el banco y el valor del inmueble. Son cifras negociables, y la diferencia entre dos fiduciarios a lo largo de 50 años es considerable."
+    },
+    {
+     "t": "p",
+     "x": "Al total hay que añadir lo que paga cualquier comprador, mexicano o no: impuesto sobre adquisición de inmuebles, honorarios notariales, avalúo y registro público."
+    },
+    {
+     "t": "h2",
+     "x": "Un ejemplo con números: un lote en Uaymitún"
+    },
+    {
+     "t": "p",
+     "x": "Para dimensionarlo, tomemos un lote real del tramo: 160 metros cuadrados en la playa de Uaymitún, anunciado en diciembre de 2026 en **725,805 pesos** de contado. Así queda el costo de entrada para un comprador extranjero, además del precio del terreno:"
+    },
+    {
+     "t": "table",
+     "x": {
+      "head": [
+       "Concepto",
+       "Monto",
+       "Cuándo se paga"
+      ],
+      "rows": [
+       [
+        "Permiso de la SRE",
+        "$27,000 pesos a partir de 2027",
+        "Una sola vez"
+       ],
+       [
+        "Examen de la solicitud",
+        "$596.29 pesos",
+        "Una sola vez"
+       ],
+       [
+        "Apertura del fideicomiso en el banco",
+        "1,500 a 3,000 dólares",
+        "Una sola vez, al cierre"
+       ],
+       [
+        "Cuota anual de administración",
+        "500 a 1,000 dólares",
+        "Cada año, durante 50 años"
+       ],
+       [
+        "Notario, avalúo, registro e impuesto de adquisición",
+        "Según el valor del inmueble",
+        "Al cierre"
+       ]
+      ],
+      "cap": "Las cifras en dólares se convierten al tipo de cambio del día del pago. Los derechos federales se actualizan cada año."
+     }
+    },
+    {
+     "t": "p",
+     "x": "La lectura es la siguiente: en un lote de ese precio, el fideicomiso añade entre 5% y 8% al costo de entrada, y después un gasto fijo anual que hay que presupuestar como se presupuesta el predial. En un lote de primera fila de varios millones, ese mismo costo fijo pesa proporcionalmente mucho menos. Por eso el fideicomiso encarece sobre todo las compras chicas."
+    },
+    {
+     "t": "h2",
+     "x": "La alternativa: una sociedad mexicana"
+    },
+    {
+     "t": "p",
+     "x": "Para una compra con fines no residenciales —un desarrollo, un local, varios lotes para revender— la vía alterna es constituir una sociedad mexicana con cláusula de admisión de extranjeros. La sociedad adquiere el inmueble de forma directa y presenta un aviso ante la Secretaría de Relaciones Exteriores."
+    },
+    {
+     "t": "p",
+     "x": "Ese aviso es justamente el trámite que más sube en 2027: de 1,473.64 a 13,000 pesos. Y hay un detalle que cambia los incentivos: a partir de enero **presentar el aviso a tiempo costará lo mismo que presentarlo tarde**, porque la cuota por extemporaneidad también queda en 13,000 pesos."
+    },
+    {
+     "t": "p",
+     "x": "La sociedad conviene cuando hay actividad económica real y varias propiedades; para una casa de descanso suele ser más cara y más engorrosa que el fideicomiso, porque obliga a contabilidad, declaraciones y mantenimiento corporativo."
+    },
+    {
+     "t": "h2",
+     "x": "Preguntas frecuentes"
+    },
+    {
+     "t": "h3",
+     "x": "¿Pierdo la propiedad cuando se cumplen los 50 años?"
+    },
+    {
+     "t": "p",
+     "x": "No, siempre que se renueve a tiempo. El fideicomiso se prorroga por otros 50 años con una solicitud ante la Secretaría de Relaciones Exteriores; el derecho por modificar el permiso es de 9,740.31 pesos en 2026. El año 50 es una fecha de renovación, no de pérdida."
+    },
+    {
+     "t": "h3",
+     "x": "¿Puedo heredar una propiedad en fideicomiso?"
+    },
+    {
+     "t": "p",
+     "x": "Sí. El fideicomiso permite designar beneficiarios sustitutos en el propio contrato. A diferencia de una propiedad escriturada, no requiere abrir un juicio sucesorio en México para transmitirse."
+    },
+    {
+     "t": "h3",
+     "x": "¿El fideicomiso aplica también a un terreno sin construir en Uaymitún?"
+    },
+    {
+     "t": "p",
+     "x": "Sí. La restricción constitucional es sobre la tierra, no sobre la construcción. Un lote baldío en Uaymitún o en Telchac requiere el mismo instrumento que una casa terminada."
+    },
+    {
+     "t": "h3",
+     "x": "¿Conviene comprar antes de que suba el permiso?"
+    },
+    {
+     "t": "p",
+     "x": "La diferencia en el derecho federal es de unos 5,350 pesos, una cifra menor frente al precio de cualquier inmueble en la costa. No es razón suficiente para apresurar una compra, pero sí para ajustar el presupuesto de cierre si la operación se firma ya en 2027."
+    },
+    {
+     "t": "h3",
+     "x": "¿Un residente permanente necesita fideicomiso?"
+    },
+    {
+     "t": "p",
+     "x": "La nacionalidad es lo que determina la restricción, no la residencia. Una persona extranjera con residencia permanente sigue requiriendo fideicomiso para adquirir en la zona restringida; quien se naturaliza mexicano, no."
+    },
+    {
+     "t": "p",
+     "x": "¿Buscas una zona concreta para esa compra? En nuestra [guía para invertir en Uaymitún](https://capitalmente.com.mx/invertir-uaymitun-yucatan-plusvalia-precios/) desglosamos precios por metro cuadrado, rentabilidad de la renta vacacional y los riesgos del tramo Progreso–Telchac."
+    }
+   ],
+   "source": null,
+   "rev": 1
+  },
+  {
+   "slug": "precio-terrenos-costa-yucatan-2027",
+   "title": "Cuánto cuesta un terreno en la costa de Yucatán: precios puerto por puerto",
+   "dek": "Rangos de precio por metro cuadrado en Chelem, Chicxulub, Uaymitún, Telchac y Santa Clara, y por qué los anuncios de los portales confunden más de lo que ayudan.",
+   "category": "arquitectura",
+   "format": "Análisis",
+   "date": "2026-12-21",
+   "readMin": 9,
+   "featured": "",
+   "author": "redaccion",
+   "byline": "Paulina Méndez",
+   "image": "wm-uay-lote-baldio",
+   "imageAlt": "Terreno baldío con vegetación entre casas construidas en la costa de Uaymitún",
+   "imageCaption": "Lote sin construir entre casas terminadas en Uaymitún: la segunda fila del corredor.",
+   "imageCreditUrl": "",
+   "tags": [
+    "Terrenos",
+    "Inmobiliario",
+    "Yucatán",
+    "Precios",
+    "Plusvalía",
+    "Costa"
+   ],
+   "also": [],
+   "body": [
+    {
+     "t": "p",
+     "x": "**La pregunta más buscada sobre la costa de Yucatán no tiene una respuesta pública: cuánto cuesta un terreno.** Quien la hace encuentra miles de anuncios y ninguna referencia, porque los portales muestran precios de lista de lotes que no son comparables entre sí."
+    },
+    {
+     "t": "p",
+     "x": "Revisamos los precios publicados en diciembre de 2026 en los principales portales inmobiliarios para el litoral entre Celestún y Santa Clara. Lo que sigue son rangos, no cotizaciones: sirven para saber si un lote está dentro de mercado antes de sentarse a negociar."
+    },
+    {
+     "t": "h2",
+     "x": "Las tres capas de precio de la costa yucateca"
+    },
+    {
+     "t": "p",
+     "x": "Antes de comparar cifras hay que entender que en cada puerto conviven tres mercados distintos, separados por apenas unas cuadras:"
+    },
+    {
+     "t": "list",
+     "x": {
+      "style": "ordered",
+      "items": [
+       "**Primera fila.** Lote con frente directo a la playa. Es el más caro, el más escaso y el que arrastra la zona federal marítimo terrestre, con su concesión y su derecho anual.",
+       "**Segunda fila.** Del otro lado de la calle o una cuadra atrás. Suele costar entre la mitad y un tercio de la primera fila, no tiene zona federal y conserva el acceso peatonal a la playa.",
+       "**Tierra adentro.** Lotes sobre la carretera costera, en el pueblo o rumbo a Mérida. Aquí el precio por metro cuadrado se desploma y el producto deja de ser una casa de playa para volverse una apuesta de plusvalía."
+      ]
+     }
+    },
+    {
+     "t": "p",
+     "x": "Mezclar las tres capas en un promedio produce números que no le sirven a nadie. Por eso los separamos."
+    },
+    {
+     "t": "h2",
+     "x": "Precios de lista por puerto, diciembre de 2026"
+    },
+    {
+     "t": "table",
+     "x": {
+      "head": [
+       "Puerto",
+       "Primera fila ($/m²)",
+       "Segunda fila y fraccionamientos ($/m²)",
+       "Nota"
+      ],
+      "rows": [
+       [
+        "Chelem y Chuburná",
+        "$7,000 a $13,000",
+        "$3,900 a $5,500",
+        "El tramo más consolidado; frentes al mar de 500 m² se publican arriba de 7 mdp"
+       ],
+       [
+        "Chicxulub Puerto",
+        "$7,000 a $7,500",
+        "$1,600 a $3,500",
+        "Alta oferta de fraccionamientos nuevos con entrega 2027"
+       ],
+       [
+        "Uaymitún",
+        "$3,400 a $7,100",
+        "$3,000 a $5,000",
+        "Lotes chicos de 145 a 185 m² entre 690 mil y 1.3 mdp"
+       ],
+       [
+        "Telchac Puerto",
+        "$4,000 a $5,000",
+        "$3,000 a $3,600",
+        "Lotes rústicos sobre carretera desde $450 por m²"
+       ],
+       [
+        "San Crisanto y Santa Clara",
+        "$5,700 a $8,300",
+        "$2,500 a $3,000",
+        "El extremo más barato del corredor; desarrollos con club de playa arriba de $9,000"
+       ]
+      ],
+      "cap": "Rangos obtenidos de anuncios publicados en diciembre de 2026 en Inmuebles24, Lamudi, Vivanuncios y Pincali. Son precios de lista, no de cierre."
+     }
+    },
+    {
+     "t": "p",
+     "x": "El dato que más sorprende al comparar: un lote de primera fila en Chelem puede costar el doble por metro cuadrado que uno en Uaymitún, aunque estén a veinte minutos de distancia. La diferencia no es la playa, es la consolidación: servicios, pavimento, vecinos construidos y oferta de rentas ya probada."
+    },
+    {
+     "t": "h2",
+     "x": "Por qué el precio del anuncio no es el precio"
+    },
+    {
+     "t": "p",
+     "x": "Cuatro razones para no tomar la cifra publicada como referencia:"
+    },
+    {
+     "t": "list",
+     "x": {
+      "style": "bullet",
+      "items": [
+       "**Es precio de lista.** En lotes de reventa el margen de negociación en la costa yucateca suele estar entre 5% y 15%, y crece cuando el vendedor lleva meses anunciado.",
+       "**Los descuentos están incorporados.** Muchos desarrollos publican el precio ya con el descuento del mes y con pago de contado; a crédito o en mensualidades el número sube.",
+       "**El metraje cambia el precio unitario.** Un lote de 150 m² se vende más caro por metro que uno de 1,000 m² en la misma cuadra, porque el comprador chico es más abundante.",
+       "**No todos los anuncios dicen qué estás comprando.** Propiedad privada escriturada, terreno ejidal regularizado y derechos de posesión aparecen con el mismo formato y precios muy distintos."
+      ]
+     }
+    },
+    {
+     "t": "h2",
+     "x": "Qué mueve el precio hacia arriba"
+    },
+    {
+     "t": "p",
+     "x": "Al comparar dos lotes del mismo puerto, estas son las variables que explican casi toda la diferencia:"
+    },
+    {
+     "t": "list",
+     "x": {
+      "style": "bullet",
+      "items": [
+       "**Agua potable y luz a pie de lote.** Es la primera pregunta, no la última. Hay anuncios en la costa que solo cuentan con pozo.",
+       "**Calle pavimentada o calle blanca.** Cambia el costo de construir y el acceso en temporada de lluvias.",
+       "**Distancia a Mérida.** El corredor vive de los fines de semana meridanos; cada kilómetro de más pesa en la renta vacacional.",
+       "**Acceso real a la playa.** No es lo mismo tener frente de playa que tener acceso por una servidumbre compartida con cinco vecinos.",
+       "**Régimen y papeles listos.** Un lote con escritura y libre de gravamen vale más que uno con promesa de escriturar en 2027."
+      ]
+     }
+    },
+    {
+     "t": "h2",
+     "x": "Preguntas frecuentes"
+    },
+    {
+     "t": "h3",
+     "x": "¿Cuál es el puerto más barato de la costa de Yucatán?"
+    },
+    {
+     "t": "p",
+     "x": "En el corredor oriente, el tramo de San Crisanto a Santa Clara tiene los precios de entrada más bajos para segunda fila, y Telchac Puerto concentra la oferta de lotes rústicos sobre carretera, donde el metro cuadrado baja de los mil pesos. A cambio, son los tramos con menos servicios y mayor distancia a Mérida."
+    },
+    {
+     "t": "h3",
+     "x": "¿Conviene comprar en preventa?"
+    },
+    {
+     "t": "p",
+     "x": "El descuento de preventa en la costa suele ir de 10% a 20% contra el precio de entrega, con fechas que hoy se publican para 2027. La pregunta a hacer no es cuánto se ahorra, sino quién responde si la urbanización se retrasa: pide el contrato, el avance de obra y la fecha comprometida por escrito."
+    },
+    {
+     "t": "h3",
+     "x": "¿Cuánto sube el precio de un terreno de playa al año?"
+    },
+    {
+     "t": "p",
+     "x": "No hay un índice público confiable para la costa yucateca, y cualquier porcentaje cerrado que aparezca en un anuncio es una proyección del vendedor, no un dato. Lo que sí es verificable es el precio al que se publica hoy la oferta comparable; por eso conviene guardar capturas de los anuncios de la zona antes de negociar."
+    },
+    {
+     "t": "h3",
+     "x": "¿Un terreno frente al mar incluye la playa?"
+    },
+    {
+     "t": "p",
+     "x": "No. Los primeros 20 metros contados desde la pleamar máxima son zona federal marítimo terrestre, propiedad de la nación, y se usan únicamente mediante concesión. Lo explicamos a detalle en [esta guía sobre la zona federal](https://capitalmente.com.mx/zona-federal-maritima-yucatan-construir-playa/)."
+    },
+    {
+     "t": "p",
+     "x": "Si el puerto que te interesa es Uaymitún, en nuestra [guía de inversión en Uaymitún](https://capitalmente.com.mx/invertir-uaymitun-yucatan-plusvalia-precios/) están los precios por metro cuadrado de ese tramo, la rentabilidad estimada de la renta vacacional y la lista de documentos que conviene revisar antes de firmar."
+    }
+   ],
+   "source": null,
+   "rev": 1
+  },
+  {
    "slug": "fed-probabilidad-alza-tasas-enero-2027-futuros",
    "title": "El mercado da 88% de probabilidad a otra alza de la Fed en enero",
    "dek": "Los futuros anticipan un aumento el 27 de enero y otro posible antes de mitad de año. Para México, el problema es el diferencial con Banxico.",
@@ -20505,7 +21161,7 @@
    "format": "Noticia"
   }
  ],
- "version": "2026-12-21",
+ "version": "2026-12-21b",
  "indicators": {
   "date": "21 dic 2026",
   "items": [
