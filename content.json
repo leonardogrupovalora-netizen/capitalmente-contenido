@@ -125,14 +125,12 @@
     },
     {
      "t": "list",
-     "x": {
-      "style": "bullet",
-      "items": [
-       "No se compra ni se vende. Ningún notario puede escriturarla y ninguna escritura la incluye, por más que el anuncio diga \"frente al mar\".",
-       "No se puede cerrar. La ley establece que las playas y la zona federal pueden disfrutarse por cualquier persona; una barda, una reja o un portón que impida el paso es irregular, aunque lleve veinte años ahí.",
-       "Se usa con permiso. La única forma legal de ocuparla es una concesión otorgada por la federación, con una vigencia determinada y el pago de un derecho anual."
-      ]
-     }
+     "kind": "bullet",
+     "items": [
+      "No se compra ni se vende. Ningún notario puede escriturarla y ninguna escritura la incluye, por más que el anuncio diga \"frente al mar\".",
+      "No se puede cerrar. La ley establece que las playas y la zona federal pueden disfrutarse por cualquier persona; una barda, una reja o un portón que impida el paso es irregular, aunque lleve veinte años ahí.",
+      "Se usa con permiso. La única forma legal de ocuparla es una concesión otorgada por la federación, con una vigencia determinada y el pago de un derecho anual."
+     ]
     },
     {
      "t": "h2",
@@ -148,14 +146,12 @@
     },
     {
      "t": "list",
-     "x": {
-      "style": "bullet",
-      "items": [
-       "**Protección.** La superficie se mantiene en su estado natural: no se construye nada y no se realizan actividades de lucro. Es la cuota más barata.",
-       "**Ornato.** Palapas, camastros, sombrillas, jardinería. Un uso de recreación sin fines de lucro. Paga la misma cuota que protección.",
-       "**General.** Todo lo demás, incluida cualquier construcción y cualquier aprovechamiento comercial. Es la cuota más cara, y es la que pagan hoteles, clubes de playa y casas con obra sobre la franja."
-      ]
-     }
+     "kind": "bullet",
+     "items": [
+      "**Protección.** La superficie se mantiene en su estado natural: no se construye nada y no se realizan actividades de lucro. Es la cuota más barata.",
+      "**Ornato.** Palapas, camastros, sombrillas, jardinería. Un uso de recreación sin fines de lucro. Paga la misma cuota que protección.",
+      "**General.** Todo lo demás, incluida cualquier construcción y cualquier aprovechamiento comercial. Es la cuota más cara, y es la que pagan hoteles, clubes de playa y casas con obra sobre la franja."
+     ]
     },
     {
      "t": "p",
@@ -175,35 +171,36 @@
     },
     {
      "t": "table",
-     "x": {
-      "head": [
-       "Uso de la superficie",
-       "Cuota 2026 (Zona VI)",
-       "Cuota 2027 (Zona VIII)",
-       "Variación"
+     "head": [
+      "Uso de la superficie",
+      "Cuota 2026 (Zona VI)",
+      "Cuota 2027 (Zona VIII)",
+      "Variación"
+     ],
+     "rows": [
+      [
+       "Protección u ornato",
+       "$9.08 por m² al año",
+       "$22.90 por m² al año",
+       "+152%"
       ],
-      "rows": [
-       [
-        "Protección u ornato",
-        "$9.08 por m² al año",
-        "$22.90 por m² al año",
-        "+152%"
-       ],
-       [
-        "Agricultura, ganadería, pesca y acuacultura",
-        "$0.216 por m² al año",
-        "$0.216 por m² al año",
-        "Sin cambio"
-       ],
-       [
-        "General",
-        "$26.23 por m² al año",
-        "$65.91 por m² al año",
-        "+151%"
-       ]
+      [
+       "Agricultura, ganadería, pesca y acuacultura",
+       "$0.216 por m² al año",
+       "$0.216 por m² al año",
+       "Sin cambio"
       ],
-      "cap": "Cuotas del artículo 232-C de la Ley Federal de Derechos. Progreso pasa de la Zona VI a la Zona VIII a partir del 1 de enero de 2027."
-     }
+      [
+       "General",
+       "$26.23 por m² al año",
+       "$65.91 por m² al año",
+       "+151%"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Cuotas del artículo 232-C de la Ley Federal de Derechos. Progreso pasa de la Zona VI a la Zona VIII a partir del 1 de enero de 2027."
     },
     {
      "t": "p",
@@ -223,15 +220,13 @@
     },
     {
      "t": "list",
-     "x": {
-      "style": "ordered",
-      "items": [
-       "**El título de concesión**, si existe. Verifica la superficie amparada, el uso autorizado y la fecha de vencimiento. Una concesión vencida no se hereda con el terreno: se tramita de nuevo.",
-       "**Los comprobantes de pago del derecho.** Estar al corriente es requisito para prorrogar o modificar la concesión. Un adeudo acumulado se convierte en tu problema el día que quieras renovar.",
-       "**La cesión de derechos.** Si hay concesión vigente, el cambio de titular no es automático: se solicita ante la federación como cesión de derechos del título.",
-       "**El deslinde.** Si la construcción existente invade la franja sin permiso, la irregularidad ya está ahí. Un levantamiento topográfico cuesta mucho menos que una demolición."
-      ]
-     }
+     "kind": "ordered",
+     "items": [
+      "**El título de concesión**, si existe. Verifica la superficie amparada, el uso autorizado y la fecha de vencimiento. Una concesión vencida no se hereda con el terreno: se tramita de nuevo.",
+      "**Los comprobantes de pago del derecho.** Estar al corriente es requisito para prorrogar o modificar la concesión. Un adeudo acumulado se convierte en tu problema el día que quieras renovar.",
+      "**La cesión de derechos.** Si hay concesión vigente, el cambio de titular no es automático: se solicita ante la federación como cesión de derechos del título.",
+      "**El deslinde.** Si la construcción existente invade la franja sin permiso, la irregularidad ya está ahí. Un levantamiento topográfico cuesta mucho menos que una demolición."
+     ]
     },
     {
      "t": "h2",
@@ -283,7 +278,7 @@
     }
    ],
    "source": null,
-   "rev": 1
+   "rev": 2
   },
   {
    "slug": "fideicomiso-extranjeros-uaymitun-comprar-playa",
@@ -344,16 +339,14 @@
     },
     {
      "t": "list",
-     "x": {
-      "style": "bullet",
-      "items": [
-       "Usar y ocupar el inmueble sin limitación de tiempo dentro de la vigencia.",
-       "Rentarlo, incluida la renta vacacional, y cobrar esos ingresos.",
-       "Construir, remodelar y ampliar, con los permisos municipales que correspondan.",
-       "Venderlo a quien quiera, mexicano o extranjero, e instruir al banco para transmitirlo.",
-       "Designar sustitutos, de modo que a su fallecimiento el inmueble pase a sus herederos sin juicio sucesorio en México."
-      ]
-     }
+     "kind": "bullet",
+     "items": [
+      "Usar y ocupar el inmueble sin limitación de tiempo dentro de la vigencia.",
+      "Rentarlo, incluida la renta vacacional, y cobrar esos ingresos.",
+      "Construir, remodelar y ampliar, con los permisos municipales que correspondan.",
+      "Venderlo a quien quiera, mexicano o extranjero, e instruir al banco para transmitirlo.",
+      "Designar sustitutos, de modo que a su fallecimiento el inmueble pase a sus herederos sin juicio sucesorio en México."
+     ]
     },
     {
      "t": "p",
@@ -369,47 +362,48 @@
     },
     {
      "t": "table",
-     "x": {
-      "head": [
-       "Trámite ante la SRE",
-       "2026",
-       "2027",
-       "Variación"
+     "head": [
+      "Trámite ante la SRE",
+      "2026",
+      "2027",
+      "Variación"
+     ],
+     "rows": [
+      [
+       "Permiso para constituir el fideicomiso en zona restringida",
+       "$21,648.83",
+       "$27,000.00",
+       "+25%"
       ],
-      "rows": [
-       [
-        "Permiso para constituir el fideicomiso en zona restringida",
-        "$21,648.83",
-        "$27,000.00",
-        "+25%"
-       ],
-       [
-        "Examen de la solicitud",
-        "$596.29",
-        "—",
-        "—"
-       ],
-       [
-        "Modificación del permiso",
-        "$9,740.31",
-        "—",
-        "—"
-       ],
-       [
-        "Aviso de adquisición con fines no residenciales (sociedad con cláusula de admisión de extranjeros)",
-        "$1,473.64",
-        "$13,000.00",
-        "+782%"
-       ],
-       [
-        "Convenio de renuncia para adquirir fuera de la zona restringida",
-        "$5,252.02",
-        "$8,000.00",
-        "+52%"
-       ]
+      [
+       "Examen de la solicitud",
+       "$596.29",
+       "—",
+       "—"
       ],
-      "cap": "Derechos del artículo 25 de la Ley Federal de Derechos. El decreto que los modifica se publicó el 13 de noviembre de 2026 y entra en vigor el 1 de enero de 2027."
-     }
+      [
+       "Modificación del permiso",
+       "$9,740.31",
+       "—",
+       "—"
+      ],
+      [
+       "Aviso de adquisición con fines no residenciales (sociedad con cláusula de admisión de extranjeros)",
+       "$1,473.64",
+       "$13,000.00",
+       "+782%"
+      ],
+      [
+       "Convenio de renuncia para adquirir fuera de la zona restringida",
+       "$5,252.02",
+       "$8,000.00",
+       "+52%"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Derechos del artículo 25 de la Ley Federal de Derechos. El decreto que los modifica se publicó el 13 de noviembre de 2026 y entra en vigor el 1 de enero de 2027."
     },
     {
      "t": "p",
@@ -429,41 +423,42 @@
     },
     {
      "t": "table",
-     "x": {
-      "head": [
-       "Concepto",
-       "Monto",
-       "Cuándo se paga"
+     "head": [
+      "Concepto",
+      "Monto",
+      "Cuándo se paga"
+     ],
+     "rows": [
+      [
+       "Permiso de la SRE",
+       "$27,000 pesos a partir de 2027",
+       "Una sola vez"
       ],
-      "rows": [
-       [
-        "Permiso de la SRE",
-        "$27,000 pesos a partir de 2027",
-        "Una sola vez"
-       ],
-       [
-        "Examen de la solicitud",
-        "$596.29 pesos",
-        "Una sola vez"
-       ],
-       [
-        "Apertura del fideicomiso en el banco",
-        "1,500 a 3,000 dólares",
-        "Una sola vez, al cierre"
-       ],
-       [
-        "Cuota anual de administración",
-        "500 a 1,000 dólares",
-        "Cada año, durante 50 años"
-       ],
-       [
-        "Notario, avalúo, registro e impuesto de adquisición",
-        "Según el valor del inmueble",
-        "Al cierre"
-       ]
+      [
+       "Examen de la solicitud",
+       "$596.29 pesos",
+       "Una sola vez"
       ],
-      "cap": "Las cifras en dólares se convierten al tipo de cambio del día del pago. Los derechos federales se actualizan cada año."
-     }
+      [
+       "Apertura del fideicomiso en el banco",
+       "1,500 a 3,000 dólares",
+       "Una sola vez, al cierre"
+      ],
+      [
+       "Cuota anual de administración",
+       "500 a 1,000 dólares",
+       "Cada año, durante 50 años"
+      ],
+      [
+       "Notario, avalúo, registro e impuesto de adquisición",
+       "Según el valor del inmueble",
+       "Al cierre"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Las cifras en dólares se convierten al tipo de cambio del día del pago. Los derechos federales se actualizan cada año."
     },
     {
      "t": "p",
@@ -535,7 +530,7 @@
     }
    ],
    "source": null,
-   "rev": 1
+   "rev": 2
   },
   {
    "slug": "precio-terrenos-costa-yucatan-2027",
@@ -580,14 +575,12 @@
     },
     {
      "t": "list",
-     "x": {
-      "style": "ordered",
-      "items": [
-       "**Primera fila.** Lote con frente directo a la playa. Es el más caro, el más escaso y el que arrastra la zona federal marítimo terrestre, con su concesión y su derecho anual.",
-       "**Segunda fila.** Del otro lado de la calle o una cuadra atrás. Suele costar entre la mitad y un tercio de la primera fila, no tiene zona federal y conserva el acceso peatonal a la playa.",
-       "**Tierra adentro.** Lotes sobre la carretera costera, en el pueblo o rumbo a Mérida. Aquí el precio por metro cuadrado se desploma y el producto deja de ser una casa de playa para volverse una apuesta de plusvalía."
-      ]
-     }
+     "kind": "ordered",
+     "items": [
+      "**Primera fila.** Lote con frente directo a la playa. Es el más caro, el más escaso y el que arrastra la zona federal marítimo terrestre, con su concesión y su derecho anual.",
+      "**Segunda fila.** Del otro lado de la calle o una cuadra atrás. Suele costar entre la mitad y un tercio de la primera fila, no tiene zona federal y conserva el acceso peatonal a la playa.",
+      "**Tierra adentro.** Lotes sobre la carretera costera, en el pueblo o rumbo a Mérida. Aquí el precio por metro cuadrado se desploma y el producto deja de ser una casa de playa para volverse una apuesta de plusvalía."
+     ]
     },
     {
      "t": "p",
@@ -599,47 +592,48 @@
     },
     {
      "t": "table",
-     "x": {
-      "head": [
-       "Puerto",
-       "Primera fila ($/m²)",
-       "Segunda fila y fraccionamientos ($/m²)",
-       "Nota"
+     "head": [
+      "Puerto",
+      "Primera fila ($/m²)",
+      "Segunda fila y fraccionamientos ($/m²)",
+      "Nota"
+     ],
+     "rows": [
+      [
+       "Chelem y Chuburná",
+       "$7,000 a $13,000",
+       "$3,900 a $5,500",
+       "El tramo más consolidado; frentes al mar de 500 m² se publican arriba de 7 mdp"
       ],
-      "rows": [
-       [
-        "Chelem y Chuburná",
-        "$7,000 a $13,000",
-        "$3,900 a $5,500",
-        "El tramo más consolidado; frentes al mar de 500 m² se publican arriba de 7 mdp"
-       ],
-       [
-        "Chicxulub Puerto",
-        "$7,000 a $7,500",
-        "$1,600 a $3,500",
-        "Alta oferta de fraccionamientos nuevos con entrega 2027"
-       ],
-       [
-        "Uaymitún",
-        "$3,400 a $7,100",
-        "$3,000 a $5,000",
-        "Lotes chicos de 145 a 185 m² entre 690 mil y 1.3 mdp"
-       ],
-       [
-        "Telchac Puerto",
-        "$4,000 a $5,000",
-        "$3,000 a $3,600",
-        "Lotes rústicos sobre carretera desde $450 por m²"
-       ],
-       [
-        "San Crisanto y Santa Clara",
-        "$5,700 a $8,300",
-        "$2,500 a $3,000",
-        "El extremo más barato del corredor; desarrollos con club de playa arriba de $9,000"
-       ]
+      [
+       "Chicxulub Puerto",
+       "$7,000 a $7,500",
+       "$1,600 a $3,500",
+       "Alta oferta de fraccionamientos nuevos con entrega 2027"
       ],
-      "cap": "Rangos obtenidos de anuncios publicados en diciembre de 2026 en Inmuebles24, Lamudi, Vivanuncios y Pincali. Son precios de lista, no de cierre."
-     }
+      [
+       "Uaymitún",
+       "$3,400 a $7,100",
+       "$3,000 a $5,000",
+       "Lotes chicos de 145 a 185 m² entre 690 mil y 1.3 mdp"
+      ],
+      [
+       "Telchac Puerto",
+       "$4,000 a $5,000",
+       "$3,000 a $3,600",
+       "Lotes rústicos sobre carretera desde $450 por m²"
+      ],
+      [
+       "San Crisanto y Santa Clara",
+       "$5,700 a $8,300",
+       "$2,500 a $3,000",
+       "El extremo más barato del corredor; desarrollos con club de playa arriba de $9,000"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Rangos obtenidos de anuncios publicados en diciembre de 2026 en Inmuebles24, Lamudi, Vivanuncios y Pincali. Son precios de lista, no de cierre."
     },
     {
      "t": "p",
@@ -655,15 +649,13 @@
     },
     {
      "t": "list",
-     "x": {
-      "style": "bullet",
-      "items": [
-       "**Es precio de lista.** En lotes de reventa el margen de negociación en la costa yucateca suele estar entre 5% y 15%, y crece cuando el vendedor lleva meses anunciado.",
-       "**Los descuentos están incorporados.** Muchos desarrollos publican el precio ya con el descuento del mes y con pago de contado; a crédito o en mensualidades el número sube.",
-       "**El metraje cambia el precio unitario.** Un lote de 150 m² se vende más caro por metro que uno de 1,000 m² en la misma cuadra, porque el comprador chico es más abundante.",
-       "**No todos los anuncios dicen qué estás comprando.** Propiedad privada escriturada, terreno ejidal regularizado y derechos de posesión aparecen con el mismo formato y precios muy distintos."
-      ]
-     }
+     "kind": "bullet",
+     "items": [
+      "**Es precio de lista.** En lotes de reventa el margen de negociación en la costa yucateca suele estar entre 5% y 15%, y crece cuando el vendedor lleva meses anunciado.",
+      "**Los descuentos están incorporados.** Muchos desarrollos publican el precio ya con el descuento del mes y con pago de contado; a crédito o en mensualidades el número sube.",
+      "**El metraje cambia el precio unitario.** Un lote de 150 m² se vende más caro por metro que uno de 1,000 m² en la misma cuadra, porque el comprador chico es más abundante.",
+      "**No todos los anuncios dicen qué estás comprando.** Propiedad privada escriturada, terreno ejidal regularizado y derechos de posesión aparecen con el mismo formato y precios muy distintos."
+     ]
     },
     {
      "t": "h2",
@@ -675,16 +667,14 @@
     },
     {
      "t": "list",
-     "x": {
-      "style": "bullet",
-      "items": [
-       "**Agua potable y luz a pie de lote.** Es la primera pregunta, no la última. Hay anuncios en la costa que solo cuentan con pozo.",
-       "**Calle pavimentada o calle blanca.** Cambia el costo de construir y el acceso en temporada de lluvias.",
-       "**Distancia a Mérida.** El corredor vive de los fines de semana meridanos; cada kilómetro de más pesa en la renta vacacional.",
-       "**Acceso real a la playa.** No es lo mismo tener frente de playa que tener acceso por una servidumbre compartida con cinco vecinos.",
-       "**Régimen y papeles listos.** Un lote con escritura y libre de gravamen vale más que uno con promesa de escriturar en 2027."
-      ]
-     }
+     "kind": "bullet",
+     "items": [
+      "**Agua potable y luz a pie de lote.** Es la primera pregunta, no la última. Hay anuncios en la costa que solo cuentan con pozo.",
+      "**Calle pavimentada o calle blanca.** Cambia el costo de construir y el acceso en temporada de lluvias.",
+      "**Distancia a Mérida.** El corredor vive de los fines de semana meridanos; cada kilómetro de más pesa en la renta vacacional.",
+      "**Acceso real a la playa.** No es lo mismo tener frente de playa que tener acceso por una servidumbre compartida con cinco vecinos.",
+      "**Régimen y papeles listos.** Un lote con escritura y libre de gravamen vale más que uno con promesa de escriturar en 2027."
+     ]
     },
     {
      "t": "h2",
@@ -728,7 +718,7 @@
     }
    ],
    "source": null,
-   "rev": 1
+   "rev": 2
   },
   {
    "slug": "fed-probabilidad-alza-tasas-enero-2027-futuros",
@@ -21161,7 +21151,7 @@
    "format": "Noticia"
   }
  ],
- "version": "2026-12-21b",
+ "version": "2026-12-21c",
  "indicators": {
   "date": "21 dic 2026",
   "items": [
