@@ -75,6 +75,498 @@
  ],
  "articles": [
   {
+   "slug": "fed-probabilidad-alza-tasas-enero-2027-futuros",
+   "title": "El mercado da 88% de probabilidad a otra alza de la Fed en enero",
+   "dek": "Los futuros anticipan un aumento el 27 de enero y otro posible antes de mitad de año. Para México, el problema es el diferencial con Banxico.",
+   "category": "mercados",
+   "format": "Análisis",
+   "featured": "hero",
+   "readMin": 4,
+   "image": "wm-fed-san-francisco",
+   "imageAlt": "Fachada con columnas del Banco de la Reserva Federal de San Francisco",
+   "imageCaption": "Sede del Banco de la Reserva Federal de San Francisco. Foto: Niki Korth / Wikimedia Commons, CC BY-SA 4.0.",
+   "tags": [
+    "Reserva Federal",
+    "Tasas de interés",
+    "Peso mexicano",
+    "Banxico",
+    "Inflación"
+   ],
+   "source": {
+    "name": "Bloomberg Línea",
+    "url": "https://www.bloomberglinea.com/mercados/seguira-subiendo-la-tasa-de-la-fed-en-los-primeros-meses-de-2027-esto-pronostica-el-mercado"
+   },
+   "also": [],
+   "body": [
+    {
+     "t": "p",
+     "x": "El ciclo de alzas de la Reserva Federal no terminó en 2026. Los contratos de futuros sobre tasas anticipan que el banco central estadounidense volverá a encarecer el crédito en enero, y que podría repetir antes de mitad de 2027."
+    },
+    {
+     "t": "h2",
+     "x": "En cifras"
+    },
+    {
+     "t": "p",
+     "x": "Hay 88% de probabilidad de que la Fed suba su tasa otros 25 puntos base en la reunión del miércoles 27 de enero. De ocurrir, la tasa llegaría a un rango de 4.25% a 4.50%."
+    },
+    {
+     "t": "p",
+     "x": "Para la reunión del 17 de marzo, la probabilidad de otra alza es de 61%, lo que dejaría la tasa entre 4.50% y 4.75%. Para abril el mercado está dividido: 52% apuesta a que se quede donde esté."
+    },
+    {
+     "t": "h2",
+     "x": "Lo que hay detrás"
+    },
+    {
+     "t": "p",
+     "x": "El cambio de expectativas tiene una causa: la inflación estadounidense sigue sin volver al objetivo de 2%. Los inversionistas ya no descuentan recortes, sino tasas altas durante más tiempo."
+    },
+    {
+     "t": "p",
+     "x": "John Williams, presidente de la Fed de Nueva York, lo dijo el viernes en CNBC: «dado que estamos viendo una mayor demanda, creo que esto implica tasas de interés algo más altas para garantizar que la oferta y la demanda se mantengan en equilibrio»."
+    },
+    {
+     "t": "h2",
+     "x": "Impacto en México"
+    },
+    {
+     "t": "p",
+     "x": "Aquí está el nudo para el ahorrador mexicano. Banxico dejó su tasa en 6.25% el jueves pasado y avisó que la mantendría «por un tiempo prolongado». Si la Fed sube en enero y Banxico no se mueve, el diferencial entre las dos tasas se cierra todavía más, y ese diferencial es justo lo que hace atractivo tener pesos."
+    },
+    {
+     "t": "h2",
+     "x": "Cómo afecta a tu bolsillo"
+    },
+    {
+     "t": "p",
+     "x": "Dos consecuencias prácticas si el escenario se cumple. El dólar que compras para un viaje, una suscripción o un insumo importado tiene más razones para encarecerse que para abaratarse en el primer trimestre. Y si estás esperando que bajen las tasas para pedir un crédito, el calendario se corrió: el mercado ya no ve recortes en el horizonte cercano."
+    },
+    {
+     "t": "h2",
+     "x": "La otra cara de la moneda"
+    },
+    {
+     "t": "p",
+     "x": "Conviene leer estas probabilidades con cuidado. Son precios de mercado, no decisiones tomadas: reflejan lo que hoy apuestan los operadores y se mueven con cada dato de inflación o empleo que se publica. Hace un año el mismo mercado descontaba recortes para 2026 que nunca llegaron."
+    }
+   ],
+   "date": "2026-12-21",
+   "author": "redaccion",
+   "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Federal_Reserve_Bank_of_San_Francisco.jpg"
+  },
+  {
+   "slug": "ocde-horas-trabajadas-mexico-2205-horas-2025",
+   "title": "México trabaja 2,205 horas al año, de las jornadas más largas del mundo",
+   "dek": "Es casi el doble que Alemania y 400 horas más que Estados Unidos. El dato de la OCDE mide tiempo trabajado, no productividad ni ingreso.",
+   "category": "tu-bolsillo",
+   "format": "Noticia",
+   "featured": "side",
+   "readMin": 4,
+   "image": "wm-obreros-ventanas",
+   "imageAlt": "Manos de un trabajador ensamblando marcos de ventana en una máquina de fábrica",
+   "imageCaption": "Trabajador ensamblando marcos en una fábrica. Foto: Shixart1985 / Wikimedia Commons, CC BY 2.0.",
+   "tags": [
+    "OCDE",
+    "Empleo",
+    "Jornada laboral",
+    "México",
+    "Productividad"
+   ],
+   "source": {
+    "name": "Bloomberg Línea",
+    "url": "https://www.bloomberglinea.com/economia/paises-que-mas-horas-trabajan-en-el-mundo-por-persona-segun-la-ocde-dos-latinoamericanos-superan-las-2200-horas-al-ano"
+   },
+   "also": [],
+   "body": [
+    {
+     "t": "p",
+     "x": "México encabeza el cierre comparable de 2025 en horas trabajadas por persona ocupada entre los países que mide la OCDE: 2,205 horas al año, diez menos que las 2,215 del año anterior."
+    },
+    {
+     "t": "h2",
+     "x": "En cifras"
+    },
+    {
+     "t": "p",
+     "x": "Colombia conserva el techo más alto con dato publicado, 2,219 horas en 2024, aunque no reportó 2025. El corte compara 37 países más el promedio del bloque, así que el primer lugar cambia según se mire el último dato suelto o el año cerrado."
+    },
+    {
+     "t": "p",
+     "x": "La distancia con Europa es enorme: Alemania registró 1,332 horas y Países Bajos 1,436. Estados Unidos sube a 1,800."
+    },
+    {
+     "t": "h2",
+     "x": "Lo que hay detrás"
+    },
+    {
+     "t": "p",
+     "x": "El indicador divide el total de horas trabajadas entre el empleo e incluye tiempo parcial, ausencias y vacaciones. Eso quiere decir dos cosas importantes: no equivale a la jornada legal y no implica mayor ingreso ni mayor productividad. Alemania trabaja 873 horas menos al año que México y produce más por hora."
+    },
+    {
+     "t": "p",
+     "x": "El diagnóstico viene del OECD Employment Outlook 2026, que este año incorpora un análisis de disparidades regionales en empleo, ingresos y movilidad social."
+    },
+    {
+     "t": "h2",
+     "x": "Cómo afecta a tu bolsillo"
+    },
+    {
+     "t": "p",
+     "x": "La cifra tiene una traducción directa para quien trabaja en México: más horas en el mismo puesto no se han convertido en más ingreso. Y el calendario de 2027 cambia la ecuación, porque la jornada legal baja a 46 horas semanales. Para el empleado es tiempo recuperado; para quien tiene un negocio, es una cuenta que conviene hacer desde enero, no en el mes en que entre."
+    },
+    {
+     "t": "h2",
+     "x": "La otra cara de la moneda"
+    },
+    {
+     "t": "p",
+     "x": "El informe también encontró un problema que no se ve en el promedio: la brecha de desempleo de los jóvenes recién titulados frente al resto de la población en edad de trabajar se ha ampliado desde antes de la pandemia. Trabajar muchas horas y que a los jóvenes les cueste entrar al mercado son dos síntomas del mismo mercado laboral."
+    }
+   ],
+   "date": "2026-12-21",
+   "author": "redaccion",
+   "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Workers_assemble_window_frames_in_a_factory.jpg"
+  },
+  {
+   "slug": "mercados-emergentes-2027-pimco-blackrock-bonos-dolares",
+   "title": "Las grandes gestoras se vuelven selectivas con los mercados emergentes",
+   "dek": "BlackRock y T. Rowe Price prefieren bonos emergentes en dólares para evitar el riesgo cambiario. El dólar fuerte cambió el cálculo para 2027.",
+   "category": "mercados",
+   "format": "Análisis",
+   "featured": "",
+   "readMin": 4,
+   "image": "wm-bse-mumbai",
+   "imageAlt": "Torre de la Bolsa de Bombay con su letrero y el tablero de cotizaciones",
+   "imageCaption": "Sede de la Bolsa de Bombay, en Mumbai, India. Foto: Niyantha Shekhar / Wikimedia Commons, CC BY 2.0.",
+   "tags": [
+    "Mercados emergentes",
+    "BlackRock",
+    "Pimco",
+    "Bonos",
+    "Dólar"
+   ],
+   "source": {
+    "name": "Bloomberg Línea",
+    "url": "https://www.bloomberglinea.com/mercados/de-pimco-a-blackrock-las-principales-apuestas-en-mercados-emergentes-para-2027"
+   },
+   "also": [],
+   "body": [
+    {
+     "t": "p",
+     "x": "Hace un año el consenso sobre los mercados emergentes era tan optimista que, en palabras de David Hauner, estratega de Bank of America, «los pesimistas sobre los mercados emergentes se habían extinguido». Para 2027 el clima es otro."
+    },
+    {
+     "t": "h2",
+     "x": "Lo que hay detrás"
+    },
+    {
+     "t": "p",
+     "x": "El cambio tiene un origen claro: la Reserva Federal volvió a subir tasas para domar el repunte inflacionario y el dólar se fortaleció. Un dólar fuerte reduce el retorno de la deuda emergente cuando se cobra en monedas locales que se deprecian."
+    },
+    {
+     "t": "p",
+     "x": "Por eso varias de las gestoras más grandes, entre ellas BlackRock y T. Rowe Price, están privilegiando en el corto plazo los bonos emergentes denominados en dólares. Esa estrategia evita la pérdida cambiaria y da cierta protección frente a sustos políticos y económicos."
+    },
+    {
+     "t": "p",
+     "x": "«Nos estamos volviendo más selectivos con los mercados emergentes de cara a 2027», dijo Yuxuan Tang, responsable de estrategia de tasas y divisas para Asia de JPMorgan Private Bank. Para él, la combinación de dólar fuerte y rendimientos altos en los bonos estadounidenses es «desafiante»."
+    },
+    {
+     "t": "h2",
+     "x": "Impacto en México"
+    },
+    {
+     "t": "p",
+     "x": "México es uno de esos mercados emergentes, y el peso acumula una caída cercana al 10% en el año. Que las gestoras globales prefieran deuda en dólares y no en moneda local significa menos demanda por instrumentos en pesos justo cuando el diferencial con la Fed está en mínimos."
+    },
+    {
+     "t": "h2",
+     "x": "La otra cara de la moneda"
+    },
+    {
+     "t": "p",
+     "x": "Selectivo no es lo mismo que pesimista. Varios inversionistas están apuntando a mercados con rendimientos atractivos o con reformas económicas en marcha, y 2026 dejó claro que dentro del bloque hay historias muy distintas entre sí. El error sería tratar a los emergentes como un solo bloque, que es justo lo que las gestoras están dejando de hacer."
+    }
+   ],
+   "date": "2026-12-21",
+   "author": "redaccion",
+   "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:BSE_-_Bombay_Stock_Exchange_Building.jpg"
+  },
+  {
+   "slug": "anglo-american-los-bronces-cierre-cobre-chile-derrames",
+   "title": "Chile cierra la mina Los Bronces por derrames y el cobre sube",
+   "dek": "El regulador ambiental ordenó detenerla diez días tras vertidos en fuentes de agua de Santiago. Anglo American cayó 3.3% en Londres.",
+   "category": "mercados",
+   "format": "Noticia",
+   "featured": "",
+   "readMin": 3,
+   "image": "wm-tren-cobre-chile",
+   "imageAlt": "Tren de carga transportando planchas de cobre por un cañón en Chile",
+   "imageCaption": "Tren de carga con planchas de cobre en el norte de Chile. Foto: Benjamin Goetzinger / Wikimedia Commons, CC BY-SA 4.0.",
+   "tags": [
+    "Cobre",
+    "Chile",
+    "Anglo American",
+    "Minería",
+    "Medio ambiente"
+   ],
+   "source": {
+    "name": "Bloomberg Línea",
+    "url": "https://www.bloomberglinea.com/mercados/acciones-de-anglo-american-caen-tras-cierre-de-mina-de-cobre-los-bronces-en-chile-por-derrames"
+   },
+   "also": [
+    {
+     "name": "Bloomberg Línea (el cobre sube)",
+     "url": "https://www.bloomberglinea.com/mercados/el-cobre-amplia-su-repunte-tras-cierre-de-mina-en-chile-y-caida-del-dolar"
+    }
+   ],
+   "body": [
+    {
+     "t": "p",
+     "x": "La Superintendencia del Medio Ambiente de Chile ordenó el sábado a Anglo American cerrar por diez días su mina de cobre Los Bronces, tras una serie de derrames en fuentes de agua potable de Santiago. El último vertió una solución de lixiviación ácida cargada de metales en un afluente del río Mapocho."
+    },
+    {
+     "t": "h2",
+     "x": "En cifras"
+    },
+    {
+     "t": "p",
+     "x": "Las acciones de Anglo American cayeron hasta 3.3% en Londres y cotizaban en 33.06 libras el lunes por la mañana."
+    },
+    {
+     "t": "h2",
+     "x": "Lo que hay detrás"
+    },
+    {
+     "t": "p",
+     "x": "«Nuestra prioridad es detener los vertidos lo más rápido y seguro posible, y luego haremos todo lo que esté a nuestro alcance para garantizar que esta situación no se repita», declaró Duncan Wanblad, director ejecutivo de la compañía, que anunció una investigación propia."
+    },
+    {
+     "t": "p",
+     "x": "Chile alberga algunas de las minas más importantes de Anglo, de modo que un conflicto regulatorio ahí no es un incidente local: es una amenaza a una parte central de su negocio."
+    },
+    {
+     "t": "h2",
+     "x": "Impacto en México"
+    },
+    {
+     "t": "p",
+     "x": "El cobre amplió su repunte tras el cierre, ayudado también por la caída del dólar. Es un metal que se usa en construcción, cableado y electrónica, así que su precio termina llegando a los costos de obra y de manufactura, también en México."
+    },
+    {
+     "t": "h2",
+     "x": "La otra cara de la moneda"
+    },
+    {
+     "t": "p",
+     "x": "Diez días de paro no mueven el mercado mundial por sí solos. Lo que lo mueve es la señal: si el regulador chileno endurece su criterio, la oferta de cobre del mayor productor del mundo se vuelve menos predecible justo cuando la demanda de la electrificación va en aumento."
+    }
+   ],
+   "date": "2026-12-21",
+   "author": "redaccion",
+   "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Chile_-_copper_train.jpg"
+  },
+  {
+   "slug": "exportaciones-corea-del-sur-chips-diciembre-2026",
+   "title": "Las exportaciones de Corea del Sur casi se duplican por los chips de IA",
+   "dek": "Subieron 95.4% en los primeros 20 días de diciembre y dejaron un superávit de 28,800 millones de dólares. El auge no da señales de frenar.",
+   "category": "mundo",
+   "format": "Noticia",
+   "featured": "",
+   "readMin": 3,
+   "image": "wm-puerto-busan-dic",
+   "imageAlt": "Contenedores apilados en la terminal portuaria de Busan al anochecer",
+   "imageCaption": "Terminal de contenedores del puerto de Busan, Corea del Sur. Foto: Martin Pueschel / Wikimedia Commons, CC BY-SA 3.0.",
+   "tags": [
+    "Corea del Sur",
+    "Semiconductores",
+    "Comercio",
+    "Inteligencia artificial",
+    "Exportaciones"
+   ],
+   "source": {
+    "name": "Bloomberg Línea",
+    "url": "https://www.bloomberglinea.com/economia/exportaciones-de-corea-del-sur-suben-95-en-los-primeros-dias-de-diciembre-impulsadas-por-los-chips-de-ia"
+   },
+   "also": [],
+   "body": [
+    {
+     "t": "p",
+     "x": "Las exportaciones de Corea del Sur crecieron 95.4% anual en los primeros 20 días de diciembre, ajustadas por días hábiles, según la oficina de aduanas. Es prácticamente el mismo ritmo del 95.2% que registró el mismo periodo de noviembre."
+    },
+    {
+     "t": "h2",
+     "x": "En cifras"
+    },
+    {
+     "t": "p",
+     "x": "Sin ajustar, los envíos subieron 83.5% y las importaciones 27.8%, lo que dejó un superávit comercial de 28,800 millones de dólares. El valor exportado alcanzó 78,900 millones, frente a 77,400 millones en los primeros 20 días de noviembre."
+    },
+    {
+     "t": "h2",
+     "x": "Lo que hay detrás"
+    },
+    {
+     "t": "p",
+     "x": "El motor es uno solo: la demanda mundial de inteligencia artificial y los semiconductores que la hacen posible. Corea del Sur es uno de los pocos países que fabrica los chips de memoria que necesitan los centros de datos, y el auge de la IA se le aparece directamente en la balanza comercial."
+    },
+    {
+     "t": "p",
+     "x": "Esa fortaleza respalda la postura del Banco de Corea, que subió su tasa de referencia un cuarto de punto, a 3.25%, convencido de que la economía aguanta un costo de financiamiento más alto."
+    },
+    {
+     "t": "h2",
+     "x": "Impacto en México"
+    },
+    {
+     "t": "p",
+     "x": "Dos lecturas para quien mira desde aquí. La primera es que el ciclo global de manufactura está vivo, pero concentrado en un producto: el que México no fabrica. La segunda es que el mismo auge que infla las exportaciones coreanas es el que está empujando a la Fed a subir tasas, y eso sí llega al peso."
+    },
+    {
+     "t": "h2",
+     "x": "¿Un impulso o un reto?"
+    },
+    {
+     "t": "p",
+     "x": "Un país que depende tanto de una sola demanda queda expuesto cuando esa demanda se enfría. Corea del Sur vive hoy el lado bueno de esa apuesta; el riesgo de concentración sigue ahí, esperando el primer trimestre flojo de la IA."
+    }
+   ],
+   "date": "2026-12-21",
+   "author": "redaccion",
+   "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Korea_busan_pusan_harbour_cargo_container_terminal.JPG"
+  },
+  {
+   "slug": "citi-proyeccion-bitcoin-2027-72597-dolares-cifrado",
+   "title": "Citi ve el bitcoin en 72,597 dólares, muy lejos de los 100,000",
+   "dek": "Es su escenario central a doce meses. Si se materializan los riesgos sobre el cifrado, el banco contempla una caída hasta los 27,729 dólares.",
+   "category": "mercados",
+   "format": "Noticia",
+   "featured": "",
+   "readMin": 3,
+   "image": "wm-computadora-cuantica",
+   "imageAlt": "Computadora cuántica con sus etapas de oro y cobre expuesta en una feria tecnológica",
+   "imageCaption": "Computadora cuántica de IBM exhibida en una feria tecnológica en Delhi, India. Foto: Dev Jadiya / Wikimedia Commons, CC BY-SA 4.0.",
+   "tags": [
+    "Bitcoin",
+    "Citi",
+    "Criptomonedas",
+    "Computación cuántica",
+    "Inversión"
+   ],
+   "source": {
+    "name": "Bloomberg Línea",
+    "url": "https://www.bloomberglinea.com/mercados/a-cuanto-llegara-el-bitcoin-en-2027-citi-proyecta-una-recuperacion-pero-lejos-de-los-us100000"
+   },
+   "also": [],
+   "body": [
+    {
+     "t": "p",
+     "x": "Citi proyecta que el bitcoin se recupere el próximo año, pero sin acercarse a los niveles que la industria daba por hechos hace doce meses. Su escenario central lo coloca en 72,597 dólares dentro de un año."
+    },
+    {
+     "t": "h2",
+     "x": "En cifras"
+    },
+    {
+     "t": "p",
+     "x": "El banco contempla también un escenario adverso: una caída hasta 27,729 dólares si se materializan los riesgos de seguridad que enfrenta el sector. Incluso en su proyección más optimista, el bitcoin terminaría los próximos doce meses por debajo de los 100,000 dólares."
+    },
+    {
+     "t": "h2",
+     "x": "Lo que hay detrás"
+    },
+    {
+     "t": "p",
+     "x": "El cambio no es de precio, es de conversación. Para Alex Saunders y Vinh Vo, analistas de Citi, el optimismo por la adopción institucional «se ha transformado en preocupaciones más fundamentales sobre la seguridad del cifrado de las criptomonedas»."
+    },
+    {
+     "t": "p",
+     "x": "El temor concreto son los avances en inteligencia artificial y computación cuántica, que podrían poner en entredicho los sistemas criptográficos que protegen a estos activos. Es el mismo argumento que la semana pasada llevó al banco a decir que el oro físico sale ganando en ese escenario."
+    },
+    {
+     "t": "h2",
+     "x": "Cómo afecta a tu bolsillo"
+    },
+    {
+     "t": "p",
+     "x": "La distancia entre los dos escenarios de Citi es de casi 45,000 dólares, más del doble en un sentido o una caída del 62% en el otro. Esa amplitud es el dato más útil de todo el informe: nadie que publique una proyección de bitcoin a doce meses está seguro, y quien invierta ahí debería poder tolerar las dos puntas. Esto es información general, no una recomendación de inversión."
+    },
+    {
+     "t": "h2",
+     "x": "La otra cara de la moneda"
+    },
+    {
+     "t": "p",
+     "x": "Ni los gobiernos ni la industria han dicho que el cifrado del bitcoin esté roto: lo que se discute son riesgos futuros, y la comunidad cripto trabaja en estándares resistentes a la computación cuántica. Lo que cayó este año fue la confianza, y la confianza se mueve mucho más rápido que la tecnología."
+    }
+   ],
+   "date": "2026-12-21",
+   "author": "redaccion",
+   "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:IBM_Quantum_Computer_Demo_at_ITUWTSA_2024,_Delhi_2.jpg"
+  },
+  {
+   "slug": "goldman-sachs-prestamos-gobiernos-america-latina",
+   "title": "Goldman Sachs crece en América Latina prestando a gobiernos y empresas",
+   "dek": "Armó un swap para Colombia y un préstamo para Argentina que cubrió un bono de 4,300 millones de dólares. Los países buscan financiarse de otra forma.",
+   "category": "negocios",
+   "format": "Noticia",
+   "featured": "",
+   "readMin": 3,
+   "image": "wm-torre-goldman",
+   "imageAlt": "Torre de cristal de Goldman Sachs vista desde la calle, con una grúa de construcción al lado",
+   "imageCaption": "Torre de Goldman Sachs. Foto: ajay_suresh / Wikimedia Commons, CC BY 4.0.",
+   "tags": [
+    "Goldman Sachs",
+    "América Latina",
+    "Deuda soberana",
+    "Banca",
+    "Financiamiento"
+   ],
+   "source": {
+    "name": "Bloomberg Línea",
+    "url": "https://www.bloomberglinea.com/negocios/goldman-sachs-amplia-su-negocio-en-america-latina-con-prestamos-a-gobiernos-y-empresas"
+   },
+   "also": [],
+   "body": [
+    {
+     "t": "p",
+     "x": "Goldman Sachs está empujando su negocio de crédito en América Latina. Cerró el año pasado ayudando a organizar un swap de rendimiento total con el que Colombia gestionó su deuda, y abrió 2026 con un préstamo de gran tamaño a Argentina que ayudó a cubrir el pago de un bono de 4,300 millones de dólares que vencía días después."
+    },
+    {
+     "t": "h2",
+     "x": "Lo que hay detrás"
+    },
+    {
+     "t": "p",
+     "x": "Al frente están Osmin y Fernando Rivera, los hermanos que codirigen las operaciones del banco en la región. Han participado en varias de las operaciones de financiamiento soberano más complejas del último año, en un momento en que los países buscan maneras de navegar mercados difíciles."
+    },
+    {
+     "t": "p",
+     "x": "«Los prestatarios se están volviendo significativamente más creativos en cuanto a su combinación de financiación», dijo Osmin Rivera en una entrevista en la sede del banco en Nueva York, al describir el uso de préstamos bilaterales, acuerdos de recompra y préstamos parcialmente garantizados por organismos multilaterales en varias divisas."
+    },
+    {
+     "t": "h2",
+     "x": "Impacto en México"
+    },
+    {
+     "t": "p",
+     "x": "Cuando los gobiernos de la región recurren a este tipo de estructuras es porque colocar deuda de la manera tradicional salió caro. Es el mismo encarecimiento del crédito global que explica por qué Banxico no puede recortar y por qué el peso lleva un año a la defensiva."
+    },
+    {
+     "t": "h2",
+     "x": "La otra cara de la moneda"
+    },
+    {
+     "t": "p",
+     "x": "Hay una lectura menos amable de la misma noticia. Un swap o un préstamo puente resuelven un vencimiento, no un déficit: mueven la fecha del problema. Para el lector que compara, es la versión soberana de pagar una tarjeta con otra tarjeta, y conviene vigilar qué tan seguido se repite la operación."
+    }
+   ],
+   "date": "2026-12-21",
+   "author": "redaccion",
+   "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Goldman_Sachs_Tower_(55191897465).jpg"
+  },
+  {
    "slug": "banxico-mantiene-tasa-625-diciembre-2026-heath-disidente",
    "title": "Banxico deja la tasa en 6.25% y sube su pronóstico de inflación",
    "dek": "La decisión no fue unánime: Jonathan Heath, que deja el banco el 31 de diciembre, votó por subirla. El diferencial con la Fed queda en un mínimo histórico.",
@@ -82,7 +574,7 @@
    "format": "Análisis",
    "date": "2026-12-18",
    "readMin": 5,
-   "featured": "hero",
+   "featured": "",
    "author": "redaccion",
    "image": "wm-banxico-sello",
    "imageAlt": "Relieve con la leyenda Banco de México en la fachada de su edificio en la Ciudad de México",
@@ -171,7 +663,7 @@
    "format": "Noticia",
    "date": "2026-12-18",
    "readMin": 4,
-   "featured": "side",
+   "featured": "",
    "author": "redaccion",
    "image": "wm-boj-tokio",
    "imageAlt": "Edificio histórico de la sede del Banco de Japón en Tokio",
@@ -18452,7 +18944,8 @@
     }
    ],
    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Puerto_de_Altura_de_Progreso_Yucat%C3%A1n_Mayo_de_2017.jpg",
-   "format": "Noticia"
+   "format": "Noticia",
+   "featured": ""
   },
   {
    "slug": "vuelos-canada-merida-temporada-invernal",
@@ -18498,7 +18991,8 @@
    ],
    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:M%C3%A9rida_International_Airport_%28Aeropuerto_Internacional_de_M%C3%A9rida_Manuel_Crescencio_Rej%C3%B3n%29_Feb_2021_-_01.jpg",
    "prevCategory": "turismo",
-   "format": "Noticia"
+   "format": "Noticia",
+   "featured": ""
   },
   {
    "slug": "sube-precio-insumos-pibes-merida",
@@ -18545,7 +19039,8 @@
    ],
    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Elaboraci%C3%B3n_del_Pib._D%C3%ADa_de_muertos._Yucat%C3%A1n%2C_M%C3%A9xico._04.jpg",
    "prevCategory": "gastronomia",
-   "format": "Noticia"
+   "format": "Noticia",
+   "featured": ""
   },
   {
    "slug": "frente-frio-2-lluvias-oleaje-yucatan",
@@ -18596,7 +19091,8 @@
    ],
    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Malec%C3%B3n_de_Progreso%2C_Yucat%C3%A1n_Julio_2018.jpg",
    "prevCategory": "noticias",
-   "format": "Noticia"
+   "format": "Noticia",
+   "featured": ""
   },
   {
    "slug": "petroleo-brent-110-dolares-peso",
@@ -18643,7 +19139,8 @@
    ],
    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Pemex_gas_station.jpg",
    "prevCategory": "mundo",
-   "format": "Noticia"
+   "format": "Noticia",
+   "featured": ""
   },
   {
    "slug": "participaciones-federales-caen-estados",
@@ -18690,7 +19187,8 @@
    ],
    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:OFICINAS_CENTRALES_DEL_S._A._T._EN_EL_D._F..jpg",
    "prevCategory": "negocios",
-   "format": "Noticia"
+   "format": "Noticia",
+   "featured": ""
   },
   {
    "slug": "pma-recorta-ayuda-alimentaria-gaza",
@@ -18736,7 +19234,8 @@
     }
    ],
    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:WFP_World_Food_Programme_sack_Gaza_strip.jpg",
-   "format": "Noticia"
+   "format": "Noticia",
+   "featured": ""
   },
   {
    "slug": "japon-lanza-mision-mmx-lunas-de-marte",
@@ -18790,7 +19289,8 @@
     }
    ],
    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Phobos_colour_2008.jpg",
-   "format": "Noticia"
+   "format": "Noticia",
+   "featured": ""
   },
   {
    "slug": "yucatan-72-mil-viviendas-reto-infraestructura",
@@ -19078,7 +19578,8 @@
     }
    ],
    "prevCategory": "turismo",
-   "format": "Noticia"
+   "format": "Noticia",
+   "featured": ""
   },
   {
    "slug": "festival-animas-va-y-ven-horario-rutas",
@@ -19133,7 +19634,8 @@
     }
    ],
    "prevCategory": "noticias",
-   "format": "Noticia"
+   "format": "Noticia",
+   "featured": ""
   },
   {
    "slug": "yucatan-atrae-8641-millones-inversion-14488-empleos",
@@ -20003,75 +20505,75 @@
    "format": "Noticia"
   }
  ],
- "version": "2026-12-18",
+ "version": "2026-12-21",
  "indicators": {
-  "date": "18 dic 2026",
+  "date": "21 dic 2026",
   "items": [
    [
-    "Tasa Banxico",
-    "6.25%",
-    "sin cambio, voto dividido",
+    "Alza de la Fed en enero",
+    "88%",
+    "probabilidad según los futuros",
     ""
    ],
    [
-    "Inflación esperada 4T",
-    "4.0%",
-    "Banxico la revisó al alza",
-    "+0.3 pp"
-   ],
-   [
-    "Dólar",
-    "$19.93",
-    "tras la decisión de Banxico",
-    ""
-   ],
-   [
-    "Peso en 2026",
-    "-9.93%",
-    "frente al dólar",
-    "-9.93%"
-   ],
-   [
-    "Diferencial con la Fed",
-    "200-225 pb",
-    "mínimo histórico",
-    ""
-   ],
-   [
-    "Tasa Banco de Japón",
-    "1.5%",
-    "la más alta desde 1995",
+    "Tasa Fed si sube",
+    "4.25-4.50%",
+    "desde el 4.00-4.25% actual",
     "+25 pb"
    ],
    [
-    "Buen Fin 2026",
-    "$241,500 M",
-    "ventas, récord histórico",
-    "+10.2%"
-   ],
-   [
-    "Compras en línea",
-    "$45,412 M",
-    "del total pagado con tarjeta",
-    "+16%"
-   ],
-   [
-    "Nike en el año",
-    "-46%",
-    "la acción en Wall Street",
-    "-46%"
-   ],
-   [
-    "Ventas de Nike en China",
-    "-29%",
-    "en el trimestre",
-    "-29%"
-   ],
-   [
-    "m² en Monterrey",
-    "US$3,192",
-    "el más caro de América Latina",
+    "Alza en marzo",
+    "61%",
+    "probabilidad implícita",
     ""
+   ],
+   [
+    "Tasa Banxico",
+    "6.25%",
+    "sin cambio desde diciembre",
+    ""
+   ],
+   [
+    "Horas trabajadas en México",
+    "2,205",
+    "al año por persona ocupada",
+    "-10"
+   ],
+   [
+    "Horas en Alemania",
+    "1,332",
+    "al año por persona ocupada",
+    ""
+   ],
+   [
+    "Exportaciones de Corea",
+    "+95.4%",
+    "primeros 20 días de diciembre",
+    "+95.4%"
+   ],
+   [
+    "Superávit comercial coreano",
+    "US$28,800 M",
+    "en esos 20 días",
+    ""
+   ],
+   [
+    "Bitcoin a 12 meses",
+    "US$72,597",
+    "escenario central de Citi",
+    ""
+   ],
+   [
+    "Bitcoin, escenario malo",
+    "US$27,729",
+    "si se materializan los riesgos",
+    "-62%"
+   ],
+   [
+    "Anglo American",
+    "-3.3%",
+    "tras el cierre de Los Bronces",
+    "-3.3%"
    ],
    [
     "Salario mínimo 2027",
