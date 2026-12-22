@@ -75,6 +75,452 @@
  ],
  "articles": [
   {
+   "slug": "fusion-volaris-viva-aerobus-aprobacion-condiciones",
+   "title": "Volaris y Viva Aerobus quedarían con tres de cada cuatro vuelos en México",
+   "dek": "El regulador habría aprobado la fusión con condiciones, según una fuente citada por Bloomberg Línea. No hay confirmación oficial y los aeropuertos ya advierten del riesgo de concentración.",
+   "category": "negocios",
+   "format": "Análisis",
+   "featured": "hero",
+   "readMin": 5,
+   "image": "wm-volaris-fusion",
+   "imageAlt": "Avión Airbus A321 de Volaris con librea conmemorativa estacionado en una puerta de embarque de noche",
+   "imageCaption": "Un Airbus A321neo de Volaris en la puerta de embarque. Foto: NS777 / Wikimedia Commons, CC BY 4.0.",
+   "tags": [
+    "Volaris",
+    "Viva Aerobus",
+    "Aerolíneas",
+    "Competencia",
+    "México"
+   ],
+   "source": {
+    "name": "Bloomberg Línea",
+    "url": "https://www.bloomberglinea.com/latinoamerica/mexico/mexico-habria-aprobado-la-fusion-de-volaris-y-viva-aerobus-con-condiciones"
+   },
+   "also": [],
+   "body": [
+    {
+     "t": "p",
+     "x": "La fusión entre Volaris y Viva Aerobus habría recibido luz verde del regulador mexicano de competencia, con condiciones, según una persona con conocimiento del asunto citada por Bloomberg Línea que pidió no ser identificada. No hay confirmación oficial ni resolución publicada, y ni el regulador ni las aerolíneas han dado detalles de qué condiciones se impusieron."
+    },
+    {
+     "t": "p",
+     "x": "La reserva importa, porque lo que está en juego es el mapa aéreo del país. Las dos aerolíneas de bajo costo sumadas moverían **alrededor de tres cuartas partes del tráfico aéreo nacional**, una concentración que pocos mercados grandes aceptan sin contrapesos."
+    },
+    {
+     "t": "h2",
+     "x": "Cómo quedaría la empresa"
+    },
+    {
+     "t": "p",
+     "x": "El esquema que han descrito las compañías es una fusión bajo un holding llamado **Grupo Más Vuelos**, en el que los accionistas de Controladora Vuela Compañía de Aviación —la dueña de Volaris— y los de Grupo Viva Aerobus tendrían 50% cada uno. Las dos marcas seguirían volando por separado, y el grupo planea cotizar en las bolsas de México y de Nueva York con un símbolo nuevo que todavía no se define."
+    },
+    {
+     "t": "p",
+     "x": "El argumento comercial de ambas es la conectividad: dicen que juntas podrían abrir rutas regionales directas y llegar a ciudades mal conectadas, algo que por separado no les sale rentable."
+    },
+    {
+     "t": "h2",
+     "x": "Quién advierte el riesgo"
+    },
+    {
+     "t": "p",
+     "x": "La objeción más fuerte no viene de otra aerolínea sino de un aeropuerto. Raúl Revuelta, director ejecutivo de Grupo Aeroportuario del Pacífico, advirtió que el acuerdo dejaría a los aeropuertos demasiado expuestos a un solo cliente y crearía una aerolínea **demasiado grande para quebrar**. Es un riesgo conocido en el sector: cuando una sola empresa concentra la mayoría de los pasajeros, su crisis se vuelve un problema público."
+    },
+    {
+     "t": "p",
+     "x": "El rival que queda enfrente es Grupo Aeroméxico, con un modelo distinto y una red más volcada al largo radio. Las acciones de Volaris acumulan un alza de 3.1% en el año; Viva Aerobus es de capital cerrado, así que el mercado no le pone precio."
+    },
+    {
+     "t": "p",
+     "x": "Para el pasajero, la pregunta es si la escala se traduce en más vuelos o en menos competencia de precios. Esa respuesta depende enteramente de las condiciones que el regulador haya impuesto, y esas condiciones todavía no se conocen."
+    }
+   ],
+   "date": "2026-12-22",
+   "author": "redaccion",
+   "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Volaris_A321-271NX_(XA-XXV)_\"20_años\"_livery_at_MLM.jpg"
+  },
+  {
+   "slug": "congreso-eeuu-restricciones-chips-ia-china-represalias",
+   "title": "EE.UU. cierra la puerta a los chips de IA en China y Pekín promete responder",
+   "dek": "El Congreso aprobó por unanimidad tres leyes que frenan a Nvidia, AMD y ASML. China habla de una \"cortina de silicio\" y tiene el antecedente de las tierras raras.",
+   "category": "mundo",
+   "format": "Análisis",
+   "featured": "side",
+   "readMin": 5,
+   "image": "wm-oblea-sala-limpia",
+   "imageAlt": "Investigadora con traje de sala limpia sostiene una oblea de silicio frente a un equipo de laboratorio",
+   "imageCaption": "Una oblea de silicio en una sala limpia. Foto: U.S. Department of Energy / Wikimedia Commons, dominio público.",
+   "tags": [
+    "Semiconductores",
+    "China",
+    "Estados Unidos",
+    "Nvidia",
+    "ASML",
+    "Comercio"
+   ],
+   "source": {
+    "name": "Bloomberg Línea",
+    "url": "https://www.bloomberglinea.com/mundo/estados-unidos/congreso-de-eeuu-aprueba-nuevas-restricciones-a-la-exportacion-de-chips-de-ia-a-china"
+   },
+   "also": [
+    {
+     "name": "China amenaza con represalias",
+     "url": "https://www.bloomberglinea.com/mundo/estados-unidos/china-amenaza-con-represalias-por-nuevas-restricciones-de-eeuu-a-la-exportacion-de-chips"
+    }
+   ],
+   "body": [
+    {
+     "t": "p",
+     "x": "El Congreso de Estados Unidos aprobó tres leyes que endurecen como nunca los controles de exportación de chips de inteligencia artificial a China. El Senado las pasó por unanimidad el domingo y la Cámara de Representantes el lunes por **331 votos contra cero**. Donald Trump todavía puede vetarlas, pero con dos tercios en ambas cámaras el veto sería difícil de sostener."
+    },
+    {
+     "t": "h2",
+     "x": "Qué prohíbe cada ley"
+    },
+    {
+     "t": "p",
+     "x": "La **AI Overwatch Act** impide a Nvidia y AMD vender a China chips del nivel de Blackwell durante al menos 18 meses, da al Congreso más supervisión sobre modelos anteriores como el H200 y obliga al Departamento de Comercio a restringir el acceso de empresas chinas a chips avanzados alojados en centros de datos fuera de China."
+    },
+    {
+     "t": "p",
+     "x": "La **Chip Security Act** exige que en un año los chips avanzados enviados al extranjero incorporen un mecanismo de seguridad, como seguimiento de ubicación o control de inventario."
+    },
+    {
+     "t": "p",
+     "x": "La **Match Act** es la que toca a Europa: restringe lo que ASML y Tokyo Electron pueden vender a China, bloquea su segunda categoría de equipos y exige permiso estadounidense para dar mantenimiento a las máquinas DUV que ya operan allá. Primero obliga a buscar acuerdos con aliados y, pasados 150 días, habilita controles extraterritoriales. **Países Bajos se opone.**"
+    },
+    {
+     "t": "p",
+     "x": "El paquete también sube los topes de las multas por violar controles de exportación y amplía el plazo de prescripción. El republicano Brian Mast lo describió como el paquete más completo de controles jamás aprobado por el Congreso; el demócrata Gregory Meeks respaldó la acción bipartidista."
+    },
+    {
+     "t": "h2",
+     "x": "La respuesta de China"
+    },
+    {
+     "t": "p",
+     "x": "El canciller Wang Yi reiteró el rechazo de Pekín a lo que llama una **cortina de silicio**, y un portavoz advirtió que el país tomará medidas para proteger su seguridad y sus intereses comerciales. La amenaza no es retórica: China ya usó antes la retención de imanes de tierras raras como herramienta de presión, y ese mercado lo domina casi por completo."
+    },
+    {
+     "t": "p",
+     "x": "Nvidia lleva tiempo oponiéndose a estas restricciones y las leyes son un golpe a sus ingresos en China, aunque el escándalo por el presunto contrabando de sus chips terminó empujando el apoyo político a la medida. Del otro lado, OpenAI y Anthropic respaldaron los controles y figuran entre los beneficiados."
+    },
+    {
+     "t": "p",
+     "x": "Para los mercados, el efecto ya se nota: las acciones asiáticas de fabricantes de chips cayeron y ASML advirtió que las nuevas reglas podrían agravar la escasez mundial de equipos."
+    }
+   ],
+   "date": "2026-12-22",
+   "author": "redaccion",
+   "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Silicon_wafer_researcher.jpg"
+  },
+  {
+   "slug": "bitcoin-peor-trimestre-desde-2022-fuga-etf",
+   "title": "El bitcoin va a su peor trimestre desde el derrumbe de 2022",
+   "dek": "Cae 45.5% en el trimestre y los ETF al contado de EE.UU. acumulan salidas netas de US$7,400 millones en el año. El primer año de reembolsos desde que existen.",
+   "category": "mercados",
+   "format": "Mercados",
+   "featured": "side",
+   "readMin": 4,
+   "image": "wm-cajero-bitcoin",
+   "imageAlt": "Cajero automático de bitcoin instalado en la fachada de un edificio con grafitis",
+   "imageCaption": "Un cajero de bitcoin en Wrocław, Polonia. Foto: Matti Blume / Wikimedia Commons, CC BY-SA 4.0.",
+   "tags": [
+    "Bitcoin",
+    "Criptomonedas",
+    "ETF",
+    "Mercados",
+    "BlackRock"
+   ],
+   "source": {
+    "name": "Bloomberg Línea",
+    "url": "https://www.bloomberglinea.com/cripto/bitcoin-se-encamina-a-su-mayor-caida-trimestral-desde-la-crisis-de-las-criptomonedas-de-2022"
+   },
+   "also": [
+    {
+     "name": "La luna de miel con Wall Street termina",
+     "url": "https://www.bloomberglinea.com/cripto/la-luna-de-miel-del-bitcoin-en-wall-street-termina-con-una-fuga-de-us7000-millones-de-los-etf"
+    }
+   ],
+   "body": [
+    {
+     "t": "p",
+     "x": "El bitcoin cotizaba este martes alrededor de **US$45,400**, con un alza de 1.1% en la sesión de Londres que no cambia el cuadro: la criptomoneda acumula una caída cercana a **45.5% en el trimestre**. Sería su peor trimestre desde el que terminó en junio de 2022, cuando el colapso de TerraUSD y Luna arrastró a firmas como Three Arrows Capital."
+    },
+    {
+     "t": "p",
+     "x": "A principios de diciembre el precio perforó los US$41,000 por primera vez en casi tres años. La aceleración de la caída coincidió con un episodio poco habitual: funcionarios de inteligencia estadounidenses y grandes tecnológicas pidieron apurar la transición a criptografía resistente a la computación cuántica, tras hallazgos asistidos por inteligencia artificial."
+    },
+    {
+     "t": "h2",
+     "x": "El dinero institucional se va"
+    },
+    {
+     "t": "p",
+     "x": "El dato más duro no está en el precio sino en los flujos. Los ETF al contado de bitcoin en Estados Unidos acumulan **salidas netas de unos US$7,400 millones en 2026**, con casi US$2,000 millones solo en lo que va de diciembre y después de retiros récord en noviembre. Es el primer año natural con reembolsos netos desde que esos fondos se lanzaron en enero de 2024."
+    },
+    {
+     "t": "p",
+     "x": "La magnitud se entiende por contraste: en sus dos primeros años esos mismos fondos atrajeron más de US$56,000 millones. Según Bloomberg, la caída de diciembre borró todas las ganancias acumuladas desde el lanzamiento."
+    },
+    {
+     "t": "p",
+     "x": "Robbie Mitchnick, responsable de activos digitales de BlackRock —que gestiona el mayor ETF al contado—, atribuyó buena parte de las ventas recientes a inversionistas minoristas y a fondos de cobertura que deshacen operaciones entre ETF y futuros. Pratik Kala, gestor de carteras de Apollo Crypto, fue más crudo: dijo que el ánimo es peor que durante el colapso de FTX en 2022."
+    },
+    {
+     "t": "h2",
+     "x": "Qué haría falta para que rebote"
+    },
+    {
+     "t": "p",
+     "x": "Lacie Zhang, directora de investigación de Bitget Wallet, apunta a la mecánica de las fiestas: con poca oferta en el mercado, una compra moderada puede mover mucho el precio. \"Para que se produzca un repunte, basta con que los vendedores retrocedan\", dijo. Pero advirtió que una recuperación sostenida necesita compradores dispuestos a pagar cada vez más caro, y eso hoy no se ve."
+    },
+    {
+     "t": "p",
+     "x": "El telón de fondo es macro y no ayuda: tasas altas en Estados Unidos y un dólar más fuerte le quitan atractivo a un activo que no genera ingresos."
+    }
+   ],
+   "date": "2026-12-22",
+   "author": "redaccion",
+   "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Bitcoin,_Wroclaw_(P1180334).jpg"
+  },
+  {
+   "slug": "cobre-12000-dolares-riesgos-chile-congo",
+   "title": "El cobre ronda los US$12,000 por tonelada con Chile y el Congo en problemas",
+   "dek": "Anglo American cerró Los Bronces por contaminación del agua, Codelco recortó en Andina y el Congo frenó exportaciones de 45 productores.",
+   "category": "mercados",
+   "format": "Mercados",
+   "featured": "",
+   "readMin": 4,
+   "image": "wm-bingham-cobre",
+   "imageAlt": "Pala eléctrica gigante cargando mineral en una mina de cobre a cielo abierto",
+   "imageCaption": "Mina de cobre a cielo abierto de Bingham Canyon, en Utah. Foto: Jet6581 / Wikimedia Commons, CC BY-SA 3.0.",
+   "tags": [
+    "Cobre",
+    "Materias primas",
+    "Chile",
+    "Codelco",
+    "Mercados"
+   ],
+   "source": {
+    "name": "Bloomberg Línea",
+    "url": "https://www.bloomberglinea.com/mercados/el-cobre-oscila-cerca-de-us12000-por-tonelada-ante-riesgos-de-suministro-en-chile-y-el-congo"
+   },
+   "also": [],
+   "body": [
+    {
+     "t": "p",
+     "x": "El cobre se mantiene pegado a los **US$12,000 por tonelada**. Este martes cedía 0.1% hasta US$11,990 a las 13:14 hora de Singapur, después de haber subido hasta 0.6% en la Bolsa de Metales de Londres. El movimiento es pequeño; lo que lo sostiene no lo es."
+    },
+    {
+     "t": "h2",
+     "x": "Dos países, tres interrupciones"
+    },
+    {
+     "t": "p",
+     "x": "En Chile, Anglo American cerró el fin de semana la mina **Los Bronces** por contaminación del agua, y su director ejecutivo viajará a Santiago esta semana. El lunes, **Codelco** anunció que redujo operaciones en la mina Andina para manejar vertidos de agua. Son dos de los yacimientos relevantes del país que más cobre produce del mundo."
+    },
+    {
+     "t": "p",
+     "x": "En la República Democrática del Congo, el segundo productor global, las exportaciones de **45 productores** quedaron restringidas de forma temporal. La combinación deja al mercado sin margen justo cuando la demanda vinculada a electrificación y centros de datos sigue firme."
+    },
+    {
+     "t": "h2",
+     "x": "La señal que llega de China"
+    },
+    {
+     "t": "p",
+     "x": "El indicador más revelador está en el mercado físico chino: las primas del cobre al contado superan los **3,000 yuanes por tonelada** —unos US$447— frente a los futuros. Es una prima enorme, y significa que quien necesita metal hoy está dispuesto a pagar mucho más que el precio de pizarra."
+    },
+    {
+     "t": "p",
+     "x": "El efecto secundario ya aparece: según Shanghai Metals Market, algunos fabricantes chinos evalúan suspender hornos y recortar producción, porque a estos precios el negocio de transformar cobre deja de cerrar."
+    },
+    {
+     "t": "p",
+     "x": "El resto de los metales va por caminos distintos. El zinc subió 0.4% y el níquel cedió 0.2%. El mineral de hierro cayó 0.4% en Singapur hasta su nivel más bajo en cuatro años, una divergencia que separa a los metales de la electrificación de los que dependen de la construcción china."
+    }
+   ],
+   "date": "2026-12-22",
+   "author": "redaccion",
+   "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Bingham_Canyon_Open_Pit_Copper_Mine_2012-09-17_21-25-59.jpg"
+  },
+  {
+   "slug": "pemex-retrasos-distribucion-combustible-niega-desabasto",
+   "title": "Pemex admite retrasos en la entrega de combustible y niega que haya desabasto",
+   "dek": "La empresa atribuye las demoras a mantenimiento en refinerías y ductos y al mal clima que cerró puertos. Surte 85% del combustible del país.",
+   "category": "economia",
+   "format": "Nota",
+   "featured": "",
+   "readMin": 3,
+   "image": "wm-letrero-pemex",
+   "imageAlt": "Letrero amarillo de Pemex que advierte del peligro de excavar sobre un ducto",
+   "imageCaption": "Señalización de un ducto de Pemex en una calle. Foto: ProtoplasmaKid / Wikimedia Commons, CC BY-SA 4.0.",
+   "tags": [
+    "Pemex",
+    "Combustibles",
+    "Gasolina",
+    "México",
+    "Energía"
+   ],
+   "source": {
+    "name": "Bloomberg Línea",
+    "url": "https://www.bloomberglinea.com/latinoamerica/mexico/pemex-admite-retrasos-en-distribucion-de-combustibles-pero-niega-desabasto"
+   },
+   "also": [],
+   "body": [
+    {
+     "t": "p",
+     "x": "Pemex reconoció **retrasos puntuales** en la distribución de algunos combustibles, pero descartó que exista riesgo de desabasto. En un comunicado, la empresa sostiene que tiene gasolina y diésel suficientes para atender la demanda de sus clientes en todo el país."
+    },
+    {
+     "t": "p",
+     "x": "La explicación que da son dos frentes simultáneos: **mantenimiento programado** en refinerías y ductos, y **condiciones climáticas adversas** que obligaron a cerrar temporalmente varios puertos. Pemex dice que está coordinando y optimizando producción y logística para normalizar la cadena de suministro."
+    },
+    {
+     "t": "h2",
+     "x": "Por qué un retraso de Pemex se nota"
+    },
+    {
+     "t": "p",
+     "x": "La empresa surte cerca de **85% del combustible** que se vende en México. El resto lo cubren privados como ExxonMobil y Valero. Con esa concentración, cualquier tropiezo logístico se transmite rápido a las estaciones de servicio, y la distinción entre retraso y desabasto se vuelve difícil de sostener para el automovilista que llega a una gasolinera sin producto."
+    },
+    {
+     "t": "p",
+     "x": "El antecedente que todos recuerdan es enero de 2019, cuando el cierre de algunos ductos para combatir el robo de combustible derivó en filas de horas y escasez en varios estados del centro del país. Aquella crisis fijó el estándar con el que hoy se mide cualquier interrupción."
+    },
+    {
+     "t": "p",
+     "x": "El comunicado no detalla qué estados o regiones están afectados ni cuánto durarán los retrasos, los dos datos que permitirían dimensionar el problema. Hasta que Pemex los publique, el tamaño real del episodio se conocerá en los surtidores antes que en los boletines."
+    }
+   ],
+   "date": "2026-12-22",
+   "author": "redaccion",
+   "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Letrero_de_no_perforar_gasoducto_de_Pemex.jpg"
+  },
+  {
+   "slug": "bolsa-bulgaria-sofix-mejor-rendimiento-mundo-euro",
+   "title": "La bolsa que más subió en el mundo este año está en Bulgaria",
+   "dek": "El Sofix ganó 94% desde que el país dejó el lev por el euro. Encabeza más de 90 índices y aún así los gestores locales lo llaman barato.",
+   "category": "mundo",
+   "format": "Mercados",
+   "featured": "",
+   "readMin": 4,
+   "image": "wm-banco-bulgaria",
+   "imageAlt": "Edificio del Banco Nacional de Bulgaria en Sofía visto desde la calle",
+   "imageCaption": "Sede del Banco Nacional de Bulgaria, en Sofía. Foto: Ivanov id / Wikimedia Commons, CC BY 2.5.",
+   "tags": [
+    "Bulgaria",
+    "Bolsas",
+    "Euro",
+    "Mercados emergentes",
+    "Europa"
+   ],
+   "source": {
+    "name": "Bloomberg Línea",
+    "url": "https://www.bloomberglinea.com/mercados/la-bolsa-de-bulgaria-sube-94-en-2026-y-se-convierte-en-la-de-mejor-rendimiento-del-mundo"
+   },
+   "also": [],
+   "body": [
+    {
+     "t": "p",
+     "x": "El índice **Sofix**, de la bolsa de Sofía, subió **94%** desde que Bulgaria abandonó el lev el 31 de diciembre para adoptar el euro. Según datos de Bloomberg, encabeza una lista de más de 90 índices bursátiles principales del mundo. Para dimensionarlo: subió el doble que Eni, la acción más pesada del Euro Stoxx 50."
+    },
+    {
+     "t": "p",
+     "x": "El índice, que agrupa a las 15 acciones más líquidas del país, superó en octubre por primera vez su máximo previo a la crisis financiera de 2008. Hoy está 3% por debajo del récord histórico que marcó el 7 de diciembre."
+    },
+    {
+     "t": "h2",
+     "x": "Qué explica el salto"
+    },
+    {
+     "t": "p",
+     "x": "La entrada al euro es el motor, por dos vías. La primera es técnica: cotizar en una moneda común vuelve las acciones búlgaras accesibles para inversionistas que antes ni las miraban. La segunda es reputacional: el proceso de adhesión obligó a más transparencia, MSCI elevó en junio a las acciones búlgaras a la categoría de mercado frontera y cuatro meses después el país salió de una lista de vigilancia por lavado de dinero."
+    },
+    {
+     "t": "p",
+     "x": "El alza, sin embargo, la han hecho sobre todo los locales. Compraron anticipando la llegada de capital extranjero que todavía no se materializa. **Dimitar Georgiev**, del consejo de Elana Trading en Sofía, dice que el mercado sigue \"muy, muy barato\" y que aún no se ven inversionistas institucionales de fuera."
+    },
+    {
+     "t": "h2",
+     "x": "El tamaño sigue siendo el límite"
+    },
+    {
+     "t": "p",
+     "x": "Las ganancias individuales son llamativas: Eurohold Bulgaria subió casi 400% en valor de mercado y empresas como Central Cooperative Bank, Chimimport, First Investment Bank y Sopharma más que duplicaron su valuación en el año."
+    },
+    {
+     "t": "p",
+     "x": "Pero el volumen anual apenas superó los **1,000 millones de euros** —unos US$1,100 millones— por primera vez desde 2008. Eso equivale a una cuarta parte de lo que negocia Rumania en un año y a media semana de operaciones en Varsovia. Georgi Georgiev, gestor de Karoll Capital Management, resume el riesgo: al Sofix le falta tiempo para consolidar el éxito, y varias empresas pequeñas siguen infravaloradas justamente porque casi nadie las opera."
+    }
+   ],
+   "date": "2026-12-22",
+   "author": "redaccion",
+   "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:National_Bank_of_Bulgaria.JPG"
+  },
+  {
+   "slug": "femsa-bara-5000-tiendas-competencia-3b-neto",
+   "title": "Femsa quiere quintuplicar Bara para pelearle el barrio a 3B y Neto",
+   "dek": "La cadena de descuento pasa de 1,000 a 5,000 tiendas en cinco años, a unos US$300,000 por apertura, y crece a doble dígito mientras Oxxo avanza 9.2%.",
+   "category": "negocios",
+   "format": "Negocios",
+   "featured": "",
+   "readMin": 4,
+   "image": "wm-oxxo-cdmx",
+   "imageAlt": "Fachada de una tienda Oxxo en una calle de la Ciudad de México con promociones en la entrada",
+   "imageCaption": "Una tienda Oxxo en la Ciudad de México. Oxxo y Bara pertenecen a Femsa. Foto: Ehécatl Cabrera / Wikimedia Commons, CC BY-SA 4.0.",
+   "tags": [
+    "Femsa",
+    "Bara",
+    "Oxxo",
+    "Comercio minorista",
+    "México"
+   ],
+   "source": {
+    "name": "Bloomberg Línea",
+    "url": "https://www.bloomberglinea.com/latinoamerica/mexico/femsa-va-por-5000-tiendas-bara-para-alcanzar-a-competidores-como-3b-y-neto-en-mexico"
+   },
+   "also": [],
+   "body": [
+    {
+     "t": "p",
+     "x": "Femsa va a multiplicar por cinco su cadena de tiendas de descuento. Bara, que hoy tiene **1,000 establecimientos**, apunta a llegar hasta **5,000 en cinco años**, según Gabriel Baldini, su director ejecutivo, que se incorporó a la empresa hace alrededor de un año."
+    },
+    {
+     "t": "p",
+     "x": "La aritmética de la expansión es contundente: cada apertura cuesta cerca de **US$300,000**. Llevar la red a 5,000 puntos implica un desembolso de cientos de millones de dólares en un formato que vende barato y con márgenes delgados."
+    },
+    {
+     "t": "h2",
+     "x": "El rezago que intenta cerrar"
+    },
+    {
+     "t": "p",
+     "x": "Bara llega tarde a una pelea que otros empezaron antes. Neto tiene más del doble de tiendas que Bara y 3B casi cuatro veces esa cantidad. En el comercio de proximidad, la densidad manda: quien tiene más esquinas cubiertas captura la compra de reposición, la del día a día."
+    },
+    {
+     "t": "p",
+     "x": "Lo que sí juega a favor de Femsa es la tendencia. Bara y 3B registraron crecimientos de **dos dígitos** en ventas de tiendas comparables, frente al **9.2%** de Oxxo en el último trimestre, mientras las ventas comparables de los supermercados se estancaron. El consumidor mexicano se está moviendo al formato de descuento, y ahí Oxxo —la joya de Femsa, con ingresos anuales de casi US$44,000 millones en el grupo— no compite de frente."
+    },
+    {
+     "t": "h2",
+     "x": "La Ciudad de México queda fuera, por ahora"
+    },
+    {
+     "t": "p",
+     "x": "Bara aún no opera en la capital y, según Baldini, no tiene planes de abrir ahí por el momento. Es una decisión que revela el modelo: el formato está pensado para plazas donde el costo de la renta y la logística permiten sostener precios bajos, no para el mercado más caro del país."
+    },
+    {
+     "t": "p",
+     "x": "Para 2027 la cadena prepara una campaña nacional de marca. Antonio Hernández, analista de Actinver, sigue el movimiento dentro de una apuesta mayor: Femsa necesita un segundo motor de crecimiento en México que no dependa de que Oxxo siga acelerando."
+    }
+   ],
+   "date": "2026-12-22",
+   "author": "redaccion",
+   "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Exterior_de_un_Oxxo_de_la_Ciudad_de_México.jpg"
+  },
+  {
    "slug": "zona-federal-maritima-yucatan-construir-playa",
    "title": "Zona federal: los primeros 20 metros de tu terreno de playa no son tuyos",
    "dek": "Qué es la zona federal marítimo terrestre, qué puedes construir en ella y por qué desde enero de 2027 la concesión cuesta 151% más en Progreso.",
@@ -726,7 +1172,7 @@
    "dek": "Los futuros anticipan un aumento el 27 de enero y otro posible antes de mitad de año. Para México, el problema es el diferencial con Banxico.",
    "category": "mercados",
    "format": "Análisis",
-   "featured": "hero",
+   "featured": "",
    "readMin": 4,
    "image": "wm-fed-san-francisco",
    "imageAlt": "Fachada con columnas del Banco de la Reserva Federal de San Francisco",
@@ -807,7 +1253,7 @@
    "dek": "Es casi el doble que Alemania y 400 horas más que Estados Unidos. El dato de la OCDE mide tiempo trabajado, no productividad ni ingreso.",
    "category": "tu-bolsillo",
    "format": "Noticia",
-   "featured": "side",
+   "featured": "",
    "readMin": 4,
    "image": "wm-obreros-ventanas",
    "imageAlt": "Manos de un trabajador ensamblando marcos de ventana en una máquina de fábrica",
@@ -21151,81 +21597,63 @@
    "format": "Noticia"
   }
  ],
- "version": "2026-12-21c",
+ "version": "2026-12-22",
  "indicators": {
-  "date": "21 dic 2026",
+  "date": "22 dic 2026",
   "items": [
    [
-    "Alza de la Fed en enero",
-    "88%",
-    "probabilidad según los futuros",
+    "Volaris y Viva juntas",
+    "~75%",
+    "del tráfico aéreo nacional",
     ""
    ],
    [
-    "Tasa Fed si sube",
-    "4.25-4.50%",
-    "desde el 4.00-4.25% actual",
-    "+25 pb"
+    "Bitcoin",
+    "US$45,400",
+    "tras caer 45.5% en el trimestre",
+    "-45.5%"
    ],
    [
-    "Alza en marzo",
-    "61%",
-    "probabilidad implícita",
+    "Salidas de ETF de bitcoin",
+    "US$7,400 M",
+    "netas en 2026",
     ""
    ],
    [
-    "Tasa Banxico",
-    "6.25%",
-    "sin cambio desde diciembre",
+    "Cobre",
+    "US$11,990",
+    "por tonelada en la LME",
+    "-0.1%"
+   ],
+   [
+    "Mineral de hierro",
+    "mínimo de 4 años",
+    "en Singapur",
+    "-0.4%"
+   ],
+   [
+    "Sofix de Bulgaria",
+    "+94%",
+    "la bolsa que más subió del mundo",
+    "+94%"
+   ],
+   [
+    "Pemex",
+    "85%",
+    "del combustible que se vende en México",
     ""
    ],
    [
-    "Horas trabajadas en México",
-    "2,205",
-    "al año por persona ocupada",
-    "-10"
-   ],
-   [
-    "Horas en Alemania",
-    "1,332",
-    "al año por persona ocupada",
+    "Tiendas Bara",
+    "1,000",
+    "y la meta son 5,000 en cinco años",
     ""
    ],
    [
-    "Exportaciones de Corea",
-    "+95.4%",
-    "primeros 20 días de diciembre",
-    "+95.4%"
-   ],
-   [
-    "Superávit comercial coreano",
-    "US$28,800 M",
-    "en esos 20 días",
+    "Chips a China",
+    "331-0",
+    "voto en la Cámara de Representantes",
     ""
-   ],
-   [
-    "Bitcoin a 12 meses",
-    "US$72,597",
-    "escenario central de Citi",
-    ""
-   ],
-   [
-    "Bitcoin, escenario malo",
-    "US$27,729",
-    "si se materializan los riesgos",
-    "-62%"
-   ],
-   [
-    "Anglo American",
-    "-3.3%",
-    "tras el cierre de Los Bronces",
-    "-3.3%"
-   ],
-   [
-    "Salario mínimo 2027",
-    "$348.12",
-    "desde el 1 de enero",
-    "+10.5%"
    ]
   ]
  },
