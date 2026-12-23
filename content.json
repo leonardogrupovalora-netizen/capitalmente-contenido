@@ -75,12 +75,553 @@
  ],
  "articles": [
   {
+   "slug": "inflacion-mexico-primera-quincena-diciembre-2026-jitomate",
+   "title": "El jitomate subió 58% en quince días y descompuso la inflación",
+   "dek": "La inflación anual saltó a 4.68% en la primera quincena de diciembre, muy por encima del 4% que esperaban los analistas. Banxico acaba de dejar la tasa quieta.",
+   "category": "economia",
+   "format": "Análisis",
+   "featured": "hero",
+   "readMin": 5,
+   "image": "wm23-jitomate",
+   "imageAlt": "Cajas de jitomates rojos apilados a la venta en un mercado",
+   "imageCaption": "El jitomate aportó medio punto porcentual a la inflación de la quincena. Foto: Meutia Chaerani / Indradi Soemardjan / Wikimedia Commons, CC BY 2.5.",
+   "tags": [
+    "Inflación",
+    "Banxico",
+    "INEGI",
+    "México",
+    "Tasas de interés"
+   ],
+   "source": {
+    "name": "Bloomberg Línea",
+    "url": "https://www.bloomberglinea.com/latinoamerica/mexico/inflacion-de-mexico-se-acelera-mas-de-lo-previsto-y-pone-a-prueba-la-pausa-de-banxico"
+   },
+   "also": [
+    {
+     "name": "Jitomate y boletos de avión",
+     "url": "https://www.bloomberglinea.com/latinoamerica/mexico/jitomate-y-boletos-de-avion-disparan-la-inflacion-en-mexico-a-468-en-la-primera-quincena-de-diciembre"
+    }
+   ],
+   "body": [
+    {
+     "t": "p",
+     "x": "La inflación en México se disparó a **4.68% anual** en la primera quincena de diciembre, según el INEGI. Es un salto fuerte desde el 3.80% con el que cerró noviembre y queda muy por encima del 4% que anticipaba la mediana de analistas consultados por Bloomberg."
+    },
+    {
+     "t": "p",
+     "x": "El dato llega una semana después de que Banxico decidiera dejar la tasa en 6.25%, y le da la razón al único subgobernador que votó distinto."
+    },
+    {
+     "t": "h2",
+     "x": "Qué empujó el número"
+    },
+    {
+     "t": "p",
+     "x": "La culpa no está repartida: está concentrada en el campo. Estos son los productos que más subieron en la quincena:"
+    },
+    {
+     "t": "list",
+     "kind": "bullet",
+     "items": [
+      "**Jitomate: 58%.** Por sí solo aportó medio punto porcentual a la inflación general.",
+      "**Transporte aéreo: 24%.** Sumó 0.07 puntos.",
+      "**Calabacita: 24%** y **nopales: 22%**.",
+      "**Papa y otros tubérculos: 11%**, igual que los servicios turísticos en paquete."
+     ]
+    },
+    {
+     "t": "p",
+     "x": "El conjunto de frutas y verduras subió **13% en la quincena** y acumula **33% en el año**. Es ahí donde se rompe el dato: el índice no subyacente, que incluye agropecuarios y energía, avanzó 2.9% quincenal y 7.7% anual."
+    },
+    {
+     "t": "p",
+     "x": "La parte estructural aguantó mejor. La inflación subyacente, que excluye los precios más volátiles, quedó en **3.77%** contra 3.62% del mes previo. Sigue dentro del rango de tolerancia de Banxico, aunque subiendo."
+    },
+    {
+     "t": "h2",
+     "x": "Lo que cuesta en la mesa"
+    },
+    {
+     "t": "p",
+     "x": "La Alianza Nacional de Pequeños Comerciantes reportó el jitomate arriba de 90 pesos por kilo a mediados de diciembre. Profeco registró 109 pesos el 3 de diciembre en una tienda de la Ciudad de México."
+    },
+    {
+     "t": "p",
+     "x": "La misma asociación calcula que una cena navideña para 15 personas cuesta este año alrededor de **18,900 pesos**, un 17% más que en 2025."
+    },
+    {
+     "t": "h2",
+     "x": "El problema para Banxico"
+    },
+    {
+     "t": "p",
+     "x": "El banco central mantuvo la tasa en 6.25% la semana pasada con cuatro votos a favor. **Jonathan Heath** votó por subirla 25 puntos base, a 6.50%, y advirtió que la inflación enfrenta demasiados riesgos para llegar a la meta de 3% en 2027."
+    },
+    {
+     "t": "p",
+     "x": "Banxico ya había movido sus propios pronósticos en esa dirección: subió su estimación de cierre de 2026 de 3.7% a 4%, y la del primer trimestre de 2027 de 3.4% a 3.8%. El dato de esta quincena rebasa las dos."
+    },
+    {
+     "t": "p",
+     "x": "La defensa posible es que el salto viene de un choque agrícola, no de demanda, y que ese tipo de alzas se revierte solo. El riesgo es que llegue en el mismo momento en que entran en vigor los nuevos impuestos a combustibles y bebidas, el 1 de enero."
+    }
+   ],
+   "date": "2026-12-23",
+   "author": "redaccion",
+   "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Jitomate.jpg"
+  },
+  {
+   "slug": "sp-rebaja-calificacion-nvidia-gobierno-corporativo",
+   "title": "S&P le baja la calificación a Nvidia y no por sus números",
+   "dek": "La agencia la pasó de AA a AA- citando deficiencias en los controles internos, después de que el consejo destituyó a su director ejecutivo y lo reinstaló.",
+   "category": "negocios",
+   "format": "Nota",
+   "featured": "side",
+   "readMin": 4,
+   "image": "wm23-sp-global",
+   "imageAlt": "Fachada del edificio de S&P Global en una avenida con tráfico",
+   "imageCaption": "Sede de S&P Global. Foto: Ajay Suresh / Wikimedia Commons, CC BY 4.0.",
+   "tags": [
+    "Nvidia",
+    "S&P Global",
+    "Calificaciones",
+    "Gobierno corporativo",
+    "Semiconductores"
+   ],
+   "source": {
+    "name": "Bloomberg Línea",
+    "url": "https://www.bloomberglinea.com/negocios/sp-rebaja-la-calificacion-crediticia-de-nvidia-por-fallas-en-la-alta-direccion"
+   },
+   "also": [],
+   "body": [
+    {
+     "t": "p",
+     "x": "S&P Global Ratings bajó la calificación crediticia de Nvidia de **AA a AA-** el martes, un escalón. Sigue siendo el cuarto nivel más alto de la escala, pero el motivo es inusual: no fueron las ventas ni la deuda, fue el gobierno corporativo."
+    },
+    {
+     "t": "p",
+     "x": "La agencia citó **deficiencias importantes en los controles internos** y señaló fallas en la supervisión ejecutiva, la rendición de cuentas y la gestión de riesgos. Había puesto a la empresa bajo revisión el mes pasado."
+    },
+    {
+     "t": "h2",
+     "x": "Qué pasó en la cúpula"
+    },
+    {
+     "t": "p",
+     "x": "La rebaja cierra una secuencia que sacudió a la compañía más valiosa del sector: el consejo destituyó a **Jensen Huang**, su cofundador y director ejecutivo, y después lo reinstaló. De fondo quedaron dos frentes abiertos, uno de conducta personal del directivo y otro sobre el cumplimiento de los controles de exportación de chips y los vínculos de la empresa con China."
+    },
+    {
+     "t": "p",
+     "x": "S&P atribuyó parte del problema a que la alta dirección no estableció el tono adecuado ni garantizó que ciertos reportes internos escalaran como debían. Dicho de otro modo: el problema no es lo que ocurrió, sino que la estructura no lo detectó."
+    },
+    {
+     "t": "h2",
+     "x": "Por qué importa una letra"
+    },
+    {
+     "t": "p",
+     "x": "Una calificación crediticia fija el precio al que una empresa se endeuda. Un escalón menos encarece cada emisión futura de deuda, y Nvidia opera en el sector que más está emitiendo: el financiamiento ligado a inteligencia artificial ya representa **15% de las emisiones corporativas en Estados Unidos**."
+    },
+    {
+     "t": "p",
+     "x": "El momento tampoco ayuda. La rebaja llegó el mismo día en que el Congreso estadounidense aprobó restricciones a la venta de chips de IA a China, un mercado del que Nvidia depende y contra el que llevaba meses presionando."
+    }
+   ],
+   "date": "2026-12-23",
+   "author": "redaccion",
+   "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:S&P_Global_(55312935517).jpg"
+  },
+  {
+   "slug": "china-tierras-raras-represalia-chips-eeuu",
+   "title": "China sopesa cerrar la llave de las tierras raras",
+   "dek": "Pekín evalúa prohibir las exportaciones y restringir los equipos de fabricación de chips que usen su material, en respuesta a las nuevas reglas de Washington.",
+   "category": "mundo",
+   "format": "Nota",
+   "featured": "side",
+   "readMin": 4,
+   "image": "wm23-tierras-raras",
+   "imageAlt": "Muestras de minerales de tierras raras exhibidas con etiquetas",
+   "imageCaption": "Minerales de tierras raras. Foto: Brücke-Osteuropa / Wikimedia Commons, CC BY-SA 3.0.",
+   "tags": [
+    "China",
+    "Tierras raras",
+    "Estados Unidos",
+    "Semiconductores",
+    "Comercio"
+   ],
+   "source": {
+    "name": "Bloomberg Línea",
+    "url": "https://www.bloomberglinea.com/mundo/china-sopesa-frenar-exportaciones-de-tierras-raras-en-represalia-por-restricciones-de-eeuu-a-venta-de-chips-avanzados"
+   },
+   "also": [],
+   "body": [
+    {
+     "t": "p",
+     "x": "China evalúa dos medidas de represalia por las nuevas restricciones estadounidenses a la venta de chips avanzados, según Reuters y fuentes citadas por Bloomberg Línea: una **prohibición total de exportar tierras raras** y restricciones a los equipos de fabricación de chips extranjeros que contengan material chino."
+    },
+    {
+     "t": "p",
+     "x": "La segunda es la que más preocupa. Si se aplica, no bloquearía solo a Estados Unidos: alcanzaría a cualquier fabricante del mundo cuyas máquinas incorporen esos insumos, y las cadenas de suministro de semiconductores quedarían expuestas."
+    },
+    {
+     "t": "h2",
+     "x": "El detonante"
+    },
+    {
+     "t": "p",
+     "x": "El Congreso estadounidense aprobó esta semana el paquete que impide a Pekín acceder a aceleradores de IA y a equipos de fabricación avanzados, y que busca sumar a Países Bajos y Japón al régimen de control de exportaciones de Washington."
+    },
+    {
+     "t": "p",
+     "x": "La cancillería china respondió criticando el \"frenesí de restricciones y obstáculos\" y amenazando con \"contramedidas decididas\". Donald Trump aún no confirma si firmará la ley: tiene diez días para actuar antes de que entre en vigor de forma automática, y el apoyo bipartidista haría difícil sostener un veto."
+    },
+    {
+     "t": "h2",
+     "x": "Lo que está en juego en enero"
+    },
+    {
+     "t": "p",
+     "x": "El acuerdo comercial entre ambos países **vence el 10 de enero**, y las dos partes habían señalado que esperaban prorrogarlo. Xi Jinping y Trump se reunieron por cuarta vez en un año en la cumbre del G20 de la semana pasada."
+    },
+    {
+     "t": "p",
+     "x": "Hasta ahora las señales iban en sentido contrario al conflicto: las exportaciones chinas de imanes de tierras raras a Estados Unidos alcanzaron en noviembre su nivel más alto en casi dos años."
+    },
+    {
+     "t": "p",
+     "x": "El mercado ya tomó partido. Las acciones de MP Materials, el principal productor estadounidense de tierras raras, subieron más de 2% antes de la apertura en Nueva York."
+    }
+   ],
+   "date": "2026-12-23",
+   "author": "redaccion",
+   "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Rare_earth_minerals_1.jpg"
+  },
+  {
+   "slug": "ieps-2027-cuotas-gasolina-refrescos-cigarros",
+   "title": "Cuánto sube el impuesto a la gasolina, los refrescos y los cigarros en enero",
+   "dek": "Hacienda publicó las cuotas del IEPS para 2027. La Magna paga 26 centavos más por litro y el cigarro sube siete centavos por pieza.",
+   "category": "tu-bolsillo",
+   "format": "Guía",
+   "featured": "",
+   "readMin": 4,
+   "image": "wm23-gasolinera-noche",
+   "imageAlt": "Gasolinera iluminada de noche junto a una avenida",
+   "imageCaption": "Una gasolinera en México. Foto: Zijun93 / Wikimedia Commons, CC0.",
+   "tags": [
+    "IEPS",
+    "Impuestos",
+    "Gasolina",
+    "México",
+    "Hacienda"
+   ],
+   "source": {
+    "name": "Bloomberg Línea",
+    "url": "https://www.bloomberglinea.com/latinoamerica/mexico/ieps-2027-en-mexico-cuales-seran-las-cuotas-sobre-la-gasolina-refrescos-y-cigarros-desde-enero-segun-el-dof"
+   },
+   "also": [],
+   "body": [
+    {
+     "t": "p",
+     "x": "La Secretaría de Hacienda publicó en el Diario Oficial de la Federación las cuotas del Impuesto Especial sobre Producción y Servicios que aplican **desde el 1 de enero de 2027**. Así quedan frente a las de este año:"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Producto",
+      "2026",
+      "2027",
+      "Diferencia"
+     ],
+     "rows": [
+      [
+       "Gasolina Magna, por litro",
+       "$6.70",
+       "$6.96",
+       "+$0.26"
+      ],
+      [
+       "Gasolina Premium, por litro",
+       "$5.66",
+       "$5.88",
+       "+$0.22"
+      ],
+      [
+       "Diésel, por litro",
+       "$7.36",
+       "$7.65",
+       "+$0.29"
+      ],
+      [
+       "Bebidas con azúcares añadidos, por litro",
+       "$3.08",
+       "$3.20",
+       "+$0.12"
+      ],
+      [
+       "Bebidas con edulcorantes, por litro",
+       "$1.50",
+       "$1.56",
+       "+$0.06"
+      ],
+      [
+       "Cigarros, por pieza",
+       "$0.85",
+       "$0.92",
+       "+$0.07"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Cuotas del IEPS publicadas por Hacienda en el DOF."
+    },
+    {
+     "t": "h2",
+     "x": "Por qué suben"
+    },
+    {
+     "t": "p",
+     "x": "Los combustibles y las bebidas se actualizan por inflación, con el cambio de noviembre de 2025 a noviembre de 2026, conforme al artículo 17-A del Código Fiscal de la Federación. Es un ajuste automático, no una decisión nueva."
+    },
+    {
+     "t": "p",
+     "x": "El cigarro es otra cosa. Su alza no sigue a la inflación sino un calendario fijado en la reforma a la Ley del IEPS de noviembre de 2025, que ya tiene marcados los próximos años: **99 centavos en 2028, 1.07 pesos en 2029 y 1.16 pesos en 2030** por pieza."
+    },
+    {
+     "t": "h2",
+     "x": "Qué significa en el bolsillo"
+    },
+    {
+     "t": "p",
+     "x": "El IEPS no es el precio final: es solo la parte fiscal, a la que se suman el costo del combustible, la logística, el margen de la estación y el IVA. Un tanque de 40 litros de Magna pagará alrededor de **10 pesos más de impuesto** que hoy."
+    },
+    {
+     "t": "p",
+     "x": "En refrescos, una botella de dos litros con azúcar paga 24 centavos más. En cigarros, una cajetilla de 20 piezas sube 1.40 pesos de impuesto."
+    },
+    {
+     "t": "p",
+     "x": "El detalle de calendario importa: el alza entra justo cuando la inflación acaba de acelerarse a 4.68% anual."
+    }
+   ],
+   "date": "2026-12-23",
+   "author": "redaccion",
+   "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Gasolinera_PEMEX_de_noche.jpg"
+  },
+  {
+   "slug": "cfe-adjudica-12-proyectos-renovables-esquema-mixto",
+   "title": "La CFE reparte 12 proyectos renovables entre privados y se queda con el control",
+   "dek": "Segunda ronda del esquema mixto: fideicomisos con 54% para la Comisión y 46% para el socio privado. Dos aspirantes extranjeros quedaron fuera por no cumplir requisitos.",
+   "category": "negocios",
+   "format": "Nota",
+   "featured": "",
+   "readMin": 4,
+   "image": "wm23-solar-yunchara",
+   "imageAlt": "Vista aérea de una planta solar fotovoltaica en una llanura",
+   "imageCaption": "Planta solar fotovoltaica. Foto: Karlkoniger / Wikimedia Commons, CC BY-SA 4.0.",
+   "tags": [
+    "CFE",
+    "Energías renovables",
+    "Inversión",
+    "México",
+    "Electricidad"
+   ],
+   "source": {
+    "name": "Bloomberg Línea",
+    "url": "https://www.bloomberglinea.com/latinoamerica/mexico/cfe-adjudica-12-proyectos-de-energia-renovable-a-empresas-privadas-con-inversion-mixta"
+   },
+   "also": [],
+   "body": [
+    {
+     "t": "p",
+     "x": "La Comisión Federal de Electricidad adjudicó **12 proyectos de generación renovable** en la segunda ronda de su Esquema de Desarrollo Mixto. Los fallos se emitieron el 21 de diciembre y los contratos se firman a partir del **18 de enero de 2027**."
+    },
+    {
+     "t": "p",
+     "x": "La ronda contempla unos **5 gigavatios**. La primera asignó 8 gigavatios con inversiones por 11,000 millones de dólares."
+    },
+    {
+     "t": "h2",
+     "x": "Cómo funciona el reparto"
+    },
+    {
+     "t": "p",
+     "x": "Cada proyecto se estructura en un fideicomiso con una división fija: **54% para la CFE**, que aporta en especie, y **46% para el socio privado**, que pone el capital. La Comisión opera los proyectos y compra el 70% de la energía para sus divisiones de suministro; el 30% restante va al mercado mayorista o a otra empresa."
+    },
+    {
+     "t": "p",
+     "x": "Es el modelo con el que la CFE pretende financiar su expansión sin cargarla toda al presupuesto: tiene compromisos por unos **35,000 millones de dólares** en el sector eléctrico y calcula que cerca del **56%** de esa inversión vendrá de mecanismos mixtos."
+    },
+    {
+     "t": "h2",
+     "x": "Quién ganó y quién quedó fuera"
+    },
+    {
+     "t": "p",
+     "x": "Entre los adjudicados están Eléctrica Aselco, Energía Firme Sigma, Freeman Mezcal, Armeria New Energy, Aquiles Capital Group, Majoma Solar II, Lumus Solar, Tulipa New Energy, Mezcal Solar PV II, Iris New Energy, PE Los Huizaches y México Lindo Solar PV II. Los nombres de los proyectos apuntan a que la mayoría son solares, repartidos en las regiones Noreste, Oriental, Occidente y las dos Baja California."
+    },
+    {
+     "t": "p",
+     "x": "Dos aspirantes extranjeros de peso quedaron excluidos: la española **Cox**, por no entregar archivos y modelos solicitados, y la danesa **Copenhagen Infrastructure Partners**, por no cumplir los requisitos económicos y financieros."
+    },
+    {
+     "t": "p",
+     "x": "Un vocero de la CFE aclaró que el proceso todavía no concluye. Los participantes deben presentar su garantía de seriedad el 15 de enero."
+    }
+   ],
+   "date": "2026-12-23",
+   "author": "redaccion",
+   "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Planta_Solar_Fotovoltaica_Yunchará.jpg"
+  },
+  {
+   "slug": "taquilla-eeuu-10000-millones-2026-asistencia",
+   "title": "El cine vendió 10,000 millones de dólares y 380 millones de boletos menos",
+   "dek": "La taquilla de Estados Unidos y Canadá recuperó por primera vez desde la pandemia una cifra de cinco ceros. La asistencia sigue un tercio abajo de donde estaba.",
+   "category": "negocios",
+   "format": "Análisis",
+   "featured": "",
+   "readMin": 5,
+   "image": "wm23-cine-picturehouse",
+   "imageAlt": "Fachada de un cine moderno con marquesina y gente en la entrada",
+   "imageCaption": "Entrada de una sala de cine. Foto: Roger Green / Wikimedia Commons, CC BY-SA 2.0.",
+   "tags": [
+    "Cine",
+    "Taquilla",
+    "Hollywood",
+    "Consumo",
+    "Entretenimiento"
+   ],
+   "source": {
+    "name": "Bloomberg Línea",
+    "url": "https://www.bloomberglinea.com/actualidad/la-taquilla-de-hollywood-supera-los-us10000-millones-por-primera-vez-desde-2019"
+   },
+   "also": [],
+   "body": [
+    {
+     "t": "p",
+     "x": "La taquilla de Estados Unidos y Canadá superó este martes los **10,000 millones de dólares** en 2026, según Rentrak. No ocurría desde antes de la pandemia, y las ventas del año van casi **20% arriba** de 2025."
+    },
+    {
+     "t": "p",
+     "x": "El titular es bueno. El dato que lo acompaña, menos: hasta el 20 de diciembre fueron al cine unos **720 millones de espectadores**, contra los cerca de **1,100 millones** anuales que iban antes de 2020, según EntTelligence."
+    },
+    {
+     "t": "h2",
+     "x": "Más dinero con menos gente"
+    },
+    {
+     "t": "p",
+     "x": "Las dos cifras juntas describen el modelo que sostiene hoy a las salas: se recupera el ingreso sin recuperar el público, y la diferencia la pone el precio del boleto."
+    },
+    {
+     "t": "p",
+     "x": "Los formatos premium son la pieza clave. IMAX y Dolby son apenas el **5% de las pantallas** del mercado, pero levantan el ingreso promedio por función. Los exhibidores invirtieron unos **2,700 millones de dólares** en remodelar salas en los últimos dos años: pantallas más grandes, mejores proyectores, butacas más cómodas, en palabras de Michael O'Leary, director ejecutivo de Cinema United."
+    },
+    {
+     "t": "p",
+     "x": "Aun así, la cifra de 2026 sigue por debajo de los **11,900 millones** de 2018, y esa comparación no está ajustada por inflación. Con el ajuste, la distancia es mucho mayor."
+    },
+    {
+     "t": "h2",
+     "x": "Quién lo empujó"
+    },
+    {
+     "t": "p",
+     "x": "El cierre de año hizo el trabajo pesado: *Avengers: Doomsday* y *Dune: Part Three*, estrenadas el 18 de diciembre, recaudaron **463 millones de dólares** juntas y dieron el mejor fin de semana de la historia del mercado. Antes, *Spider-Man: Brand New Day* y *The Odyssey* habían marcado los otros picos del año."
+    },
+    {
+     "t": "p",
+     "x": "La novedad del año está fuera de los estudios: películas de bajo presupuesto hechas por creadores de YouTube —*Iron Lung*, *Obsession*, *Backrooms*— llevaron a las salas a un público que no iba."
+    },
+    {
+     "t": "h2",
+     "x": "El problema de 2027"
+    },
+    {
+     "t": "p",
+     "x": "El calendario del año que entra juega en contra. *Frozen III* y *Avengers: Secret Wars* llegan en noviembre y diciembre, así que buena parte de su recaudación caerá en 2028. Y no hay película nueva de Christopher Nolan programada."
+    }
+   ],
+   "date": "2026-12-23",
+   "author": "redaccion",
+   "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Opening_day_at_Ealing’s_long-awaited_new_Picturehouse_cinema.jpg"
+  },
+  {
+   "slug": "deuda-inteligencia-artificial-940000-millones-2027",
+   "title": "La IA se financiará con 940,000 millones de dólares de deuda en 2027",
+   "dek": "Morgan Stanley proyecta un alza de 40%. Casi la mitad vendría respaldada por activos, incluidos los propios chips, a través de vehículos de propósito especial.",
+   "category": "mercados",
+   "format": "Análisis",
+   "featured": "",
+   "readMin": 5,
+   "image": "wm23-centro-datos",
+   "imageAlt": "Edificios de un campus de centros de datos vistos desde la calle",
+   "imageCaption": "Campus de centros de datos en Alcobendas, Madrid. Foto: Zarateman / Wikimedia Commons, CC0.",
+   "tags": [
+    "Inteligencia artificial",
+    "Deuda",
+    "Morgan Stanley",
+    "Centros de datos",
+    "Mercados"
+   ],
+   "source": {
+    "name": "Bloomberg Línea",
+    "url": "https://www.bloomberglinea.com/mercados/la-deuda-para-financiar-la-ia-creceria-40-en-2027-y-podria-escalar-a-us940000-millones"
+   },
+   "also": [],
+   "body": [
+    {
+     "t": "p",
+     "x": "El financiamiento para inteligencia artificial llegaría a **940,000 millones de dólares en 2027**, un 40% más que este año, según Morgan Stanley. En 2026 fueron 667,000 millones, alrededor del triple que en 2025."
+    },
+    {
+     "t": "p",
+     "x": "La cifra importa menos por su tamaño que por su composición: **445,000 millones**, casi la mitad, vendrían respaldados por activos. El resto, 495,000 millones, sería deuda sin garantía."
+    },
+    {
+     "t": "h2",
+     "x": "Con qué se garantiza"
+    },
+    {
+     "t": "p",
+     "x": "El cambio de fondo es qué se ofrece como colateral. Morgan Stanley proyecta **350,000 millones de dólares** en financiamiento respaldado por chips, estructurado con vehículos de propósito especial y préstamos bancarios sindicados. Es decir: los propios aceleradores de IA sirven de garantía del crédito que los compra."
+    },
+    {
+     "t": "p",
+     "x": "El resto del cuadro se mueve en direcciones distintas. Los bonos sin garantía de los grandes operadores de nube pasarían de 329,000 a **410,000 millones**, de los cuales 60,000 millones serían de calificación más baja. En cambio los bonos para construir centros de datos bajarían de 87,000 a 60,000 millones, una caída cercana a 30%, mientras las titulizaciones de centros de datos suben de 24,000 a 35,000 millones."
+    },
+    {
+     "t": "h2",
+     "x": "Quién debe"
+    },
+    {
+     "t": "p",
+     "x": "Microsoft, Oracle, Meta, Amazon y Alphabet han emitido **428,000 millones de dólares** desde enero de 2025, de los cuales 325,000 millones corresponden a este año, según un informe de Guardian Capital. La deuda ligada a IA ya equivale al **15% de todas las emisiones corporativas** de Estados Unidos, el doble que en 2025."
+    },
+    {
+     "t": "h2",
+     "x": "Dónde puede romperse"
+    },
+    {
+     "t": "p",
+     "x": "El propio banco enumera los riesgos, y conviene leerlos juntos porque se refuerzan entre sí: que la inversión tarde más en monetizarse o que la adopción quede por debajo de lo esperado; que la inflación obligue a un endurecimiento monetario más agresivo; que las moratorias locales a centros de datos —ya aprobadas en varias jurisdicciones de Estados Unidos, incluido Texas— frenen la construcción; y que los retrasos y sobrecostos de obra generen tensiones de liquidez."
+    },
+    {
+     "t": "p",
+     "x": "El escenario base de Morgan Stanley es que 2027 sea el pico de emisiones y que en 2028 el flujo de caja operativo del sector ya supere a su gasto de capital. Toda la tesis depende de que esa fecha se cumpla."
+    }
+   ],
+   "date": "2026-12-23",
+   "author": "redaccion",
+   "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Alcobendas_-_DATA4_España,_Campus_de_Centros_de_Datos_@_Madrid_-_Alcobendas_1.jpg"
+  },
+  {
    "slug": "fusion-volaris-viva-aerobus-aprobacion-condiciones",
    "title": "Volaris y Viva Aerobus quedarían con tres de cada cuatro vuelos en México",
    "dek": "El regulador habría aprobado la fusión con condiciones, según una fuente citada por Bloomberg Línea. No hay confirmación oficial y los aeropuertos ya advierten del riesgo de concentración.",
    "category": "negocios",
    "format": "Análisis",
-   "featured": "hero",
+   "featured": "",
    "readMin": 5,
    "image": "wm-volaris-fusion",
    "imageAlt": "Avión Airbus A321 de Volaris con librea conmemorativa estacionado en una puerta de embarque de noche",
@@ -145,7 +686,7 @@
    "dek": "El Congreso aprobó por unanimidad tres leyes que frenan a Nvidia, AMD y ASML. China habla de una \"cortina de silicio\" y tiene el antecedente de las tierras raras.",
    "category": "mundo",
    "format": "Análisis",
-   "featured": "side",
+   "featured": "",
    "readMin": 5,
    "image": "wm-oblea-sala-limpia",
    "imageAlt": "Investigadora con traje de sala limpia sostiene una oblea de silicio frente a un equipo de laboratorio",
@@ -220,7 +761,7 @@
    "dek": "Cae 45.5% en el trimestre y los ETF al contado de EE.UU. acumulan salidas netas de US$7,400 millones en el año. El primer año de reembolsos desde que existen.",
    "category": "mercados",
    "format": "Mercados",
-   "featured": "side",
+   "featured": "",
    "readMin": 4,
    "image": "wm-cajero-bitcoin",
    "imageAlt": "Cajero automático de bitcoin instalado en la fachada de un edificio con grafitis",
@@ -21597,63 +22138,63 @@
    "format": "Noticia"
   }
  ],
- "version": "2026-12-22",
+ "version": "2026-12-23",
  "indicators": {
-  "date": "22 dic 2026",
+  "date": "23 dic 2026",
   "items": [
    [
-    "Volaris y Viva juntas",
-    "~75%",
-    "del tráfico aéreo nacional",
+    "Inflación en México",
+    "4.68%",
+    "primera quincena de diciembre",
+    "+0.88 pp"
+   ],
+   [
+    "Inflación subyacente",
+    "3.77%",
+    "contra 3.62% en noviembre",
+    "+0.15 pp"
+   ],
+   [
+    "Jitomate",
+    "+58%",
+    "en una sola quincena",
+    "+58%"
+   ],
+   [
+    "Tasa de Banxico",
+    "6.25%",
+    "sin cambio, con un voto en contra",
     ""
    ],
    [
-    "Bitcoin",
-    "US$45,400",
-    "tras caer 45.5% en el trimestre",
-    "-45.5%"
+    "Gasolina Magna",
+    "$6.96",
+    "de IEPS por litro desde enero",
+    "+$0.26"
    ],
    [
-    "Salidas de ETF de bitcoin",
-    "US$7,400 M",
-    "netas en 2026",
-    ""
+    "Nvidia",
+    "AA-",
+    "S&P la baja un escalón",
+    "-1"
    ],
    [
-    "Cobre",
-    "US$11,990",
-    "por tonelada en la LME",
-    "-0.1%"
+    "Deuda para financiar IA",
+    "US$940,000 M",
+    "proyección de Morgan Stanley para 2027",
+    "+40%"
    ],
    [
-    "Mineral de hierro",
-    "mínimo de 4 años",
-    "en Singapur",
-    "-0.4%"
+    "Taquilla de EE.UU. y Canadá",
+    "US$10,000 M",
+    "primera vez desde la pandemia",
+    "+20%"
    ],
    [
-    "Sofix de Bulgaria",
-    "+94%",
-    "la bolsa que más subió del mundo",
-    "+94%"
-   ],
-   [
-    "Pemex",
-    "85%",
-    "del combustible que se vende en México",
-    ""
-   ],
-   [
-    "Tiendas Bara",
-    "1,000",
-    "y la meta son 5,000 en cinco años",
-    ""
-   ],
-   [
-    "Chips a China",
-    "331-0",
-    "voto en la Cámara de Representantes",
-    ""
+    "Espectadores de cine",
+    "720 M",
+    "contra 1,100 M antes de 2020",
+    "-35%"
    ]
   ]
  },
