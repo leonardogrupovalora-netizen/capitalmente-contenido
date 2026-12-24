@@ -75,12 +75,552 @@
  ],
  "articles": [
   {
+   "slug": "cuanto-se-paga-trabajar-25-diciembre-1-enero-mexico",
+   "title": "Si trabajas el 25 de diciembre te deben pagar el triple",
+   "dek": "La ley marca salario triple por los días de descanso obligatorio. El 24 y el 31 no están en esa lista y se pagan normal, aunque muchas empresas los den libres.",
+   "category": "tu-bolsillo",
+   "format": "Guía",
+   "featured": "hero",
+   "readMin": 4,
+   "image": "wm24-luces-navidad",
+   "imageAlt": "Un trabajador sobre una plataforma elevada instala iluminación navideña en la fachada de un edificio",
+   "imageCaption": "Instalación de luces navideñas en Aguascalientes. Foto: Luis Alvaz / Wikimedia Commons, CC BY-SA 4.0.",
+   "tags": [
+    "Salarios",
+    "Ley Federal del Trabajo",
+    "Días festivos",
+    "México",
+    "Empleo"
+   ],
+   "source": {
+    "name": "Bloomberg Línea",
+    "url": "https://www.bloomberglinea.com/latinoamerica/mexico/cuanto-se-paga-si-trabajas-el-25-de-diciembre-o-el-1-de-enero-en-mexico-y-que-pasa-con-el-24-y-el-31"
+   },
+   "also": [],
+   "body": [
+    {
+     "t": "p",
+     "x": "El 25 de diciembre y el 1 de enero son **días de descanso obligatorio** en México, sin importar en qué día de la semana caigan. Lo marca el artículo 74 de la Ley Federal del Trabajo, y tiene una consecuencia concreta en la nómina de quien los trabaja."
+    },
+    {
+     "t": "h2",
+     "x": "La cuenta es por tres"
+    },
+    {
+     "t": "p",
+     "x": "Quien trabaja un día de descanso obligatorio cobra **salario doble por el servicio**, además del pago que ya le corresponde por ese día de descanso. Sumado, es **el triple del salario diario**."
+    },
+    {
+     "t": "p",
+     "x": "Si el sueldo es quincenal, el salario diario se obtiene dividiendo entre 15. Con el salario mínimo, así quedan las cifras:"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Fecha y zona",
+      "Salario diario",
+      "Pago por trabajar ese día"
+     ],
+     "rows": [
+      [
+       "25 de diciembre de 2026, zona general",
+       "$315.04",
+       "$945.12"
+      ],
+      [
+       "25 de diciembre de 2026, frontera norte",
+       "$440.87",
+       "$1,322.61"
+      ],
+      [
+       "1 de enero de 2027, zona general",
+       "$348.12",
+       "$1,044.36"
+      ],
+      [
+       "1 de enero de 2027, frontera norte",
+       "$462.91",
+       "$1,388.73"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Para el 25 de diciembre aplica el salario mínimo de 2026; para el 1 de enero, el de 2027. Quien gana más calcula con su propio salario diario."
+    },
+    {
+     "t": "h2",
+     "x": "El 24 y el 31 son otra cosa"
+    },
+    {
+     "t": "p",
+     "x": "Ninguno de los dos aparece en el artículo 74, así que legalmente son días laborables y se pagan con **salario ordinario**. Que muchas empresas den la tarde libre o paguen extra es una prestación de contrato, no una obligación de ley."
+    },
+    {
+     "t": "h2",
+     "x": "Lo que suele ignorarse"
+    },
+    {
+     "t": "list",
+     "kind": "bullet",
+     "items": [
+      "**Nadie está obligado a trabajarlos.** Los artículos 73 y 75 establecen que el trabajador no tiene que prestar servicios en sus días de descanso. Si la empresa necesita cubrir el turno, patrón y trabajadores deben acordar cuántas personas laboran; si no hay acuerdo, lo resuelve el Tribunal Laboral.",
+      "**Los menores de edad no pueden.** El artículo 178 prohíbe que los menores de 18 años trabajen en domingos y días de descanso obligatorio.",
+      "**Hay un año para reclamar.** El artículo 516 da doce meses contados desde el día siguiente a la fecha en que debió pagarse. Presentar la solicitud ante el centro de conciliación interrumpe ese plazo."
+     ]
+    },
+    {
+     "t": "p",
+     "x": "El reclamo más común no es que no paguen el triple, sino que paguen solo el doble: la confusión está en olvidar que el día de descanso ya venía pagado de origen."
+    }
+   ],
+   "date": "2026-12-24",
+   "author": "redaccion",
+   "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Colocando_la_iluminación_de_Navidad_en_la_calle_Madero_de_Aguascalientes_01.jpg"
+  },
+  {
+   "slug": "eeuu-china-prorrogan-tregua-comercial-seis-meses",
+   "title": "EE.UU. y China estiran la tregua comercial hasta julio",
+   "dek": "Seis meses más sin aranceles elevados y sin controles chinos a las tierras raras. El acuerdo llega días después de que el Congreso aprobara restringir los chips.",
+   "category": "mundo",
+   "format": "Análisis",
+   "featured": "side",
+   "readMin": 4,
+   "image": "wm24-portacontenedores",
+   "imageAlt": "Buque portacontenedores atracado junto a grúas en una terminal portuaria",
+   "imageCaption": "Terminal de contenedores en el puerto de Hamburgo. Foto: Raimond Spekking / Wikimedia Commons, CC BY-SA 4.0.",
+   "tags": [
+    "Comercio",
+    "China",
+    "Estados Unidos",
+    "Aranceles",
+    "Tierras raras"
+   ],
+   "source": {
+    "name": "Bloomberg Línea",
+    "url": "https://www.bloomberglinea.com/mundo/estados-unidos/estados-unidos-y-china-acuerdan-prorrogar-la-tregua-comercial-por-otros-seis-meses"
+   },
+   "also": [],
+   "body": [
+    {
+     "t": "p",
+     "x": "Estados Unidos y China acordaron prorrogar su tregua comercial **seis meses más**. Las dos partes tienen ahora hasta el **10 de julio de 2027** para resolver sus disputas, en lugar del 10 de enero."
+    },
+    {
+     "t": "p",
+     "x": "El contenido del acuerdo es el mismo de antes y se sostiene sobre tres piezas: Washington mantiene suspendidos los aranceles elevados, Pekín se abstiene de imponer controles a la exportación de tierras raras, y China se compromete a aumentar sus compras de productos agrícolas estadounidenses."
+    },
+    {
+     "t": "h2",
+     "x": "Por qué importaba el calendario"
+    },
+    {
+     "t": "p",
+     "x": "La prórroga llega en el peor momento posible para la confianza mutua. Hace apenas unos días el Congreso estadounidense aprobó por unanimidad el paquete que endurece los controles de exportación de chips avanzados, y China respondió evaluando precisamente lo que la tregua le prohíbe: frenar las tierras raras."
+    },
+    {
+     "t": "p",
+     "x": "Con la prórroga firmada, esa amenaza queda en suspenso. **Scott Bessent**, secretario del Tesoro, dijo que la extensión evita \"perturbaciones innecesarias en la economía\"."
+    },
+    {
+     "t": "h2",
+     "x": "El reloj de los chips corre aparte"
+    },
+    {
+     "t": "p",
+     "x": "La ley de chips tiene su propio calendario, y es lento. La Match Act da a Estados Unidos **150 días** para buscar acuerdo con sus aliados antes de aplicar las restricciones clave, y luego permite una exención de 90 días por seguridad nacional. En la práctica, su aplicación efectiva podría irse hasta finales de 2027."
+    },
+    {
+     "t": "p",
+     "x": "Trump tiene poco más de una semana para decidir si la veta, aunque los legisladores parecen tener los votos para anular un veto. Al Wall Street Journal le dijo que la legislación \"probablemente provocaría una guerra comercial a gran escala\"."
+    },
+    {
+     "t": "p",
+     "x": "Dicho de otro modo: el Congreso aprobó el golpe, el Ejecutivo firmó la tregua, y el calendario de uno y otro no coinciden. Los seis meses que se ganaron son el margen para que esa contradicción no estalle."
+    }
+   ],
+   "date": "2026-12-24",
+   "author": "redaccion",
+   "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Container_ship_Ever_Aeon_-_IMO9943279_-_moored_at_Container_Terminal_Burchardkai,_Hamburg-9484.jpg"
+  },
+  {
+   "slug": "petroleo-cae-trump-descarta-ataques-iran",
+   "title": "El petróleo se enfría cuando Trump dice que no atacará Irán por ahora",
+   "dek": "El Brent retrocedió a US$91 y cortó cinco jornadas al alza que sumaban 13%. Aun así acumula cerca de 50% en el año.",
+   "category": "mercados",
+   "format": "Mercados",
+   "featured": "side",
+   "readMin": 4,
+   "image": "wm24-petrolero",
+   "imageAlt": "Buque petrolero junto a una terminal marítima de carga en alta mar",
+   "imageCaption": "Un petrolero en una terminal marítima. Foto: U.S. Navy / Wikimedia Commons, dominio público.",
+   "tags": [
+    "Petróleo",
+    "Brent",
+    "Irán",
+    "Materias primas",
+    "Geopolítica"
+   ],
+   "source": {
+    "name": "Bloomberg Línea",
+    "url": "https://www.bloomberglinea.com/mercados/el-petroleo-cae-despues-de-que-trump-descartara-nuevos-ataques-inmediatos-contra-iran"
+   },
+   "also": [],
+   "body": [
+    {
+     "t": "p",
+     "x": "El Brent retrocedió hacia los **US$91 por barril** después de que Donald Trump dijera que no hay \"planes inmediatos\" de atacar Irán. El WTI cotizaba cerca de **US$82**. Con eso se cortó una racha de cinco sesiones al alza que acumulaba **13%**."
+    },
+    {
+     "t": "p",
+     "x": "Trump lo dijo a periodistas tras reunirse en Florida con el nuevo primer ministro israelí, **Gadi Eisenkot**."
+    },
+    {
+     "t": "h2",
+     "x": "La guerra que no se resuelve"
+    },
+    {
+     "t": "p",
+     "x": "El conflicto entre Estados Unidos e Irán se acerca a su **undécimo mes**. Irán amplió su campaña contra el transporte marítimo: afirmó que otros tres petroleros se incendiaron el miércoles cerca del estrecho de Ormuz, y hubo nuevos ataques a buques frente a Emiratos Árabes Unidos y Omán."
+    },
+    {
+     "t": "p",
+     "x": "Lo llamativo es que, pese a todo eso, **los flujos de petróleo de la región se han mantenido estables**. Las cargas de crudo en el Golfo Pérsico incluso aumentaron. El mercado está cobrando el riesgo, no una interrupción real."
+    },
+    {
+     "t": "h2",
+     "x": "Qué haría falta para los US$100"
+    },
+    {
+     "t": "p",
+     "x": "**Hamad Hussain**, economista sénior de Capital Economics, señaló que el aumento de cargas en el Golfo podría limitar nuevas subidas y que probablemente se necesitaría una escalada mayor para que el precio supere los US$100 por barril."
+    },
+    {
+     "t": "p",
+     "x": "Del otro lado, RBC Capital Markets advirtió que si los conflictos de Medio Oriente y Ucrania se prolongan, el excedente de oferta que la Agencia Internacional de la Energía y varios bancos prevén para el próximo año podría no materializarse."
+    },
+    {
+     "t": "p",
+     "x": "El dato que apunta en esa dirección: Rusia registró en noviembre su menor producción en más de 23 años, por los ataques ucranianos a su capacidad de refino."
+    },
+    {
+     "t": "p",
+     "x": "En el corto plazo manda otra cosa. El Instituto Americano del Petróleo reportó un aumento de **2.5 millones de barriles** en los inventarios estadounidenses, y la liquidez de estos días es mínima por las fiestas: con pocos participantes, cualquier movimiento se exagera."
+    }
+   ],
+   "date": "2026-12-24",
+   "author": "redaccion",
+   "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Tanker_offshore_terminal.jpg"
+  },
+  {
+   "slug": "cfe-inversion-mixta-3516-millones-2701-mw",
+   "title": "La CFE pone cifra a su segunda ronda: US$3,516 millones y 2,701 MW",
+   "dek": "Doce proyectos, once solares y uno eólico. Sumados a la primera ronda, el esquema mixto va en más de 14,000 millones de dólares y 9,200 MW.",
+   "category": "negocios",
+   "format": "Nota",
+   "featured": "",
+   "readMin": 4,
+   "image": "wm24-eolica-ventika",
+   "imageAlt": "Aerogeneradores de un parque eólico bajo un cielo con nubes",
+   "imageCaption": "Parque eólico Ventika, en Nuevo León. Foto: Presidencia de la República Mexicana / Wikimedia Commons, CC BY 2.0.",
+   "tags": [
+    "CFE",
+    "Energías renovables",
+    "Inversión",
+    "México",
+    "Electricidad"
+   ],
+   "source": {
+    "name": "Bloomberg Línea",
+    "url": "https://www.bloomberglinea.com/latinoamerica/mexico/cfe-confirma-asignacion-de-proyectos-de-inversion-mixta-a-empresas-privadas-por-us3500-millones"
+   },
+   "also": [
+    {
+     "name": "La adjudicación de los 12 proyectos",
+     "url": "https://www.bloomberglinea.com/latinoamerica/mexico/cfe-adjudica-12-proyectos-de-energia-renovable-a-empresas-privadas-con-inversion-mixta"
+    }
+   ],
+   "body": [
+    {
+     "t": "p",
+     "x": "La Comisión Federal de Electricidad confirmó el monto de la segunda ronda de su esquema de inversión mixta: **US$3,516 millones** por **2,701 megavatios** repartidos en 12 proyectos, once fotovoltaicos y uno eólico. El fallo se emitió el 21 de diciembre."
+    },
+    {
+     "t": "p",
+     "x": "La cifra llega dos días después del anuncio de los ganadores, que se había publicado sin el valor de la inversión."
+    },
+    {
+     "t": "h2",
+     "x": "El tamaño del programa"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Ronda",
+      "Proyectos",
+      "Capacidad",
+      "Inversión"
+     ],
+     "rows": [
+      [
+       "Primera",
+       "34",
+       "6,500 MW",
+       "US$10,284 millones"
+      ],
+      [
+       "Segunda",
+       "12",
+       "2,701 MW",
+       "US$3,516 millones"
+      ],
+      [
+       "Total",
+       "46",
+       "9,201 MW",
+       "US$13,800 millones"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Las dos rondas del Esquema de Desarrollo Mixto de la CFE."
+    },
+    {
+     "t": "p",
+     "x": "Son 9,201 megavatios comprometidos entre ambas rondas, y US$13,800 millones de inversión, levantados en dos licitaciones a lo largo de este año."
+    },
+    {
+     "t": "h2",
+     "x": "Quién está dentro"
+    },
+    {
+     "t": "p",
+     "x": "El documento, emitido por la Secretaría de Energía junto con la CFE, la Comisión Nacional de Energía y el Cenace, menciona la participación de 17 grupos empresariales: Actis, Alten, Aselco, Atlantica, Atlas Renewable Energy, Copenhagen Infrastructure Partners, Cubico, Elawan, Fisterra, Gemex, Pantera, Polaris, Progressum, Quantum, Selka Capital, SuKarne y Thermion."
+    },
+    {
+     "t": "p",
+     "x": "Un detalle que conviene anotar: los nombres de ese listado no coinciden con las razones sociales que aparecen en el fallo de la segunda ronda, de modo que no es posible atribuir cada proyecto a cada grupo con la información publicada. Entre los excluidos de esta ronda estuvo justamente CIP, la danesa, por no cumplir requisitos económicos."
+    }
+   ],
+   "date": "2026-12-24",
+   "author": "redaccion",
+   "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Parques_Ventika.jpg"
+  },
+  {
+   "slug": "opciones-bitcoin-9000-millones-vencen-navidad",
+   "title": "Vencen 9,000 millones en opciones de bitcoin el día que Wall Street cierra",
+   "dek": "Los contratos expiran el 25 de diciembre a las 3 de la mañana. El mercado cripto opera, el tradicional no, y la liquidez queda al mínimo.",
+   "category": "mercados",
+   "format": "Mercados",
+   "featured": "",
+   "readMin": 4,
+   "image": "wm24-nyse",
+   "imageAlt": "Fachada de la Bolsa de Valores de Nueva York con sus columnas y la bandera estadounidense",
+   "imageCaption": "La Bolsa de Nueva York cierra el 25 de diciembre; el mercado cripto no. Foto: 颐园居 / Wikimedia Commons, CC BY-SA 4.0.",
+   "tags": [
+    "Bitcoin",
+    "Opciones",
+    "Criptomonedas",
+    "Volatilidad",
+    "Mercados"
+   ],
+   "source": {
+    "name": "Bloomberg Línea",
+    "url": "https://www.bloomberglinea.com/cripto/vencimiento-de-opciones-por-us9000-millones-pone-a-prueba-al-bitcoin-en-plena-navidad"
+   },
+   "also": [],
+   "body": [
+    {
+     "t": "p",
+     "x": "Opciones de bitcoin por unos **US$9,000 millones** vencen el 25 de diciembre a las 3:00 de la mañana, hora de Nueva York. Son contratos de Deribit que representan cerca del **41%** de todas las opciones vigentes."
+    },
+    {
+     "t": "p",
+     "x": "El bitcoin llegaba al vencimiento cerca de **US$47,200**, con una caída de 1.6% el miércoles. Está lejísimos del récord de más de US$126,000 que marcó en octubre de 2025."
+    },
+    {
+     "t": "h2",
+     "x": "Dónde están los niveles"
+    },
+    {
+     "t": "p",
+     "x": "La mayor concentración de opciones de venta próximas a vencer está en **US$40,000 y US$35,000**, con un valor nocional combinado de unos US$665 millones. Hay posiciones relevantes también en US$44,000 y US$45,000."
+    },
+    {
+     "t": "p",
+     "x": "**Jeff Ko**, de ViaBTC, advirtió que una caída hacia los US$40,000 podría amplificarse por las coberturas de quienes vendieron esas opciones. Su lectura del momento es simple: manda la liquidez, el precio se mueve entre US$40,000 y US$50,000, y la demanda real no se ha recuperado."
+    },
+    {
+     "t": "h2",
+     "x": "El problema del calendario"
+    },
+    {
+     "t": "p",
+     "x": "**Andreja Cobeljic**, de AMINA Bank, apunta al detalle que hace distinto a este vencimiento: en Navidad cierran las bolsas estadounidenses pero no las de cripto. Los flujos de los ETF y las coberturas institucionales se detienen, mientras el mercado subyacente sigue operando. Menos participantes, los mismos contratos venciendo."
+    },
+    {
+     "t": "p",
+     "x": "**Trang Nguyen**, de Birdeye, agrega que el repunte reciente parece un cierre de posiciones cortas más que demanda nueva: sin compras reales al contado, los rebotes tienden a desvanecerse."
+    },
+    {
+     "t": "p",
+     "x": "La volatilidad implícita, medida por el índice BVIV, rondaba 72 el miércoles, muy por debajo del casi 145 de principios de mes. Y los ETF al contado acumulan salidas de más de US$2,000 millones solo en diciembre."
+    },
+    {
+     "t": "p",
+     "x": "La prueba de verdad no es mañana. Es enero, cuando los inversionistas vuelvan de vacaciones y se vea si la demanda regresa con ellos."
+    }
+   ],
+   "date": "2026-12-24",
+   "author": "redaccion",
+   "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:NEW_YORK_STOCK_EXCHANGE_20240521.jpg"
+  },
+  {
+   "slug": "hasbro-mattel-magic-barbie-wall-street",
+   "title": "Un juego de cartas de 1993 vale hoy más que Barbie en Wall Street",
+   "dek": "Hasbro subió 35.9% en el año y Mattel cayó 30.1%. La diferencia tiene nombre: Magic: The Gathering factura más de 2,000 millones de dólares.",
+   "category": "negocios",
+   "format": "Análisis",
+   "featured": "",
+   "readMin": 5,
+   "image": "wm24-jugueteria",
+   "imageAlt": "Fachada de una tienda de juguetes y bicicletas vista desde la calle",
+   "imageCaption": "Una juguetería en Metairie, Luisiana. Foto: Infrogmation of New Orleans / Wikimedia Commons, CC BY-SA 4.0.",
+   "tags": [
+    "Hasbro",
+    "Mattel",
+    "Juguetes",
+    "Wall Street",
+    "Consumo"
+   ],
+   "source": {
+    "name": "Bloomberg Línea",
+    "url": "https://www.bloomberglinea.com/mercados/mattel-vs-hasbro-un-juego-de-cartas-le-gana-la-partida-a-barbie-en-wall-street-esta-navidad"
+   },
+   "also": [],
+   "body": [
+    {
+     "t": "p",
+     "x": "En doce meses, Hasbro subió **35.9%** y Mattel cayó **30.1%**. Son 66 puntos porcentuales de diferencia entre las dos jugueteras más grandes del mundo, y el año que explica esa brecha no lo decidió un juguete: lo decidió un juego de cartas."
+    },
+    {
+     "t": "h2",
+     "x": "El negocio que nadie veía"
+    },
+    {
+     "t": "p",
+     "x": "Magic: The Gathering, el juego de cartas coleccionables que Wizards of the Coast lanzó en 1993, pasará de **US$1,080 millones** de ingresos en 2024 a unos **US$2,080 millones** en 2026, según estimaciones de Jefferies. En el tercer trimestre superó por primera vez los US$600 millones en un solo trimestre."
+    },
+    {
+     "t": "p",
+     "x": "La división de Wizards of the Coast y juegos digitales aporta la mitad de los ingresos de Hasbro y **más del 80% de sus ganancias operativas**. Es decir: la empresa de los Transformers y el Monopoly gana dinero, sobre todo, vendiendo cartones impresos. Cerca del 85% de los ingresos de la franquicia viene de las cartas físicas."
+    },
+    {
+     "t": "p",
+     "x": "La red también crece: Magic se vende en unos 40,000 establecimientos, y las tiendas que organizan partidas aumentaron 38% este año, hasta más de 13,000 locales. Según JPMorgan, el 35% de los asistentes a su convención de Atlanta en noviembre, con más de 20,000 aficionados, se sumó al juego en los últimos dos años."
+    },
+    {
+     "t": "h2",
+     "x": "El problema de Barbie"
+    },
+    {
+     "t": "p",
+     "x": "Mattel va en la dirección contraria. Las ventas brutas de Barbie cayeron 9% en el tercer trimestre y acumulan tres años de descensos: de US$1,538 millones en 2023 bajaron 12% en 2024 y 11% en 2025, y Jefferies proyecta otro 12% para 2026, hasta unos US$1,064 millones."
+    },
+    {
+     "t": "p",
+     "x": "No todo es malo. Hot Wheels representa cerca del 30% de las ventas brutas de la compañía y va rumbo a su noveno año consecutivo de récord, con cerca de US$1,900 millones. Pero no alcanza a compensar."
+    },
+    {
+     "t": "h2",
+     "x": "Lo que dice el mercado"
+    },
+    {
+     "t": "p",
+     "x": "El 85.7% de los analistas recomienda comprar Hasbro; para Mattel, solo el 50%. El consenso de Bloomberg ve a Mattel en US$17.38 y a Hasbro en US$133, un potencial de alza parecido para ambas, pero desde puntos de partida muy distintos."
+    },
+    {
+     "t": "p",
+     "x": "Hay un dato de contexto que explica por qué esto no es solo cosa de dos empresas: entre enero y septiembre, las ventas de juguetes en Estados Unidos crecieron 20%, pero los coleccionables subieron **56%** y los juegos y rompecabezas **45%**. El dinero se está moviendo del juguete para niños al objeto de colección para adultos."
+    },
+    {
+     "t": "p",
+     "x": "A principios de diciembre, Bloomberg informó que Authentic Brands Group estudia una posible adquisición de Mattel junto con Zuru."
+    }
+   ],
+   "date": "2026-12-24",
+   "author": "redaccion",
+   "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Le_Jouet_Toys_Bikes_-_Metairie_Louisiana_June_2017.jpg"
+  },
+  {
+   "slug": "nissan-honda-reanudan-conversaciones-fusion",
+   "title": "Nissan vuelve a tocarle la puerta a Honda, dos años después",
+   "dek": "El Financial Times reporta que las dificultades de caja empujaron a Nissan a retomar las conversaciones. Sus acciones en Nueva York subieron hasta 15%.",
+   "category": "negocios",
+   "format": "Nota",
+   "featured": "",
+   "readMin": 4,
+   "image": "wm24-planta-nissan",
+   "imageAlt": "Vista aérea de la planta de Nissan en Oppama, Japón, junto a la costa",
+   "imageCaption": "Planta de Nissan en Oppama, Japón. Foto: Ministerio de Tierras, Infraestructura y Transporte de Japón / Wikimedia Commons.",
+   "tags": [
+    "Nissan",
+    "Honda",
+    "Automotriz",
+    "Fusiones",
+    "Japón"
+   ],
+   "source": {
+    "name": "Bloomberg Línea",
+    "url": "https://www.bloomberglinea.com/negocios/nissan-reanuda-las-negociaciones-para-fusionarse-con-honda-segun-el-financial-times"
+   },
+   "also": [],
+   "body": [
+    {
+     "t": "p",
+     "x": "Nissan retomó las conversaciones para fusionarse con Honda, unos dos años después de que ambas abandonaran un primer intento, según el Financial Times, que cita fuentes anónimas. El diario señala que fueron las dificultades de flujo de caja las que llevaron a Nissan a buscar de nuevo a Honda, y también a Toyota."
+    },
+    {
+     "t": "p",
+     "x": "El mercado lo tomó como una tabla de salvación: las acciones de Nissan que cotizan en Estados Unidos subieron hasta **15%**, su mayor alza intradía en casi dos años."
+    },
+    {
+     "t": "h2",
+     "x": "De qué tamaño es el problema"
+    },
+    {
+     "t": "p",
+     "x": "Las cifras explican la urgencia. Nissan vale **949,300 millones de yenes**, unos US$5,900 millones, una fracción de lo que valen Toyota y Honda. Cerró el trimestre de septiembre con 2.35 billones de yenes en efectivo y equivalentes, y lleva un plan de recorte de unos **20,000 empleos** junto con medidas para vender o cerrar plantas."
+    },
+    {
+     "t": "p",
+     "x": "Entre esas plantas hay instalaciones en **México**, donde Nissan es desde hace décadas uno de los mayores fabricantes y empleadores del sector automotriz. Cualquier acuerdo con Honda se leerá aquí en esa clave."
+    },
+    {
+     "t": "h2",
+     "x": "Lo que no se sabe"
+    },
+    {
+     "t": "p",
+     "x": "No hay condiciones, estructura ni valoración sobre la mesa, o al menos no se conocen. Tampoco se ha explicado públicamente por qué fracasó el intento de finales de 2024, más allá de que el antecesor del actual director ejecutivo, **Iván Espinosa**, no logró cerrarlo."
+    },
+    {
+     "t": "p",
+     "x": "Toyota, por su parte, desmintió partes de una información del Nikkei y afirmó que no considera actualmente una alianza de capital con Nissan. Ni Nissan ni Honda respondieron de inmediato a solicitudes de comentario en Estados Unidos."
+    }
+   ],
+   "date": "2026-12-24",
+   "author": "redaccion",
+   "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Nissan_Motor_Oppama_Plant_Aerial_photograph_(2014).jpg"
+  },
+  {
    "slug": "inflacion-mexico-primera-quincena-diciembre-2026-jitomate",
    "title": "El jitomate subió 58% en quince días y descompuso la inflación",
    "dek": "La inflación anual saltó a 4.68% en la primera quincena de diciembre, muy por encima del 4% que esperaban los analistas. Banxico acaba de dejar la tasa quieta.",
    "category": "economia",
    "format": "Análisis",
-   "featured": "hero",
+   "featured": "",
    "readMin": 5,
    "image": "wm23-jitomate",
    "imageAlt": "Cajas de jitomates rojos apilados a la venta en un mercado",
@@ -176,7 +716,7 @@
    "dek": "La agencia la pasó de AA a AA- citando deficiencias en los controles internos, después de que el consejo destituyó a su director ejecutivo y lo reinstaló.",
    "category": "negocios",
    "format": "Nota",
-   "featured": "side",
+   "featured": "",
    "readMin": 4,
    "image": "wm23-sp-global",
    "imageAlt": "Fachada del edificio de S&P Global en una avenida con tráfico",
@@ -237,7 +777,7 @@
    "dek": "Pekín evalúa prohibir las exportaciones y restringir los equipos de fabricación de chips que usen su material, en respuesta a las nuevas reglas de Washington.",
    "category": "mundo",
    "format": "Nota",
-   "featured": "side",
+   "featured": "",
    "readMin": 4,
    "image": "wm23-tierras-raras",
    "imageAlt": "Muestras de minerales de tierras raras exhibidas con etiquetas",
@@ -22138,63 +22678,63 @@
    "format": "Noticia"
   }
  ],
- "version": "2026-12-23",
+ "version": "2026-12-24",
  "indicators": {
-  "date": "23 dic 2026",
+  "date": "24 dic 2026",
   "items": [
    [
-    "Inflación en México",
-    "4.68%",
-    "primera quincena de diciembre",
-    "+0.88 pp"
-   ],
-   [
-    "Inflación subyacente",
-    "3.77%",
-    "contra 3.62% en noviembre",
-    "+0.15 pp"
-   ],
-   [
-    "Jitomate",
-    "+58%",
-    "en una sola quincena",
-    "+58%"
-   ],
-   [
-    "Tasa de Banxico",
-    "6.25%",
-    "sin cambio, con un voto en contra",
+    "Trabajar el 25 de diciembre",
+    "salario triple",
+    "lo marca el artículo 74 de la LFT",
     ""
    ],
    [
-    "Gasolina Magna",
-    "$6.96",
-    "de IEPS por litro desde enero",
-    "+$0.26"
+    "Salario mínimo 2027",
+    "$348.12",
+    "diario en la zona general",
+    "+10.5%"
    ],
    [
-    "Nvidia",
-    "AA-",
-    "S&P la baja un escalón",
-    "-1"
+    "Tregua comercial EE.UU.-China",
+    "10 jul 2027",
+    "prorrogada seis meses más",
+    ""
    ],
    [
-    "Deuda para financiar IA",
-    "US$940,000 M",
-    "proyección de Morgan Stanley para 2027",
-    "+40%"
+    "Brent",
+    "US$91",
+    "tras una racha de cinco alzas",
+    "-"
    ],
    [
-    "Taquilla de EE.UU. y Canadá",
-    "US$10,000 M",
-    "primera vez desde la pandemia",
-    "+20%"
+    "Brent en el año",
+    "+50%",
+    "rumbo a su mayor alza desde 2021",
+    "+50%"
    ],
    [
-    "Espectadores de cine",
-    "720 M",
-    "contra 1,100 M antes de 2020",
-    "-35%"
+    "Opciones de bitcoin que vencen",
+    "US$9,000 M",
+    "el 25 de diciembre",
+    ""
+   ],
+   [
+    "Bitcoin",
+    "US$47,200",
+    "lejos del récord de US$126,000",
+    "-1.6%"
+   ],
+   [
+    "Hasbro en 12 meses",
+    "+35.9%",
+    "contra -30.1% de Mattel",
+    "+35.9%"
+   ],
+   [
+    "Inversión mixta de la CFE",
+    "US$3,516 M",
+    "por 2,701 MW en 12 proyectos",
+    ""
    ]
   ]
  },
